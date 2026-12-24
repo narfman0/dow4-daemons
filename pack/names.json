@@ -47,9 +47,129 @@
     "bdg_dae_workshop": "Hell Forge"
   },
   "words": [
-    ["Orks", "Daemons"],
-    ["Ork", "Daemon"],
-    ["WAAAGH!", "Warp Storm"],
-    ["Waaagh!", "Warp Storm"]
+    [
+      "Beastboss on Squigosaur Squad",
+      "Herald on Juggernaut"
+    ],
+    [
+      "Beast Snagga Boyz Squad",
+      "Flesh Hounds"
+    ],
+    [
+      "Beastboss on Squigosaur",
+      "Herald on Juggernaut"
+    ],
+    [
+      "Shoota Boyz Squad",
+      "Pink Horrors"
+    ],
+    [
+      "Slugga Boyz Squad",
+      "Bloodletters"
+    ],
+    [
+      "Beast Snagga Boyz",
+      "Flesh Hounds"
+    ],
+    [
+      "Flash Gitz Squad",
+      "Flamers of Tzeentch"
+    ],
+    [
+      "Beast Snagga Hut",
+      "Blood Pit"
+    ],
+    [
+      "Gorkanaut Squad",
+      "Daemon Lord"
+    ],
+    [
+      "Beastboss Squad",
+      "Herald"
+    ],
+    [
+      "Listenin' Shack",
+      "Warp Beacon"
+    ],
+    [
+      "Mekboy Workshop",
+      "Hell Forge"
+    ],
+    [
+      "Gretchin Squad",
+      "Nurglings"
+    ],
+    [
+      "Mega Bossbunka",
+      "Warp Rift"
+    ],
+    [
+      "Waaagh! Banner",
+      "Icon of Chaos"
+    ],
+    [
+      "Bomb Squig Pen",
+      "Kennels"
+    ],
+    [
+      "Warboss Squad",
+      "Bloodthirster"
+    ],
+    [
+      "Shoota Boyz",
+      "Pink Horrors"
+    ],
+    [
+      "Slugga Boyz",
+      "Bloodletters"
+    ],
+    [
+      "Flash Gitz",
+      "Flamers of Tzeentch"
+    ],
+    [
+      "Scrap 'Eap",
+      "Soul Forge"
+    ],
+    [
+      "Gorkanaut",
+      "Daemon Lord"
+    ],
+    [
+      "Beastboss",
+      "Herald"
+    ],
+    [
+      "Boyz Fort",
+      "Daemon Gate"
+    ],
+    [
+      "Gretchin",
+      "Nurglings"
+    ],
+    [
+      "WAAAGH!",
+      "Warp Storm"
+    ],
+    [
+      "Waaagh!",
+      "Warp Storm"
+    ],
+    [
+      "Warboss",
+      "Bloodthirster"
+    ],
+    [
+      "Mek Gun",
+      "Skull Battery"
+    ],
+    [
+      "Orks",
+      "Daemons"
+    ],
+    [
+      "Ork",
+      "Daemon"
+    ]
   ]
 }
