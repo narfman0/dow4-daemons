@@ -1,0 +1,36 @@
+{
+  "id": "dae",
+  "name": "Chaos Daemons",
+  "value": 13,
+  "donor": "Ork",
+  "heroes": [
+    {
+      "id": "unit_dae_bloodthirster",
+      "donor": "unit_ork_warbossuniq_default",
+      "name": "Bloodthirster",
+      "card": "bloodthirster",
+      "blurb": "Greater daemon of war (Warboss rules)."
+    },
+    {
+      "id": "unit_dae_herald",
+      "donor": "unit_ork_bbossuniq_default",
+      "name": "Herald",
+      "card": "herald",
+      "blurb": "Leads the lesser daemons (Beastboss rules)."
+    },
+    {
+      "id": "unit_dae_changer",
+      "donor": "unit_ork_wurrboyuniq_default",
+      "name": "Lord of Change",
+      "card": "changer",
+      "blurb": "Greater daemon of sorcery (Weirdboy rules)."
+    },
+    {
+      "id": "unit_dae_juggernaut",
+      "donor": "unit_ork_bbosssquiguniq_default",
+      "name": "Herald on Juggernaut",
+      "card": "juggernaut",
+      "blurb": "Mounted herald (Beastboss on Squigosaur rules)."
+    }
+  ]
+}

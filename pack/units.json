@@ -1,0 +1,20 @@
+{
+  "units": [
+    {
+      "id": "unit_dae_bloodthirster",
+      "donor": "unit_ork_warbossuniq_default"
+    },
+    {
+      "id": "unit_dae_herald",
+      "donor": "unit_ork_bbossuniq_default"
+    },
+    {
+      "id": "unit_dae_changer",
+      "donor": "unit_ork_wurrboyuniq_default"
+    },
+    {
+      "id": "unit_dae_juggernaut",
+      "donor": "unit_ork_bbosssquiguniq_default"
+    }
+  ]
+}
