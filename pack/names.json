@@ -44,7 +44,26 @@
     "bdg_dae_squighut": "Kennels",
     "bdg_dae_squiqhut": "Kennels",
     "bdg_dae_turretsmall": "Warpfire Turret",
-    "bdg_dae_workshop": "Hell Forge"
+    "bdg_dae_workshop": "Hell Forge",
+    "strat_dae_attack_bombsquig": "Warp Rift",
+    "strat_dae_attack_rokdrop": "Daemonic Meteor",
+    "strat_dae_buff_bannerovercharge": "Icon of Chaos",
+    "strat_dae_buff_moredakka": "Blood Frenzy",
+    "abi_dae_warbossuniq_bulletstorm_attack": "Lash of Khorne",
+    "abi_dae_warbossuniq_bombthrow_attack": "Hellfire",
+    "abi_dae_warbossuniq_meleeaoe_attack": "Axe of Khorne",
+    "abi_dae_warbossuniq_toughness_buff": "Blood Rage",
+    "abi_dae_bbossuniq_battlecry": "Chaos Cry",
+    "abi_dae_bbossuniq_waaaghcry": "Call of the Warp",
+    "abi_dae_bbossuniq_heavy_melee_attack": "Rending Strike",
+    "abi_dae_bbosssquiguniq_squigcharge": "Juggernaut Charge",
+    "abi_dae_bbosssquiguniq_squigbite": "Brass Trample",
+    "abi_dae_bbosssquiguniq_battlecry": "Blood Call",
+    "abi_dae_wurrboyuniq_smite": "Bolt of Change",
+    "abi_dae_wurrboyuniq_spawn_jaw": "Gateway",
+    "abi_dae_stormboy_rocketjump": "Swoop",
+    "strat_dae_reinforce_beastboy": "Flesh Hounds Reinforcements",
+    "strat_dae_reinforce_beastrider": "Seekers Reinforcements"
   },
   "words": [
     [
