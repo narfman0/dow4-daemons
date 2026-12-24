@@ -1,0 +1,73 @@
+{
+  "ids": {
+    "_gretchin": [
+      "nurgling"
+    ],
+    "_shootaboy": [
+      "horror"
+    ],
+    "_choppaboy": [
+      "bloodletter"
+    ],
+    "_stormboy": [
+      "fury"
+    ],
+    "_nob": [
+      "daemonette"
+    ],
+    "_meganob": [
+      "plague_bearer"
+    ],
+    "_flashgitz": [
+      "horror",
+      "flamer"
+    ],
+    "_beastboy": [
+      "hellspawn",
+      "bloodletter"
+    ],
+    "_squighogboy": [
+      "daemonette"
+    ],
+    "_mekboy": [
+      "lost_soul"
+    ],
+    "_wurrboy": [
+      "tzeentch_herald"
+    ],
+    "_deffdread": [
+      "soul_grinder"
+    ],
+    "_deffkopta": [
+      "blight_drone"
+    ],
+    "_gunwagon": [
+      "blood_slaughterer"
+    ],
+    "_gorkanaut": [
+      "daemon_lord"
+    ],
+    "_warbossuniq": [
+      "khorne_herald"
+    ],
+    "_bbossuniq": [
+      "slaanesh_herald"
+    ],
+    "_wurrboyuniq": [
+      "loc"
+    ],
+    "_bbosssquiguniq": [
+      "juggernaut"
+    ],
+    "_alphasquiguniq": [
+      "shadow_fiend"
+    ]
+  },
+  "default": [
+    "bloodletter"
+  ],
+  "buildings": {
+    "voice": "buildings",
+    "events": []
+  }
+}
