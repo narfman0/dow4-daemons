@@ -2,7 +2,7 @@
   "models": {
     "nurgling": {
       "source": "nurgling",
-      "height": 4.69,
+      "height": 1.0,
       "idle": [
         "idle_1",
         "idle_2"
@@ -50,8 +50,7 @@
       "height": 3.69,
       "idle": [
         "fb_idle_stand_01",
-        "fb_idle_stand_02",
-        "fb_idle_stand_03"
+        "fb_idle_stand_02"
       ],
       "move": [
         "fb_run"
@@ -63,36 +62,15 @@
       ],
       "die": [
         "fb_death"
-      ]
-    },
-    "fury": {
-      "source": "fury",
-      "height": 4.18,
-      "idle": [
-        "fb_idle_stand_01",
-        "fb_idle_stand_02",
-        "fb_idle_stand_03"
       ],
-      "move": [
-        "fb_run",
-        "fly"
-      ],
-      "melee": [
-        "fb_melee_attack_01",
-        "fb_melee_attack_02",
-        "fb_melee_attack_03"
-      ],
-      "die": [
-        "fb_death"
-      ]
+      "fire": []
     },
     "daemonette": {
       "source": "daemonette",
       "height": 2.26,
       "idle": [
         "idle_1",
-        "idle_2",
-        "idle_3"
+        "idle_2"
       ],
       "move": [
         "move_run_1",
@@ -106,15 +84,35 @@
       "die": [
         "die_normal_1",
         "die_normal_2"
-      ]
+      ],
+      "fire": []
+    },
+    "fury": {
+      "source": "fury",
+      "height": 4.18,
+      "idle": [
+        "fb_idle_stand_01",
+        "fb_idle_stand_02"
+      ],
+      "move": [
+        "fb_run"
+      ],
+      "melee": [
+        "fb_melee_attack_01",
+        "fb_melee_attack_02",
+        "fb_melee_attack_03"
+      ],
+      "die": [
+        "fb_death"
+      ],
+      "fire": []
     },
     "plaguebearer": {
       "source": "plaguebearer",
-      "height": 1.64,
+      "height": 2.2,
       "idle": [
         "idle_01",
-        "idle_02",
-        "idle_03"
+        "idle_02"
       ],
       "move": [
         "move_01"
@@ -126,7 +124,8 @@
       ],
       "die": [
         "death"
-      ]
+      ],
+      "fire": []
     },
     "blue_horror": {
       "source": "blue_horror",
@@ -140,8 +139,7 @@
       ],
       "melee": [
         "melee_1",
-        "melee_2",
-        "melee_3"
+        "melee_2"
       ],
       "fire": [
         "idle_firing"
@@ -152,11 +150,10 @@
     },
     "flesh_hound": {
       "source": "flesh_hound",
-      "height": 2.12,
+      "height": 1.8,
       "idle": [
         "idle_1",
-        "idle_2",
-        "idle_3"
+        "idle_2"
       ],
       "move": [
         "run_1",
@@ -170,34 +167,47 @@
       "die": [
         "die_1",
         "die_2"
-      ]
+      ],
+      "fire": []
     },
-    "seeker": {
-      "source": "seeker",
-      "height": 6.72,
+    "fiend": {
+      "source": "fiend",
+      "height": 3.0,
       "idle": [
-        "idle_1",
-        "idle_2"
+        "idle-2",
+        "idle-3"
+      ],
+      "move": [
+        "run"
+      ],
+      "melee": [
+        "melee"
+      ],
+      "die": [
+        "die"
+      ],
+      "fire": []
+    },
+    "brimstone": {
+      "source": "brimstone",
+      "height": 1.0,
+      "idle": [
+        "idle_1"
       ],
       "move": [
         "run_1"
       ],
       "melee": [
-        "melee_1",
-        "melee_2",
-        "melee_3"
+        "melee_1"
       ],
-      "fire": [
-        "fire_left",
-        "fire_main"
-      ],
+      "fire": [],
       "die": [
         "die"
       ]
     },
     "lost_soul": {
       "source": "lost_soul",
-      "height": 0.62,
+      "height": 0.8,
       "idle": [
         "IDLE_1"
       ],
@@ -206,7 +216,9 @@
       ],
       "die": [
         "DIE_1"
-      ]
+      ],
+      "melee": [],
+      "fire": []
     },
     "tzeentch_herald": {
       "source": "tzeentch_herald",
@@ -217,8 +229,7 @@
       ],
       "melee": [
         "melee_1",
-        "melee_2",
-        "melee_3"
+        "melee_2"
       ],
       "fire": [
         "idle_firing"
@@ -226,15 +237,35 @@
       "die": [
         "die"
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)"
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "move": []
+    },
+    "screamer": {
+      "source": "screamer",
+      "height": 0.75,
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "move": [
+        "move_glide"
+      ],
+      "melee": [
+        "melee_attack_1",
+        "melee_attack_2",
+        "melee_attack_3"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "fire": []
     },
     "soul_grinder": {
       "source": "soul_grinder",
-      "height": 7.65,
+      "height": 6.0,
       "idle": [
         "idle_1",
-        "idle_2",
-        "idle_3"
+        "idle_2"
       ],
       "move": [
         "run_1"
@@ -246,15 +277,15 @@
       ],
       "die": [
         "die"
-      ]
+      ],
+      "fire": []
     },
     "blight_drone": {
       "source": "blight_drone",
       "height": 2.45,
       "idle": [
         "idle_2",
-        "idle_3",
-        "idle_4"
+        "idle_3"
       ],
       "move": [
         "move"
@@ -264,100 +295,104 @@
       ],
       "die": [
         "die_1"
-      ]
+      ],
+      "melee": []
     },
     "slaughterer": {
       "source": "slaughterer",
+      "height": 5.0,
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2"
+      ],
+      "fire": [
+        "fire_main",
+        "fire_left"
+      ],
+      "die": [
+        "die"
+      ]
+    },
+    "brass_scorpion": {
+      "source": "brass_scorpion",
+      "height": 8.0,
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "fire_main",
+        "fire_left"
+      ],
+      "die": [
+        "die"
+      ]
+    },
+    "bloodthirster": {
+      "source": "bloodthirster",
+      "height": 7.0,
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "special_attack__left_swing_02",
+        "special_attack__right_swing_01"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "fire": []
+    },
+    "herald": {
+      "source": "herald",
+      "height": 4.0,
+      "move": [
+        "move"
+      ],
+      "die": [
+        "death"
+      ],
+      "idle": [
+        "id",
+        "id2",
+        "id3"
+      ],
+      "melee": [
+        "mel1",
+        "mel2"
+      ],
+      "fire": []
+    },
+    "changer": {
+      "source": "changer",
       "height": 6.2,
       "idle": [
         "idle_1",
         "idle_2"
       ],
       "move": [
-        "run_1"
-      ],
-      "melee": [
-        "melee_1",
-        "melee_2",
-        "melee_3"
-      ],
-      "fire": [
-        "fire_left",
-        "fire_main"
-      ],
-      "die": [
-        "die"
-      ]
-    },
-    "daemon_lord": {
-      "source": "daemon_lord",
-      "height": 3.39,
-      "idle": [
-        "idle_1",
-        "idle_2",
-        "idle_3"
-      ],
-      "move": [
-        "run_1",
-        "single_player_talking_walk_1"
-      ],
-      "melee": [
-        "daemon_hammer_melee_1",
-        "daemon_hammer_melee_2",
-        "daemon_hammer_melee_3"
-      ],
-      "fire": [
-        "fire",
-        "moving_fire"
-      ],
-      "die": [
-        "die_1",
-        "die_2",
-        "die_3"
-      ]
-    },
-    "bloodthirster": {
-      "source": "bloodthirster",
-      "height": 9.39,
-      "idle": [
-        "fly_idle",
-        "idle_1",
-        "idle_2"
-      ],
-      "move": [
-        "fly_breakdown",
-        "fly_death"
-      ],
-      "melee": [
-        "melee_1",
-        "melee_2"
-      ],
-      "die": [
-        "die_1",
-        "fly_death"
-      ]
-    },
-    "herald": {
-      "source": "herald",
-      "height": 5.36,
-      "move": [
-        "move"
-      ],
-      "die": [
-        "death"
-      ]
-    },
-    "lord_of_change": {
-      "source": "lord_of_change",
-      "height": 11.78,
-      "idle": [
-        "fly_idle",
-        "idle_1",
-        "idle_2"
-      ],
-      "move": [
-        "dove_fly",
-        "fly_climb"
+        "move_1"
       ],
       "melee": [
         "melee_1",
@@ -365,16 +400,35 @@
         "melee_3"
       ],
       "die": [
-        "death_final",
         "die_1"
-      ]
+      ],
+      "fire": []
     },
     "juggernaut": {
       "source": "juggernaut",
       "height": 3.69,
       "idle": [
         "idle_1",
-        "idle_2",
+        "idle_2"
+      ],
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "fire": []
+    },
+    "alpha_hound": {
+      "source": "alpha_hound",
+      "height": 3.4,
+      "idle": [
+        "idle_1",
         "idle_3"
       ],
       "move": [
@@ -387,94 +441,82 @@
       ],
       "die": [
         "die_1"
-      ]
-    },
-    "fiend": {
-      "source": "fiend",
-      "height": 4.02,
-      "idle": [
-        "idle-2",
-        "idle-3",
-        "idle-4"
       ],
-      "move": [
-        "run",
-        "run 2"
-      ],
-      "melee": [
-        "melee",
-        "melee 2",
-        "melee 3"
-      ],
-      "die": [
-        "die"
-      ]
+      "fire": []
     },
     "bld_hq": {
       "source": "bld_hq",
-      "height": 9.5,
+      "height": 26,
       "idle": [
-        "idle_01"
+        "idle"
       ]
     },
     "bld_lesser_portal": {
       "source": "bld_lesser_portal",
-      "height": 4.84,
+      "height": 7.5,
       "idle": [
         "idle_01"
       ]
     },
     "bld_doom_pit": {
       "source": "bld_doom_pit",
-      "height": 13.21
+      "height": 16,
+      "idle": []
     },
-    "bld_greater_portal": {
-      "source": "bld_greater_portal",
-      "height": 11.7,
-      "idle": [
-        "idle"
-      ]
-    },
-    "bld_icon": {
-      "source": "bld_icon",
-      "height": 6.81,
-      "idle": [
-        "idle_1"
-      ]
-    },
-    "bld_circle": {
-      "source": "bld_circle",
-      "height": 4.18,
+    "bld_warpgate": {
+      "source": "bld_warpgate",
+      "height": 14,
       "idle": [
         "idle_01"
       ]
     },
-    "bld_listening_post": {
-      "source": "bld_listening_post",
-      "height": 9.6,
-      "idle": [
-        "idle"
-      ]
-    },
-    "bld_turret": {
-      "source": "bld_turret",
-      "height": 7.66,
-      "idle": [
-        "idle"
-      ]
-    },
-    "bld_eye": {
-      "source": "bld_eye",
-      "height": 1.87,
+    "bld_circle": {
+      "source": "bld_circle",
+      "height": 6,
       "idle": [
         "idle_01"
       ]
     },
     "bld_gateway": {
       "source": "bld_gateway",
-      "height": 7.17,
+      "height": 7.2,
       "idle": [
         "idle_01"
+      ]
+    },
+    "bld_icon": {
+      "source": "bld_icon",
+      "height": 12,
+      "idle": [
+        "idle_1"
+      ]
+    },
+    "bld_listening_post": {
+      "source": "bld_listening_post",
+      "height": 18,
+      "idle": [
+        "idle"
+      ]
+    },
+    "bld_turret": {
+      "source": "bld_turret",
+      "height": 11,
+      "idle": [
+        "idle"
+      ]
+    },
+    "bld_eye": {
+      "source": "bld_eye",
+      "height": 5,
+      "idle": [
+        "idle_01"
+      ]
+    },
+    "bld_maw": {
+      "source": "bld_maw",
+      "height": 15,
+      "idle": [
+        "IDLE"
       ]
     }
   },
@@ -488,12 +530,12 @@
     "ork_choppaboy*": "bloodletter",
     "mod_ork_choppaboy*": "bloodletter",
     "dae_choppaboy*": "bloodletter",
-    "ork_stormboy*": "fury",
-    "mod_ork_stormboy*": "fury",
-    "dae_stormboy*": "fury",
     "ork_nob*": "daemonette",
     "mod_ork_nob*": "daemonette",
     "dae_nob*": "daemonette",
+    "ork_stormboy*": "fury",
+    "mod_ork_stormboy*": "fury",
+    "dae_stormboy*": "fury",
     "ork_meganob*": "plaguebearer",
     "mod_ork_meganob*": "plaguebearer",
     "dae_meganob*": "plaguebearer",
@@ -503,15 +545,21 @@
     "ork_beastboy*": "flesh_hound",
     "mod_ork_beastboy*": "flesh_hound",
     "dae_beastboy*": "flesh_hound",
-    "ork_squighogboy*": "seeker",
-    "mod_ork_squighogboy*": "seeker",
-    "dae_squighogboy*": "seeker",
+    "ork_squighog*": "fiend",
+    "mod_ork_squighog*": "fiend",
+    "dae_squighog*": "fiend",
+    "ork_bombsquig*": "brimstone",
+    "mod_ork_bombsquig*": "brimstone",
+    "dae_bombsquig*": "brimstone",
     "ork_mekboy*": "lost_soul",
     "mod_ork_mekboy*": "lost_soul",
     "dae_mekboy*": "lost_soul",
     "ork_wurrboy*": "tzeentch_herald",
     "mod_ork_wurrboy*": "tzeentch_herald",
     "dae_wurrboy*": "tzeentch_herald",
+    "ork_wurrboyjaw*": "screamer",
+    "mod_ork_wurrboyjaw*": "screamer",
+    "dae_wurrboyjaw*": "screamer",
     "ork_deffdread*": "soul_grinder",
     "mod_ork_deffdread*": "soul_grinder",
     "dae_deffdread*": "soul_grinder",
@@ -521,35 +569,37 @@
     "ork_gunwagon*": "slaughterer",
     "mod_ork_gunwagon*": "slaughterer",
     "dae_gunwagon*": "slaughterer",
-    "ork_gorkanaut*": "daemon_lord",
-    "mod_ork_gorkanaut*": "daemon_lord",
-    "dae_gorkanaut*": "daemon_lord",
-    "ork_warbossuniq*": "bloodthirster",
-    "mod_ork_warbossuniq*": "bloodthirster",
-    "dae_warbossuniq*": "bloodthirster",
-    "ork_bbossuniq*": "herald",
-    "mod_ork_bbossuniq*": "herald",
-    "dae_bbossuniq*": "herald",
-    "ork_wurrboyuniq*": "lord_of_change",
-    "mod_ork_wurrboyuniq*": "lord_of_change",
-    "dae_wurrboyuniq*": "lord_of_change",
-    "ork_bbosssquiguniq*": "juggernaut",
-    "mod_ork_bbosssquiguniq*": "juggernaut",
-    "dae_bbosssquiguniq*": "juggernaut",
-    "ork_alphasquiguniq*": "fiend",
-    "mod_ork_alphasquiguniq*": "fiend",
-    "dae_alphasquiguniq*": "fiend",
+    "ork_gorkanaut*": "brass_scorpion",
+    "mod_ork_gorkanaut*": "brass_scorpion",
+    "dae_gorkanaut*": "brass_scorpion",
+    "ork_warboss*": "bloodthirster",
+    "mod_ork_warboss*": "bloodthirster",
+    "dae_warboss*": "bloodthirster",
+    "ork_bboss*": "herald",
+    "mod_ork_bboss*": "herald",
+    "dae_bboss*": "herald",
+    "ork_wurrboyuniq*": "changer",
+    "mod_ork_wurrboyuniq*": "changer",
+    "dae_wurrboyuniq*": "changer",
+    "ork_bbosssquig*": "juggernaut",
+    "mod_ork_bbosssquig*": "juggernaut",
+    "dae_bbosssquig*": "juggernaut",
+    "ork_alphasquig*": "alpha_hound",
+    "mod_ork_alphasquig*": "alpha_hound",
+    "dae_alphasquig*": "alpha_hound",
     "bdg_dae_hq*": "bld_hq",
     "bdg_dae_headquarter*": "bld_hq",
     "bdg_dae_production1*": "bld_lesser_portal",
     "bdg_dae_production2*": "bld_doom_pit",
     "bdg_dae_prodcution2*": "bld_doom_pit",
-    "bdg_dae_production3*": "bld_greater_portal",
-    "bdg_dae_banner*": "bld_icon",
-    "bdg_dae_healingpost*": "bld_circle",
+    "bdg_dae_production3*": "bld_warpgate",
+    "bdg_dae_workshop*": "bld_circle",
+    "bdg_dae_gorkanaut*": "bld_gateway",
+    "bdg_dae_powergenerator*": "bld_icon",
     "bdg_dae_listeningpost*": "bld_listening_post",
-    "bdg_dae_turretsmall*": "bld_turret",
-    "bdg_dae_rok*": "bld_eye",
-    "bdg_dae_workshop*": "bld_gateway"
+    "bdg_dae_mekgun*": "bld_turret",
+    "bdg_dae_banner*": "bld_eye",
+    "bdg_dae_squighut*": "bld_maw",
+    "bdg_dae_squiqhut*": "bld_maw"
   }
 }

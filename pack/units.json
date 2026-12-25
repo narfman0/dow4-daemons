@@ -1,32 +1,19 @@
 {
   "units": [
-    {
-      "id": "unit_dae_bloodthirster",
-      "donor": "unit_ork_warbossuniq_default"
-    },
-    {
-      "id": "unit_dae_herald",
-      "donor": "unit_ork_bbossuniq_default"
-    },
-    {
-      "id": "unit_dae_changer",
-      "donor": "unit_ork_wurrboyuniq_default"
-    },
-    {
-      "id": "unit_dae_juggernaut",
-      "donor": "unit_ork_bbosssquiguniq_default"
-    }
+    {"id": "unit_dae_bloodthirster", "donor": "unit_ork_warbossuniq_default"},
+    {"id": "unit_dae_herald", "donor": "unit_ork_bbossuniq_default"},
+    {"id": "unit_dae_changer", "donor": "unit_ork_wurrboyuniq_default"},
+    {"id": "unit_dae_juggernaut", "donor": "unit_ork_bbosssquiguniq_default"}
   ],
   "stats": {
-    "unit_ork_gretchin": { "hp": 1.3, "speed": 0.9, "damage": 0.7 },
-    "unit_ork_shootaboy": { "hp": 0.9, "damage": 0.9 },
-    "unit_ork_choppaboy": { "hp": 1.1, "damage": 1.2, "cost": 1.15 },
-    "unit_ork_stormboy": { "hp": 0.9, "speed": 1.1 },
-    "unit_ork_nob": { "hp": 0.85, "speed": 1.25, "damage": 1.1 },
-    "unit_ork_meganob": { "hp": 1.3, "speed": 0.85 },
-    "unit_ork_flashgitz": { "damage": 1.15, "speed": 0.95 },
-    "unit_ork_beastboy": { "speed": 1.15, "damage": 1.1 },
-    "unit_ork_deffdread": { "hp": 1.1 },
-    "unit_ork_gunwagon": { "hp": 1.1, "speed": 0.9 }
+    "unit_ork_gretchin": {"hp": 1.3, "speed": 0.9, "damage": 0.7},
+    "unit_ork_shootaboy": {"hp": 0.9, "damage": 0.9, "cost": 0.9},
+    "unit_ork_choppaboy": {"hp": 1.2, "speed": 1.05, "damage": 1.2, "cost": 1.25},
+    "unit_ork_stormboy": {"hp": 0.8, "speed": 1.15, "cost": 0.9},
+    "unit_ork_meganob": {"hp": 1.1, "speed": 0.9},
+    "unit_ork_flashgitz": {"damage": 1.15, "speed": 0.95},
+    "unit_ork_beastboy": {"hp": 0.85, "speed": 1.15, "damage": 1.1},
+    "unit_ork_deffdread": {"hp": 1.25, "cost": 1.2},
+    "unit_ork_gunwagon": {"speed": 0.9}
   }
 }

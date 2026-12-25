@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Chaos Daemons** as its own entry in the
 skirmish lobby, playing on the Orks rules. Single-player skirmish only.
 
-**Status:** Names and commanders only so far: units and buildings still look and play like the donor's.
+**Status:** Data tables are drafted for every unit, commander and most buildings (33 model sources with loadouts and clips, names, numbers, voice table), checked only against file and clip names. No art has been built or looked at yet: in the game the faction still looks and sounds like Orks with its own names, commanders and numbers.
 
 ## Commanders
 
@@ -33,12 +33,14 @@ skirmish lobby, playing on the Orks rules. Single-player skirmish only.
 | Soul Grinder | `unit_ork_deffdread*` |
 | Plague Drone | `unit_ork_deffkopta*` |
 | Skull Cannon | `unit_ork_gunwagon*` |
-| Daemon Lord | `unit_ork_gorkanaut*` |
+| Brass Scorpion | `unit_ork_gorkanaut*` |
 | Bloodthirster | `unit_ork_warbossuniq*` |
 | Herald | `unit_ork_bbossuniq*` |
 | Lord of Change | `unit_ork_wurrboyuniq*` |
 | Herald on Juggernaut | `unit_ork_bbosssquiguniq*` |
 | Alpha Flesh Hound | `unit_ork_alphasquiguniq*` |
+| Screamer | `unit_ork_wurrboyjaw*` |
+| Target Dummy | `unit_ork_targetdummy*` |
 
 ## Buildings
 
@@ -59,6 +61,9 @@ skirmish lobby, playing on the Orks rules. Single-player skirmish only.
 | Kennels | `bdg_ork_squighut*` |
 | Warpfire Turret | `bdg_ork_turretsmall*` |
 | Hell Forge | `bdg_ork_workshop*` |
+| Scorpion Pit | `bdg_ork_gorkanaut*` |
+| Bone Barricade | `bdg_ork_cover*` |
+| Brass Gate | `bdg_ork_gate*` |
 
 ## Install
 
