@@ -1,6 +1,13 @@
 {
   "race": "daemons",
   "teamcolour": "deamons_race/daemons_of_chaos_undivided.teamcolour",
+  "cards": {"chopaboy": "bloodletter"},
+  "_donor_look": {
+    "bdg_dae_cover*": "no barricade among the race's structure models; cover keeps the donor's shape so it reads as cover",
+    "bdg_dae_gate*": "no gate among the race's structure models; a gate has to line up with the donor's wall pieces",
+    "bdg_dae_powernode*": "the map's resource point (corner, edge and open variants): no source model fits the generator sites",
+    "bdg_dae_healingpost*": "no structure model left: of the race's 12, sacrifice_slab and maledictum do not load and the other 10 are in use"
+  },
   "models": {
     "nurgling": {
       "source": "daemon_nurgling", "donor": ["gretchin"],
@@ -15,7 +22,7 @@
     "bloodletter": {
       "source": "daemon_bloodletters", "donor": ["choppaboy"],
       "args": "--show blood_letter_body,head_01,deamon_sword_01 --clips fb_idle_stand_01,fb_idle_stand_02,fb_run,fb_melee_attack_01,fb_melee_attack_02,fb_melee_attack_03,fb_death",
-      "mapping": {"height": 3.69, "idle": ["fb_idle_stand_01", "fb_idle_stand_02"], "move": ["fb_run"], "melee": ["fb_melee_attack_01", "fb_melee_attack_02", "fb_melee_attack_03"], "fire": [], "die": ["fb_death"]}
+      "mapping": {"height": 2.7, "idle": ["fb_idle_stand_01", "fb_idle_stand_02"], "move": ["fb_run"], "melee": ["fb_melee_attack_01", "fb_melee_attack_02", "fb_melee_attack_03"], "fire": [], "die": ["fb_death"]}
     },
     "daemonette": {
       "source": "daemon_daemonette", "donor": ["nob"],
@@ -25,12 +32,12 @@
     "fury": {
       "source": "daemon_fury", "donor": ["stormboy"],
       "args": "--show blood_letter_body,head_02,bloodthirster_wing_l,bloodthirster_wing_r --clips fb_idle_stand_01,fb_idle_stand_02,fb_run,fb_melee_attack_01,fb_melee_attack_02,fb_melee_attack_03,fb_death",
-      "mapping": {"height": 4.18, "idle": ["fb_idle_stand_01", "fb_idle_stand_02"], "move": ["fb_run"], "melee": ["fb_melee_attack_01", "fb_melee_attack_02", "fb_melee_attack_03"], "fire": [], "die": ["fb_death"]}
+      "mapping": {"height": 3.2, "idle": ["fb_idle_stand_01", "fb_idle_stand_02"], "move": ["fb_run"], "melee": ["fb_melee_attack_01", "fb_melee_attack_02", "fb_melee_attack_03"], "fire": [], "die": ["fb_death"]}
     },
     "plaguebearer": {
       "source": "daemon_plague_bearer", "donor": ["meganob"],
       "args": "--vis vis_body_01,vis_head_01,vis_sword_01 --clips idle_01,idle_02,move_01,melee_attack_01,melee_attack_02,melee_attack_03,death",
-      "mapping": {"height": 2.2, "idle": ["idle_01", "idle_02"], "move": ["move_01"], "melee": ["melee_attack_01", "melee_attack_02", "melee_attack_03"], "fire": [], "die": ["death"]}
+      "mapping": {"height": 2.6, "idle": ["idle_01", "idle_02"], "move": ["move_01"], "melee": ["melee_attack_01", "melee_attack_02", "melee_attack_03"], "fire": [], "die": ["death"]}
     },
     "blue_horror": {
       "source": "daemon_horror_black_blue", "donor": ["flashgitz"],
@@ -44,8 +51,9 @@
     },
     "fiend": {
       "source": "daemon_fiend", "donor": ["squighog"],
-      "args": "--clips idle-2,idle-3,run,melee,die",
-      "mapping": {"height": 3.0, "idle": ["idle-2", "idle-3"], "move": ["run"], "melee": ["melee"], "fire": [], "die": ["die"]}
+      "hide": [],
+      "clips": ["idle-2", "idle-3", "idle-4", "run", "run 2", "run 3", "melee", "melee 2", "melee 3", "die"],
+      "mapping": {"height": 3.0, "idle": ["idle-2", "idle-3", "idle-4"], "move": ["run", "run 2", "run 3"], "melee": ["melee", "melee 2", "melee 3"], "fire": [], "die": ["die"]}
     },
     "brimstone": {
       "source": "daemon_horror_black_yellow", "donor": ["bombsquig"],
@@ -65,12 +73,12 @@
     "screamer": {
       "source": "daemon_screamer", "donor": ["wurrboyjaw"],
       "args": "--clips idle_1,idle_2,move_glide,melee_attack_1,melee_attack_2,melee_attack_3,die_1",
-      "mapping": {"height": 0.75, "idle": ["idle_1", "idle_2"], "move": ["move_glide"], "melee": ["melee_attack_1", "melee_attack_2", "melee_attack_3"], "fire": [], "die": ["die_1"]}
+      "mapping": {"height": 0.75, "idle": ["idle_1", "idle_2"], "move": ["move_glide"], "melee": ["melee_attack_1", "melee_attack_2", "melee_attack_3"], "fire": [], "die": ["die_1"], "lift": -1.6}
     },
     "soul_grinder": {
       "source": "daemon_soul_grinder", "donor": ["deffdread"],
       "args": "--clips idle_1,idle_2,run_1,melee_1,melee_2,melee_3,die",
-      "mapping": {"height": 6.0, "idle": ["idle_1", "idle_2"], "move": ["run_1"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": [], "die": ["die"]}
+      "mapping": {"height": 6.8, "idle": ["idle_1", "idle_2"], "move": ["run_1"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": [], "die": ["die"]}
     },
     "blight_drone": {
       "source": "daemon_blight_drone", "donor": ["deffkopta"],
@@ -100,7 +108,7 @@
     "changer": {
       "source": "daemon_lord_of_change", "donor": ["wurrboyuniq"],
       "args": "--vis vis_body,vis_sword --clips idle_1,idle_2,move_1,melee_1,melee_2,melee_3,die_1",
-      "mapping": {"height": 6.2, "idle": ["idle_1", "idle_2"], "move": ["move_1"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": [], "die": ["die_1"]}
+      "mapping": {"height": 6.2, "idle": ["idle_1", "idle_2"], "move": ["move_1"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": [], "die": ["die_1"], "lift": -1.0}
     },
     "juggernaut": {
       "source": "daemon_juggernaut", "donor": ["bbosssquig"],
@@ -113,7 +121,7 @@
       "mapping": {"height": 3.4, "idle": ["idle_1", "idle_3"], "move": ["run_1"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": [], "die": ["die_1"]}
     },
     "bld_hq": {
-      "source": "daemons_greater_portal", "donor": ["hq", "headquarter"], "building": true,
+      "source": "daemons_greater_portal", "donor": ["hq"], "building": true,
       "args": "--clips idle",
       "mapping": {"height": 26, "idle": ["idle"]}
     },
@@ -123,7 +131,7 @@
       "mapping": {"height": 7.5, "idle": ["idle_01"]}
     },
     "bld_doom_pit": {
-      "source": "doom_pit", "donor": ["production2", "prodcution2"], "building": true,
+      "source": "doom_pit", "donor": ["production2"], "building": true,
       "args": "--clips die",
       "mapping": {"height": 16, "idle": []}
     },
@@ -144,28 +152,29 @@
     },
     "bld_icon": {
       "source": "daemons_icon", "donor": ["powergenerator"], "building": true,
-      "args": "--clips idle_1",
-      "mapping": {"height": 12, "idle": ["idle_1"]}
+      "clips": [],
+      "mapping": {"height": 12, "idle": []}
     },
     "bld_listening_post": {
       "source": "daemons_listening_post", "donor": ["listeningpost"], "building": true,
-      "args": "--clips idle",
-      "mapping": {"height": 18, "idle": ["idle"]}
+      "clips": [],
+      "mapping": {"height": 18, "idle": []}
     },
     "bld_turret": {
       "source": "daemon_turret", "donor": ["mekgun"], "building": true,
-      "args": "--clips idle",
-      "mapping": {"height": 11, "idle": ["idle"]}
+      "clips": [],
+      "mapping": {"height": 11, "idle": []}
     },
     "bld_eye": {
       "source": "eye_of_terror", "donor": ["banner"], "building": true,
       "args": "--clips idle_01",
-      "mapping": {"height": 5, "idle": ["idle_01"]}
+      "mapping": {"height": 5, "idle": ["idle_01"], "lift": -0.8}
     },
-    "bld_maw": {
-      "source": "daemon_hell_spawn", "donor": ["squighut", "squiqhut"], "building": true,
-      "args": "--clips idle",
-      "mapping": {"height": 15, "idle": ["IDLE"]}
+    "bld_obelisks": {
+      "source": "daemons_greater_portal", "donor": ["squighut"], "building": true,
+      "show": ["object03"],
+      "clips": [],
+      "mapping": {"height": 8, "idle": []}
     }
   }
 }
