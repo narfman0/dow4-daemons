@@ -53,7 +53,7 @@
       "source": "daemon_fiend", "donor": ["squighog"],
       "hide": [],
       "clips": ["idle-2", "idle-3", "idle-4", "run", "run 2", "run 3", "melee", "melee 2", "melee 3", "die"],
-      "mapping": {"height": 3.0, "idle": ["idle-2", "idle-3", "idle-4"], "move": ["run", "run 2", "run 3"], "melee": ["melee", "melee 2", "melee 3"], "fire": [], "die": ["die"]}
+      "mapping": {"height": 3.0, "yaw": 180, "idle": ["idle-2", "idle-3", "idle-4"], "move": ["run", "run 2", "run 3"], "melee": ["melee", "melee 2", "melee 3"], "fire": [], "die": ["die"]}
     },
     "brimstone": {
       "source": "daemon_horror_black_yellow", "donor": ["bombsquig"],
