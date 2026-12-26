@@ -1,7 +1,7 @@
 {
   "id": "dae",
   "name": "Chaos Daemons",
-  "value": 13,
+  "value": 25,
   "donor": "Ork",
   "hud": { "sprites": ["ORK_", "OKR_", "WAAAGH"], "from": [10, 70], "to": 355, "sat": 0.95, "val": 0.75 },
   "heroes": [
