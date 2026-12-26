@@ -1,6 +1,7 @@
 {
   "race": "daemons",
   "teamcolour": "deamons_race/daemons_of_chaos_undivided.teamcolour",
+  "surface": {"organic": true},
   "cards": {"chopaboy": "bloodletter"},
   "_donor_look": {
     "bdg_dae_cover*": "no barricade among the race's structure models; cover keeps the donor's shape so it reads as cover",
@@ -76,12 +77,12 @@
       "mapping": {"height": 0.75, "idle": ["idle_1", "idle_2"], "move": ["move_glide"], "melee": ["melee_attack_1", "melee_attack_2", "melee_attack_3"], "fire": [], "die": ["die_1"], "lift": -1.6}
     },
     "soul_grinder": {
-      "source": "daemon_soul_grinder", "donor": ["deffdread"],
+      "source": "daemon_soul_grinder", "surface": {"organic": false}, "donor": ["deffdread"],
       "args": "--clips idle_1,idle_2,run_1,melee_1,melee_2,melee_3,die",
       "mapping": {"height": 6.8, "idle": ["idle_1", "idle_2"], "move": ["run_1"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": [], "die": ["die"]}
     },
     "blight_drone": {
-      "source": "daemon_blight_drone", "donor": ["deffkopta"],
+      "source": "daemon_blight_drone", "surface": {"organic": false}, "donor": ["deffkopta"],
       "args": "--clips idle_2,idle_3,move,fire_1,die_1",
       "mapping": {"height": 2.45, "idle": ["idle_2", "idle_3"], "move": ["move"], "melee": [], "fire": ["fire_1"], "die": ["die_1"]}
     },
@@ -91,7 +92,7 @@
       "mapping": {"height": 5.0, "idle": ["idle_1", "idle_2"], "move": ["run_1"], "melee": ["melee_1", "melee_2"], "fire": ["fire_main", "fire_left"], "die": ["die"]}
     },
     "brass_scorpion": {
-      "source": "daemon_greater_brass_scorpion", "donor": ["gorkanaut"],
+      "source": "daemon_greater_brass_scorpion", "surface": {"organic": false}, "donor": ["gorkanaut"],
       "args": "--clips idle_1,idle_2,run_1,melee_1,melee_2,melee_3,fire_main,fire_left,die",
       "mapping": {"height": 8.0, "idle": ["idle_1", "idle_2"], "move": ["run_1"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["fire_main", "fire_left"], "die": ["die"]}
     },
@@ -111,7 +112,7 @@
       "mapping": {"height": 6.2, "idle": ["idle_1", "idle_2"], "move": ["move_1"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": [], "die": ["die_1"], "lift": -1.0}
     },
     "juggernaut": {
-      "source": "daemon_juggernaut", "donor": ["bbosssquig"],
+      "source": "daemon_juggernaut", "surface": {"organic": false}, "donor": ["bbosssquig"],
       "args": "--show juggernaut_torso,bloodletter_body,bloodletter_head_leader,hellblade --clips idle_1,idle_2,run_1,melee_1,melee_2,melee_3,die_1",
       "mapping": {"height": 3.69, "idle": ["idle_1", "idle_2"], "move": ["run_1"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": [], "die": ["die_1"]}
     },
