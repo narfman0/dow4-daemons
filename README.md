@@ -96,7 +96,7 @@ skirmish lobby, playing on the Orks rules. Single-player skirmish only.
 
 ## State on 2026-12-25
 
-- **Models:** 30 of 33 shown in the last showcase run (never drawn: `bld_gateway`, `daemonette`).
+- **Models:** 31 of 33 shown in the last showcase run (never drawn: `bld_gateway`).
 - **Skirmish AI:** last test match **won** (the pack on VeryHard with two stock allies against three VeryEasy opponents, one map, about ten minutes): 28 structures, 3 production buildings, 4 upgrade stages, 15 units of 4 kinds.
 - **Resource:** **Warp Favour** (in the Ork meter's slot; its levels work as the Ork meter's do). Earned from enemies killed and from the pack's own losses: per kill 0.09 a model, 0.6 a vehicle, 0.6 a building, 0.2 a manned building, 1.2 a hero; per loss 0.09 a model, 0.6 a vehicle, 1.2 a hero. The donor's own income is off for this faction. The numbers live in `pack/pack.json` (`resource`) and nowhere else. They were scaled so the faction lands where its donor does after ten minutes; the last check match ended at 40 of 70. One match is a range check, not proof of balance.
 - **Lobby number:** `value` in `pack/pack.json` is a wish. The plugin hands the numbers out when the game starts and moves the faction to a free one if another mod holds it.
