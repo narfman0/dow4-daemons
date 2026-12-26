@@ -1,0 +1,39 @@
+{
+  "pack": "dae",
+  "run": "t03-dae",
+  "base": {"run": "s03-dae", "shot": 6},
+  "match": {"run": "m02-dae", "shot": 10, "crop": [700, 100, 2200, 990]},
+  "units": [
+    ["bloodthirster", "Bloodthirster", "s03-dae"],
+    ["changer", "Lord of Change", "t02-dae"],
+    ["herald", "Herald", "t02-dae"],
+    ["juggernaut", "Herald on Juggernaut"],
+    ["tzeentch_herald", "Herald of Tzeentch"],
+    ["nurgling", "Nurglings"],
+    ["horror", "Pink Horrors"],
+    ["blue_horror", "Blue Horrors"],
+    ["brimstone", "Brimstone Horrors"],
+    ["bloodletter", "Bloodletters"],
+    ["fury", "Furies", "t02-dae"],
+    ["flesh_hound", "Flesh Hounds"],
+    ["alpha_hound", "Alpha Flesh Hound", "t02-dae"],
+    ["fiend", "Fiends", "s03-dae"],
+    ["lost_soul", "Lost Soul"],
+    ["blight_drone", "Blight Drone"],
+    ["slaughterer", "Blood Slaughterer"],
+    ["brass_scorpion", "Brass Scorpion"]
+  ],
+  "buildings": [
+    ["bld_hq", "Warp Rift"],
+    ["bld_lesser_portal", "Daemon Gate"],
+    ["bld_doom_pit", "Blood Pit", "s03-dae"],
+    ["bld_warpgate", "Warp Arch", "s03-dae"],
+    ["bld_eye", "Eye of Terror"],
+    ["bld_circle", "Ritual Circle"],
+    ["bld_obelisks", "Obelisk Rows"],
+    ["bld_listening_post", "Warp Beacon"],
+    ["bld_turret", "Claw Obelisk"],
+    ["bld_icon", "Warp Conduit"]
+  ],
+  "missing": ["Soul Grinder", "Plaguebearers", "Daemonettes"]
+}
