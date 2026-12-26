@@ -303,7 +303,16 @@
         "die_1"
       ],
       "height": 2.45,
-      "melee": []
+      "melee": [],
+      "aim": [
+        {
+          "yaw": "auto_cannon_horizontal_bone",
+          "arc": 60,
+          "pitch": [
+            "auto_cannon_vertical_bone"
+          ]
+        }
+      ]
     },
     "slaughterer": {
       "source": "slaughterer",

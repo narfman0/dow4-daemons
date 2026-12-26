@@ -84,7 +84,7 @@
     "blight_drone": {
       "source": "daemon_blight_drone", "surface": {"organic": false}, "donor": ["deffkopta"],
       "args": "--clips idle_2,idle_3,move,fire_1,die_1",
-      "mapping": {"height": 2.45, "idle": ["idle_2", "idle_3"], "move": ["move"], "melee": [], "fire": ["fire_1"], "die": ["die_1"]}
+      "mapping": {"height": 2.45, "idle": ["idle_2", "idle_3"], "move": ["move"], "melee": [], "fire": ["fire_1"], "die": ["die_1"], "aim": [{"yaw": "auto_cannon_horizontal_bone", "arc": 60, "pitch": ["auto_cannon_vertical_bone"]}]}
     },
     "slaughterer": {
       "source": "daemon_blood_slaughterer", "donor": ["gunwagon"],
