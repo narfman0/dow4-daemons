@@ -33,5 +33,24 @@
       "card": "juggernaut",
       "blurb": "Mounted herald (Beastboss on Squigosaur rules)."
     }
-  ]
+  ],
+  "resource": {
+    "name": "Warp Favour",
+    "blurb": "The gods watch the slaughter: every death your host deals or suffers earns their favour.",
+    "donorIncome": false,
+    "income": {
+      "kill": {
+        "model": 0.09,
+        "vehicle": 0.6,
+        "structure": 0.6,
+        "manable": 0.2,
+        "hero": 1.2
+      },
+      "loss": {
+        "model": 0.09,
+        "vehicle": 0.6,
+        "hero": 1.2
+      }
+    }
+  }
 }
