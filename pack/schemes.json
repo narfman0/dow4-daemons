@@ -1,0 +1,10 @@
+[
+  {"id": "daemonsofchaosundivided", "name": "Daemons of Chaos Undivided", "primary": [104, 93, 82], "secondary": [99, 8, 8], "trim": [169, 92, 62]},
+  {"id": "scheme0", "name": "Beasts of Apocalypse", "primary": [103, 28, 10], "secondary": [4, 3, 2], "trim": [199, 54, 43]},
+  {"id": "scheme1", "name": "Daemonic Scourge", "primary": [146, 104, 80], "secondary": [210, 156, 104], "trim": [142, 133, 144]},
+  {"id": "scheme3", "name": "Incursion of Shadows", "primary": [14, 12, 24], "secondary": [28, 30, 35], "trim": [31, 0, 0]},
+  {"id": "daemonsofkhorne", "name": "Daemons of Khorne", "primary": [124, 16, 18], "secondary": [213, 12, 12], "trim": [221, 70, 4]},
+  {"id": "daemonsofnurgle", "name": "Daemons of Nurgle", "primary": [124, 112, 40], "secondary": [73, 133, 87], "trim": [115, 99, 71]},
+  {"id": "daemonsofslaanesh", "name": "Daemons of Slaanesh", "primary": [100, 47, 103], "secondary": [248, 42, 129], "trim": [108, 73, 149]},
+  {"id": "daemonsoftzeentch", "name": "Daemons of Tzeentch", "primary": [49, 99, 156], "secondary": [152, 106, 204], "trim": [255, 214, 63]}
+]
