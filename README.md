@@ -122,16 +122,24 @@ The download is code and tables only: it brings no models, unit pictures or voic
 the one whose rules it uses. The look in the pictures here comes from files you build yourself from your own copy of
 the source mod ([dow4-factions, Art](https://github.com/narfman0/dow4-factions#art)).
 
-## Better models, if you own Battlesector
+## Better models, if you own Battlesector or Space Marine 2
 
-`python better_models.py` replaces the six Khorne models: Bloodletter, Flesh Hound, Alpha Hound, Juggernaut, Soul Grinder, Bloodthirster
-with models made from your own copy of Warhammer 40,000: Battlesector and its Daemons of Khorne DLC. It finds both games through
-Steam (and offers to open Steam's install window if Battlesector is missing), asks before it does anything, and puts the
-models into this pack's `models/override/` folder in the game. `--check` only looks, `--remove` brings the pack's own models
-back. It needs Python 3 and [dow4-factions](https://github.com/narfman0/dow4-factions) cloned next to this repository.
+`python better_models.py` makes better models from your own copy of these games:
 
-Nothing of Battlesector is in this repository. Its licence (section 3.4 of the End Users Agreement in its folder) does not
-allow copying or reusing its content, so using this is your decision; do not pass the converted models on.
+| Your game | Units |
+|---|---|
+| Warhammer 40,000: Space Marine 2 | 1: Changer of Ways (its Lord of Change) |
+| Warhammer 40,000: Battlesector with its Daemons of Khorne DLC | 6: Bloodletter, Flesh Hound, Alpha Hound, Juggernaut, Soul Grinder, Bloodthirster |
+
+The script finds the games through Steam, asks before it does anything, and puts the models into this pack's
+`models/override/` folder in the game. `--check` only looks, `--remove` brings the pack's own models back, `--without
+sm2` or `--without battlesector` leaves a game out. It needs Python 3 and
+[dow4-factions](https://github.com/narfman0/dow4-factions) cloned next to this repository. Space Marine 2 also needs its
+free Mod Tools (in Steam under Tools) and the .NET 8 SDK.
+
+Nothing of either game is in this repository. Their licences (Battlesector: section 3.4 of the End Users Agreement in
+its folder; Space Marine 2: its EULA in Steam) do not allow copying or reusing their content, so using this is your
+decision; do not pass the converted models on.
 
 ## What is in this repository
 
