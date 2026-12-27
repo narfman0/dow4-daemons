@@ -503,7 +503,7 @@
     },
     "bld_icon": {
       "source": "bld_icon",
-      "idle": [],
+      "idle": ["idle_1"],
       "height": 12
     },
     "bld_listening_post": {
