@@ -6,7 +6,7 @@
   "units": [
     ["bloodthirster", "Bloodthirster"],
     ["changer", "Lord of Change"],
-    ["herald", "Herald"],
+    ["herald", "Herald of Slaanesh"],
     ["juggernaut", "Herald on Juggernaut", "rt4-dae"],
     ["tzeentch_herald", "Herald of Tzeentch", "bs4-dae"],
     ["nurgling", "Nurglings"],
@@ -19,7 +19,7 @@
     ["alpha_hound", "Alpha Flesh Hound", "rt4-dae"],
     ["fiend", "Fiends", "bs4-dae"],
     ["lost_soul", "Lost Soul"],
-    ["blight_drone", "Blight Drone"],
+    ["blight_drone", "Blight Drones"],
     ["slaughterer", "Blood Slaughterer"],
     ["brass_scorpion", "Brass Scorpion"],
     ["soul_grinder", "Soul Grinder"],

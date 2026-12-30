@@ -14,7 +14,7 @@ skirmish lobby, playing on the Orks rules. Skirmish; online play is experimental
 | Commander | Rules of | |
 |---|---|---|
 | Bloodthirster | `unit_ork_warbossuniq_default` | Greater daemon of war (Warboss rules). |
-| Herald | `unit_ork_bbossuniq_default` | Leads the lesser daemons (Beastboss rules). |
+| Herald of Slaanesh | `unit_ork_bbossuniq_default` | Leads the lesser daemons (Beastboss rules). |
 | Lord of Change | `unit_ork_wurrboyuniq_default` | Greater daemon of sorcery (Weirdboy rules). |
 | Herald on Juggernaut | `unit_ork_bbosssquiguniq_default` | Mounted herald (Beastboss on Squigosaur rules). |
 
@@ -34,16 +34,44 @@ skirmish lobby, playing on the Orks rules. Skirmish; online play is experimental
 | Lost Soul | `unit_ork_mekboy*` |
 | Herald of Tzeentch | `unit_ork_wurrboy*` |
 | Soul Grinder | `unit_ork_deffdread*` |
-| Blight Drone | `unit_ork_deffkopta*` |
+| Blight Drones | `unit_ork_deffkopta*` |
 | Blood Slaughterer | `unit_ork_gunwagon*` |
 | Brass Scorpion | `unit_ork_gorkanaut*` |
 | Bloodthirster | `unit_ork_warbossuniq*` |
-| Herald | `unit_ork_bbossuniq*` |
+| Herald of Slaanesh | `unit_ork_bbossuniq*` |
 | Lord of Change | `unit_ork_wurrboyuniq*` |
 | Herald on Juggernaut | `unit_ork_bbosssquiguniq*` |
 | Alpha Flesh Hound | `unit_ork_alphasquiguniq*` |
 | Screamer | `unit_ork_wurrboyjaw*` |
 | Target Dummy | `unit_ork_targetdummy*` |
+
+## Abilities
+
+*Built on 2026-12-30 and not tested in a match yet; it needs a shared plugin newer than 0.4.7.* Every unit has abilities that fit the Daemons.
+They are built from abilities of the stock game (all factions) with own numbers, names and texts; their effects and sounds are stock.
+
+| Who | Ability |
+|---|---|
+| Nurglings, Lost Soul | Soul Mending: repairs vehicles and buildings, the Lost Soul faster |
+| Pink Horrors | **Splitting Flesh** (always on): lost members come back one by one, free; Brimstone Bomb with their leader |
+| Bloodletters | **Hunger for Skulls** with their leader: +25 % damage and more armour penetration for 8 s |
+| Furies | Swoop |
+| Plaguebearers | **Creeping Rot** (always on): enemies within 15 m keep losing health and armour |
+| Blue Horrors | **Fires of Spite**: 35 % faster fire for 8 s |
+| Flesh Hounds | **Pounce**: a jump of up to 25 m onto the enemy |
+| Fiends | **Stupefying Musk**: enemies within 25 m are slower and deal less damage for 8 s |
+| Herald of Tzeentch | Loose a Screamer: it flies at the enemy and bursts |
+| Soul Grinder | **Grind Souls**: kills one enemy near it and heals itself |
+| Blight Drones | **Corroding Fog**: enemies within 50 m take 15 % more damage and lose armour for 8 s |
+| Blood Slaughterer | **Wards of Blood**: takes 35 % less damage for 8 s |
+| Brass Scorpion | Scorpion Charge; Engine Fury: triple fire at the cost of its own health |
+| Bloodthirster | **Descent of Wrath**: dives up to 40 m onto the enemy; **Blind Rage** (equipment): +50 % damage for 30 s, and for the first 12 s he takes no orders; Axe of Khorne, Cinder Storm |
+| Herald of Slaanesh | **Chaos Cry**: more damage around her; Summon Brimstone Horrors, Rending Strike, Sweeping Claws |
+| Lord of Change | **Bolt of Change**: area damage at up to 50 m; **Veil of Fate** (always on): Daemons near him take 10 % less damage |
+| Herald on Juggernaut | **Rage of Khorne**: more damage around him; **Loose the Hounds**: calls a pack of Flesh Hounds; Brass Trample, Daunting Roar |
+
+Upgrades, research, stratagems and abilities have pictures of the pack's own; none of the Orks' is left. The research *Gathering Storm*, which did
+nothing for this faction, is off the menu.
 
 ## Buildings
 
@@ -76,12 +104,12 @@ skirmish lobby, playing on the Orks rules. Skirmish; online play is experimental
 
 | | | |
 |---|---|---|
-| ![Bloodthirster](docs/units/bloodthirster.jpg)<br>Bloodthirster | ![Lord of Change](docs/units/changer.jpg)<br>Lord of Change | ![Herald](docs/units/herald.jpg)<br>Herald |
+| ![Bloodthirster](docs/units/bloodthirster.jpg)<br>Bloodthirster | ![Lord of Change](docs/units/changer.jpg)<br>Lord of Change | ![Herald](docs/units/herald.jpg)<br>Herald of Slaanesh |
 | ![Herald on Juggernaut](docs/units/juggernaut.jpg)<br>Herald on Juggernaut | ![Herald of Tzeentch](docs/units/tzeentch_herald.jpg)<br>Herald of Tzeentch | ![Nurglings](docs/units/nurgling.jpg)<br>Nurglings |
 | ![Pink Horrors](docs/units/horror.jpg)<br>Pink Horrors | ![Blue Horrors](docs/units/blue_horror.jpg)<br>Blue Horrors | ![Brimstone Horrors](docs/units/brimstone.jpg)<br>Brimstone Horrors |
 | ![Bloodletters](docs/units/bloodletter.jpg)<br>Bloodletters | ![Furies](docs/units/fury.jpg)<br>Furies | ![Flesh Hounds](docs/units/flesh_hound.jpg)<br>Flesh Hounds |
 | ![Alpha Flesh Hound](docs/units/alpha_hound.jpg)<br>Alpha Flesh Hound | ![Fiends](docs/units/fiend.jpg)<br>Fiends | ![Lost Soul](docs/units/lost_soul.jpg)<br>Lost Soul |
-| ![Blight Drone](docs/units/blight_drone.jpg)<br>Blight Drone | ![Blood Slaughterer](docs/units/slaughterer.jpg)<br>Blood Slaughterer | ![Brass Scorpion](docs/units/brass_scorpion.jpg)<br>Brass Scorpion |
+| ![Blight Drone](docs/units/blight_drone.jpg)<br>Blight Drones | ![Blood Slaughterer](docs/units/slaughterer.jpg)<br>Blood Slaughterer | ![Brass Scorpion](docs/units/brass_scorpion.jpg)<br>Brass Scorpion |
 | ![Soul Grinder](docs/units/soul_grinder.jpg)<br>Soul Grinder | ![Plaguebearers](docs/units/plaguebearer.jpg)<br>Plaguebearers | ![Daemonettes](docs/units/daemonette.jpg)<br>Daemonettes |
 
 ### Building pictures
