@@ -3,35 +3,35 @@
   "name": "Chaos Daemons",
   "value": 25,
   "donor": "Ork",
-  "hud": { "sprites": ["ORK_", "OKR_", "WAAAGH"], "from": [10, 70], "to": 355, "sat": 0.95, "val": 0.75 },
+  "hud": { "word": "FAVOURS", "sprites": ["ORK_", "OKR_", "WAAAGH"], "from": [10, 70], "to": 355, "sat": 0.95, "val": 0.75 },
   "heroes": [
     {
       "id": "unit_dae_bloodthirster",
       "donor": "unit_ork_warbossuniq_default",
       "name": "Bloodthirster",
       "card": "bloodthirster",
-      "blurb": "Greater daemon of war (Warboss rules)."
+      "blurb": "Greater daemon of war."
     },
     {
       "id": "unit_dae_herald",
       "donor": "unit_ork_bbossuniq_default",
       "name": "Herald",
       "card": "herald",
-      "blurb": "Leads the lesser daemons (Beastboss rules)."
+      "blurb": "Leads the lesser daemons."
     },
     {
       "id": "unit_dae_changer",
       "donor": "unit_ork_wurrboyuniq_default",
       "name": "Lord of Change",
       "card": "changer",
-      "blurb": "Greater daemon of sorcery (Weirdboy rules)."
+      "blurb": "Greater daemon of sorcery."
     },
     {
       "id": "unit_dae_juggernaut",
       "donor": "unit_ork_bbosssquiguniq_default",
       "name": "Herald on Juggernaut",
       "card": "juggernaut",
-      "blurb": "Mounted herald (Beastboss on Squigosaur rules)."
+      "blurb": "Mounted herald."
     }
   ],
   "resource": {

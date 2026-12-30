@@ -3,7 +3,20 @@
     "unit_dae_bloodthirster_name": "Bloodthirster",
     "unit_dae_herald_name": "Herald",
     "unit_dae_changer_name": "Lord of Change",
-    "unit_dae_juggernaut_name": "Herald on Juggernaut"
+    "unit_dae_juggernaut_name": "Herald on Juggernaut",
+    "tooltip_ork_stratagem_container_content": "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.",
+    "rec_ork_build_banner_plain": "Build Eyes of Terror. Every death in battle earns favour too",
+    "rec_ork_dropzone": "Objective Available",
+    "res_dae_boost_waaagh_1_description": "No effect for Daemons: Warp Favour comes from deaths, not from damage dealt.",
+    "tooltip_abi_dae_bbosssquiguniq_battlecry_name": "Blood Call",
+    "upg_dae_bbosssquiguniq_battlecry_title": "Blood Call",
+    "tooltip_abi_dae_bbossuniq_global_offense_buff_name": "Daemonic Hide",
+    "ork_battlevoice_waaagh_threshold_early_1": "$speaker_ork_battlevoice$The gods take notice!",
+    "ork_battlevoice_waaagh_threshold_mid_1": "$speaker_ork_battlevoice$Our favour grows!",
+    "ork_battlevoice_waaagh_threshold_late_1": "$speaker_ork_battlevoice$The gods are pleased!",
+    "ork_bbosssquiguniq_action_upg_generatewaaagh_1": "$speaker_beastboss$Nothing will stop us now!",
+    "bdg_dae_gorkanaut_s1_role": "Super-Heavy Walker",
+    "unit_dae_gretchin_knife_default_role": "Utility Infantry"
   },
   "prefixes": {
     "unit_dae_gretchin": "Nurglings",
@@ -124,7 +137,7 @@
     "upg_dae_bbosssquiguniq_damagereduction": "Brass Hide",
     "upg_dae_bbosssquiguniq_hpregen": "Blood Feast",
     "upg_dae_bbosssquiguniq_rage_buff": "Rage of Khorne",
-    "upg_dae_bbosssquiguniq_generatewaaagh": "Gather the Storm",
+    "upg_dae_bbosssquiguniq_generatewaaagh": "Daunting Roar",
     "upg_dae_bbosssquiguniq_bombsquig_ability": "Summon Brimstone Horror",
     "upg_dae_bbosssquiguniq_spawn_bombsquig": "Summon Brimstone Horror",
     "upg_dae_bbosssquiguniq_weapon_axelarge": "Great Axe",
@@ -180,132 +193,105 @@
     "res_dae_unitcostreduction_prod1_all_1": "Grand Gate Tithe",
     "res_dae_unitcostreduction_prod2_1": "Pit Tithe",
     "res_dae_veterancy_basicboys_1": "Blooded Legions",
-    "tls_bdg_dae_mekgun": "Claw Obelisk"
+    "tls_bdg_dae_mekgun": "Claw Obelisk",
+    "abi_dae_warbossuniq_attach": "Lord of Slaughter",
+    "upg_dae_warbossuniq_attach_buff": "Lord of Slaughter",
+    "abi_dae_warbossuniq_bomb_teleport": "Burning Rift",
+    "upg_dae_warbossuniq_bomb_teleport": "Burning Rift",
+    "abi_dae_warbossuniq_buff_hpregen": "Blood Tithe",
+    "abi_dae_warbossuniq_deflectdamage_buff": "Brass Armour",
+    "abi_dae_warbossuniq_retreat_damage_buff": "No Escape",
+    "upg_dae_warbossuniq_retreatdamage": "No Escape",
+    "abi_dae_warbossuniq_rokdrop": "Daemonic Meteor",
+    "upg_dae_warbossuniq_weapon_default": "Hellfire Breath",
+    "upg_dae_warbossuniq_weapon_kustom": "Bloodflail",
+    "upg_dae_warbossuniq_weapon_shokk": "Great Axe of Khorne",
+    "upg_dae_warbossuniq_weapon_twin": "Barbed Whip",
+    "abi_dae_bbossuniq_attach": "Herald's Presence",
+    "upg_dae_bbossuniq_attach_buff": "Herald's Presence",
+    "abi_dae_bbossuniq_bombsquig_spawn": "Summon Brimstone Horror",
+    "abi_dae_bbossuniq_combat_specialist": "Locus of Slaughter",
+    "upg_dae_bbossuniq_combat_specialist": "Locus of Slaughter",
+    "abi_dae_bbossuniq_meleeaoe_attack": "Sweeping Claws",
+    "upg_dae_bbossuniq_weapon_default": "Claws and Warpflame",
+    "abi_dae_bbosssquiguniq_attach": "Herald's Presence",
+    "abi_dae_bbosssquiguniq_attach_buff_hpregen": "Blood Feast",
+    "abi_dae_bbosssquiguniq_damagereduction": "Brass Hide",
+    "abi_dae_bbosssquiguniq_generatewaaagh": "Daunting Roar",
+    "abi_dae_bbosssquiguniq_rage_buff": "Rage of Khorne",
+    "abi_dae_bbosssquiguniq_spawn_bombsquig": "Summon Brimstone Horror",
+    "upg_dae_bbosssquiguniq_weapon_default": "Brass Axe",
+    "upg_dae_bbosssquiguniq_weapon_kustombigshoota": "Axe and Warpflame",
+    "abi_dae_general_grenade_throw": "Brimstone Bomb",
+    "abi_dae_gorkanaut_charge": "Scorpion Charge",
+    "abi_dae_gorkanaut_fire_rate_buff": "Engine Fury",
+    "abi_dae_squighogboy_stikka_throw": "Barbed Lash",
+    "abi_dae_wurrboybase_spawn_jaw": "Gateway",
+    "upg_dae_stormboymoremodels2": "Grand Summoning",
+    "upg_dae_stormboymoremodels": "Greater Summoning",
+    "res_dae_freebasic_speed_1": "Rushing Legions",
+    "res_dae_unitcostreduction_prod1_advanced_1": "Champions' Tithe"
+  },
+  "weapons": {
+    "bigshoota": "Warpflame Spitter",
+    "rokkit": "Bile Mortar",
+    "megakannon": "Skull Bombard",
+    "megablasta": "Warp Blaster"
   },
   "words": [
-    [
-      "Beastboss on Squigosaur Squad",
-      "Herald on Juggernaut"
-    ],
-    [
-      "Beast Snagga Boyz Squad",
-      "Flesh Hounds"
-    ],
-    [
-      "Beastboss on Squigosaur",
-      "Herald on Juggernaut"
-    ],
-    [
-      "Shoota Boyz Squad",
-      "Pink Horrors"
-    ],
-    [
-      "Slugga Boyz Squad",
-      "Bloodletters"
-    ],
-    [
-      "Beast Snagga Boyz",
-      "Flesh Hounds"
-    ],
-    [
-      "Flash Gitz Squad",
-      "Blue Horrors"
-    ],
-    [
-      "Beast Snagga Hut",
-      "Blood Pit"
-    ],
-    [
-      "Gorkanaut Squad",
-      "Brass Scorpion"
-    ],
-    [
-      "Beastboss Squad",
-      "Herald"
-    ],
-    [
-      "Listenin' Shack",
-      "Warp Beacon"
-    ],
-    [
-      "Mekboy Workshop",
-      "Ritual Circle"
-    ],
-    [
-      "Gretchin Squad",
-      "Nurglings"
-    ],
-    [
-      "Mega Bossbunka",
-      "Warp Rift"
-    ],
-    [
-      "Waaagh! Banner",
-      "Eye of Terror"
-    ],
-    [
-      "Bomb Squig Pen",
-      "Obelisk Rows"
-    ],
-    [
-      "Warboss Squad",
-      "Bloodthirster"
-    ],
-    [
-      "Shoota Boyz",
-      "Pink Horrors"
-    ],
-    [
-      "Slugga Boyz",
-      "Bloodletters"
-    ],
-    [
-      "Flash Gitz",
-      "Blue Horrors"
-    ],
-    [
-      "Scrap 'Eap",
-      "Warp Arch"
-    ],
-    [
-      "Gorkanaut",
-      "Brass Scorpion"
-    ],
-    [
-      "Beastboss",
-      "Herald"
-    ],
-    [
-      "Boyz Fort",
-      "Daemon Gate"
-    ],
-    [
-      "Gretchin",
-      "Nurglings"
-    ],
-    [
-      "WAAAGH!",
-      "Warp Storm"
-    ],
-    [
-      "Waaagh!",
-      "Warp Storm"
-    ],
-    [
-      "Warboss",
-      "Bloodthirster"
-    ],
-    [
-      "Mek Gun",
-      "Claw Obelisk"
-    ],
-    [
-      "Orks",
-      "Daemons"
-    ],
-    [
-      "Ork",
-      "Daemon"
-    ]
+    ["Increase Waaagh! gain for units in range for a duration", "Works on enemies in range"],
+    ["The Squigosaur attempts to devour target unit", "The Juggernaut tramples target unit"],
+    ["damage dealt and Waaagh! gain for units", "damage dealt by units"],
+    ["maximum HP, Waaagh! gain, XP gain", "maximum HP, XP gain"],
+    ["Fire a hail of bullets at", "Lash out at"],
+    ["Beastboss on Squigosaur", "Herald on Juggernaut"],
+    ["2 Bomb Squig Hordes", "2 packs of Brimstone Horrors"],
+    ["a Bomb Squig Horde", "a pack of Brimstone Horrors"],
+    ["Beast Snagga units", "Flesh Hounds and Fiends"],
+    ["Kustom Mega-kannon", "Skull Bombard"],
+    ["Kustom Mega-blasta", "Warp Blaster"],
+    ["Kustom Mega-Blasta", "Warp Blaster"],
+    ["Beast Snagga Boyz", "Flesh Hounds"],
+    ["Beastchoppa Swing", "Sweeping Claws"],
+    ["Beast Snagga Hut", "Blood Pit"],
+    ["a rok from orbit", "a burning meteor"],
+    ["Bomb Squig Horde", "Brimstone Horrors"],
+    ["Listenin' Shack", "Warp Beacon"],
+    ["Mekboy Workshop", "Ritual Circle"],
+    ["Waaagh! Banners", "Eyes of Terror"],
+    ["Throw Stikkbomb", "Brimstone Bomb"],
+    ["Mega Bossbunka", "Warp Rift"],
+    ["Waaagh! Banner", "Eye of Terror"],
+    ["Bomb Squig Pen", "Obelisk Rows"],
+    ["Rokkit Launcha", "Bile Mortar"],
+    ["Beast Snaggas", "Flesh Hounds"],
+    ["Squighog Boyz", "Fiends"],
+    ["Shoota Boyz", "Pink Horrors"],
+    ["Slugga Boyz", "Bloodletters"],
+    ["Flash Gitz", "Blue Horrors"],
+    ["Scrap 'Eap", "Warp Arch"],
+    ["Eat Dakka!", "Lash of Khorne"],
+    ["Bomb Squig", "Brimstone Horrors"],
+    ["Deff Dread", "Soul Grinder"],
+    ["Squigosaur", "Alpha Flesh Hound"],
+    ["Big Shoota", "Warpflame Spitter"],
+    ["Gorkanaut", "Brass Scorpion"],
+    ["Beastboss", "Herald"],
+    ["Boyz Fort", "Daemon Gate"],
+    ["Stormboyz", "Furies"],
+    ["Deffkopta", "Blight Drone"],
+    ["Gretchin", "Nurglings"],
+    ["Meganobz", "Plaguebearers"],
+    ["Gunwagon", "Blood Slaughterer"],
+    ["Buzzsnap", "Lord of Change"],
+    ["Generata", "Warp Conduit"],
+    ["Warboss", "Bloodthirster"],
+    ["Mek Gun", "Claw Obelisk"],
+    ["Wurrboy", "Herald of Tzeentch"],
+    ["Mekboy", "Lost Soul"],
+    ["a rok", "a burning meteor"],
+    ["Cuvva", "Bone Barricade"],
+    ["Orks", "Daemons"],
+    ["Ork", "Daemon"]
   ]
 }
