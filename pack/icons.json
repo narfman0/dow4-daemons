@@ -203,6 +203,6 @@
     "screamer": {"style": "ability", "subject": "dae_screamer"},
     "bolt_of_change": {"style": "ability", "subject": "dae_bolt"},
     "blind_rage": {"style": "ability", "subject": "dae_blind_rage"},
-    "cover_wall": {"style": "cut", "subject": "dae_wall"}
+    "cover_wall": {"style": "card", "subject": "dae_wall"}
   }
 }

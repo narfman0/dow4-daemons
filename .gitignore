@@ -5,6 +5,7 @@ src/
 *.ogg
 *.png
 !docs/*.png
+!pack/icons/*.png
 __pycache__/
 pack/art.tsv
 pack/art/
