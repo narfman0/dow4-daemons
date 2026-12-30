@@ -47,8 +47,8 @@ skirmish lobby, playing on the Orks rules. Skirmish; online play is experimental
 
 ## Abilities
 
-*Built on 2026-12-30 and not tested in a match yet; it needs a shared plugin newer than 0.4.7.* Every unit has abilities that fit the Daemons.
-They are built from abilities of the stock game (all factions) with own numbers, names and texts; their effects and sounds are stock.
+*Not in a release yet; it needs a shared plugin newer than 0.4.7.* Every unit has abilities that fit the Daemons. All of them were tested in
+matches on 2026-12-30, and the computer player uses them. They are built from abilities of the stock game (all factions) with own numbers, names and texts; their effects and sounds are stock.
 
 | Who | Ability |
 |---|---|
@@ -70,7 +70,9 @@ They are built from abilities of the stock game (all factions) with own numbers,
 | Lord of Change | **Bolt of Change**: area damage at up to 50 m; **Veil of Fate** (always on): Daemons near him take 10 % less damage |
 | Herald on Juggernaut | **Rage of Khorne**: more damage around him; **Loose the Hounds**: calls a pack of Flesh Hounds; Brass Trample, Daunting Roar |
 
-Upgrades, research, stratagems and abilities have pictures of the pack's own; none of the Orks' is left. The research *Gathering Storm*, which did
+![Build menu, equipment of the Bloodthirster and of the Herald, research](docs/panels.jpg)
+
+Upgrades, research, stratagems and abilities have pictures of the pack's own, and so has the build menu; none of the Orks' is left. The research *Gathering Storm*, which did
 nothing for this faction, is off the menu.
 
 ## Buildings
