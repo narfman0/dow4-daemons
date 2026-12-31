@@ -343,7 +343,19 @@
         "die"
       ],
       "height": 6.8,
-      "fire": []
+      "fire": [],
+      "muzzle": {
+        "eff_skorcha_L_01": ["bip01 l hand left 2", -5.109, 3.903, -0.0007065],
+        "eff_skorcha_R_01": ["bip01 r hand_right", 3.845, 3.753, -0.1342],
+        "eff_kustommegablasta_L": ["bip01 l hand left 2", -5.109, 3.903, -0.0007065],
+        "eff_kustommegablasta_R": ["bip01 r hand_right", 3.845, 3.753, -0.1342],
+        "eff_rokkit_L_01": ["bip01 l hand left 2", -5.109, 3.903, -0.0007065],
+        "eff_rokkit_L_02": ["bip01 l hand left 2", -5.109, 3.903, -0.0007065],
+        "eff_rokkit_R_01": ["bip01 r hand_right", 3.845, 3.753, -0.1342],
+        "eff_rokkit_R_02": ["bip01 r hand_right", 3.845, 3.753, -0.1342],
+        "eff_bigshoota_L": ["bip01 l hand left 2", -5.109, 3.903, -0.0007065],
+        "eff_bigshoota_R": ["bip01 r hand_right", 3.845, 3.753, -0.1342]
+      }
     },
     "blight_drone": {
       "source": "blight_drone",
@@ -371,7 +383,16 @@
             "auto_cannon_vertical_bone"
           ]
         }
-      ]
+      ],
+      "muzzle": {
+        "aim_target": ["land_speeder_auto_cannon", -0.01452, 2.173, 1.967],
+        "eff_rokkit_01": ["land_speeder_auto_cannon", -0.01452, 2.173, 1.967],
+        "eff_rokkit_02": ["land_speeder_auto_cannon", -0.01452, 2.173, 1.967],
+        "eff_rokkit_03": ["land_speeder_auto_cannon", -0.01452, 2.173, 1.967],
+        "eff_rokkit_04": ["land_speeder_auto_cannon", -0.01452, 2.173, 1.967],
+        "eff_rokkit_05": ["land_speeder_auto_cannon", -0.01452, 2.173, 1.967],
+        "eff_rokkit_06": ["land_speeder_auto_cannon", -0.01452, 2.173, 1.967]
+      }
     },
     "slaughterer": {
       "source": "slaughterer",
@@ -394,7 +415,16 @@
       "die": [
         "die"
       ],
-      "height": 5.0
+      "height": 5.0,
+      "muzzle": {
+        "eff_kannon": ["bip01 head", 0.002469, 3.782, 1.637],
+        "eff_mounted_bigshoota": ["bip01 head", 0.002469, 3.782, 1.637],
+        "eff_L_bigshoota": ["bip01 head", 0.002469, 3.782, 1.637],
+        "eff_R_bigshoota": ["bip01 head", 0.002469, 3.782, 1.637],
+        "eff_lobba_gun": ["bip01 head", 0.002469, 3.782, 1.637],
+        "eff_bigshoota": ["bip01 head", 0.002469, 3.782, 1.637],
+        "eff_zzapgun": ["bip01 head", 0.002469, 3.782, 1.637]
+      }
     },
     "brass_scorpion": {
       "source": "brass_scorpion",
@@ -418,7 +448,24 @@
       "die": [
         "die"
       ],
-      "height": 8.0
+      "height": 8.0,
+      "muzzle": {
+        "eff_skorcha": ["aim_vertical", 0.4245, 6.232, -2.687],
+        "eff_weapon_twinBigShoota_01": ["aim_vertical", 0.4245, 6.232, -2.687],
+        "eff_weapon_twinBigShoota_02": ["aim_vertical", 0.4245, 6.232, -2.687],
+        "eff_weapon_twinBigShoota_03": ["aim_vertical", 0.4245, 6.232, -2.687],
+        "eff_weapon_twinBigShoota_04": ["aim_vertical", 0.4245, 6.232, -2.687],
+        "eff_weapon_gatling1": ["aim_vertical", 0.4245, 6.232, -2.687],
+        "eff_weapon_gatling2": ["aim_vertical", 0.4245, 6.232, -2.687],
+        "eff_weapon_gatling3": ["aim_vertical", 0.4245, 6.232, -2.687],
+        "eff_weapon_gatling4": ["aim_vertical", 0.4245, 6.232, -2.687],
+        "eff_weapon_gatling5": ["aim_vertical", 0.4245, 6.232, -2.687],
+        "eff_weapon_gatling6": ["aim_vertical", 0.4245, 6.232, -2.687],
+        "eff_weapon_rokkitLauncha_01": ["aim_vertical", 0.4245, 6.232, -2.687],
+        "eff_weapon_rokkitLauncha_02": ["aim_vertical", 0.4245, 6.232, -2.687],
+        "eff_weapon_rokkitLauncha_03": ["aim_vertical", 0.4245, 6.232, -2.687],
+        "eff_weapon_rokkitLauncha_04": ["aim_vertical", 0.4245, 6.232, -2.687]
+      }
     },
     "bloodthirster": {
       "source": "bloodthirster",
@@ -504,7 +551,10 @@
         "die_1"
       ],
       "height": 3.69,
-      "fire": []
+      "fire": [],
+      "muzzle": {
+        "eff_bigkustomshoota": ["bip01 l hand", -0.9782, 1.441, 0.04595]
+      }
     },
     "alpha_hound": {
       "source": "alpha_hound",
