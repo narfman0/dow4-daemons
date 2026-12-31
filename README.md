@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Chaos Daemons** as its own entry in the
 skirmish lobby, playing on the Orks rules. Skirmish; online play is experimental, read [the warnings](https://github.com/narfman0/dow4-factions#multiplayer-experimental-read-this-first) first.
 
-**Status:** experimental. It loads, shows its own models, and its AI plays whole matches; nobody has played it by hand yet. Its models have normal, metal, glow and occlusion maps since 0.2.0. See [State on 2026-12-25](#state-on-2026-12-25).
+**Status:** experimental. It loads, shows its own models, and its AI plays whole matches. Its models have normal, metal, glow and occlusion maps since 0.2.0. See [State on 2026-12-25](#state-on-2026-12-25).
 
 <!-- base -->
 ![Chaos Daemons: units and buildings in the game](docs/base.jpg)
@@ -135,7 +135,6 @@ The Bloodletters are led by a Bloodreaper and the Pink Horrors by an Iridescent 
 
 Open:
 
-- Nobody has played this faction by hand yet: everything here is from AI matches and showcase runs.
 - Black parts on: `bld_icon`.
 - The meter's word is a picture and still reads "WAAAGH!", in the pack's colours.
 - The building `bld_gateway` never appears in the game, and some Daemons buildings have no donor building to stand on.
