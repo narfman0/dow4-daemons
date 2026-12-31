@@ -32,5 +32,20 @@
     "drones": {"tier": 1, "units": {"unit_ork_deffkopta_rokkit_default": 2}},
     "grinder": {"tier": 2, "units": {"unit_ork_deffdread_bigshoota_default": 1, "unit_ork_choppaboy_choppa_default": [1, 2]}},
     "slaughterer": {"tier": 2, "units": {"unit_ork_gunwagon_kannon_default": 1, "unit_ork_choppaboy_choppa_default": [1, 2]}}
+  },
+  "wargear": {
+    "khorne": ["upg_ork_gunwagon_killkannon", "upg_ork_gunwagon_zzapgun", "upg_ork_boy_nob", "upg_ork_beastboy_moremodels", "upg_ork_beastboy_moremodels2", "upg_ork_beastboy_thumpgun", "upg_ork_stormboy_moremodels", "upg_ork_stormboy_moremodels2", "upg_ork_boy_moremodels", "upg_ork_choppaboy_burna", "upg_ork_choppaboy_moremodels", "upg_ork_choppaboy_moremodels2", "upg_ork_deffkopta_moremodels", "upg_ork_deffkopta_moremodels2"],
+    "engines": ["upg_ork_deffdread_megablasta", "upg_ork_deffdread_melee", "upg_ork_deffdread_rokkit", "upg_ork_deffdread_skorcha", "upg_ork_deffkopta_moremodels", "upg_ork_deffkopta_moremodels2", "upg_ork_flashgitz_moremodels", "upg_ork_flashgitz_moremodels2", "upg_ork_boy_nob", "upg_ork_boy_moremodels", "upg_ork_choppaboy_burna", "upg_ork_choppaboy_moremodels", "upg_ork_choppaboy_moremodels2"],
+    "legion": ["upg_ork_meganob_moremodels", "upg_ork_meganob_moremodels2", "upg_ork_boy_nob", "upg_ork_deffdread_megablasta", "upg_ork_deffdread_melee", "upg_ork_deffdread_rokkit", "upg_ork_deffdread_skorcha", "upg_ork_boy_moremodels", "upg_ork_beastboy_moremodels", "upg_ork_beastboy_moremodels2", "upg_ork_beastboy_thumpgun", "upg_ork_choppaboy_burna", "upg_ork_choppaboy_moremodels", "upg_ork_choppaboy_moremodels2", "upg_ork_deffkopta_moremodels", "upg_ork_deffkopta_moremodels2"]
+  },
+  "research": {
+    "khorne": ["res_ork_boost_meleedamage_1", "res_ork_gunwagon_health_1", "res_ork_choppa_toughness_1", "res_ork_boost_infantry_armor_1", "res_ork_mekvehicles_armor_1", "res_ork_unitcostreduction_prod2_1", "res_ork_unitcostreduction_prod1_advanced_1", "res_ork_productionspeed_overall_1", "res_ork_construction_price_reduced_1", "res_ork_beastsnaggas_ap_1", "res_ork_selfheal_vehicle_1", "res_ork_productionspeed_prod1_all_1", "res_ork_boost_xp_1", "res_ork_veterancy_basicboys_1", "res_ork_shoota_strength_1", "res_ork_turrets_damage_1"],
+    "engines": ["res_ork_boost_meleedamage_1", "res_ork_mekvehicles_armor_1", "res_ork_boost_infantry_armor_1", "res_ork_shoota_strength_1", "res_ork_selfheal_vehicle_1", "res_ork_unitcostreduction_prod1_advanced_1", "res_ork_choppa_toughness_1", "res_ork_productionspeed_overall_1", "res_ork_productionspeed_prod1_all_1", "res_ork_boost_xp_1", "res_ork_veterancy_basicboys_1", "res_ork_unitcostreduction_prod2_1", "res_ork_beastsnaggas_ap_1", "res_ork_turrets_damage_1", "res_ork_gunwagon_health_1", "res_ork_construction_price_reduced_1"],
+    "legion": ["res_ork_boost_meleedamage_1", "res_ork_unitcostreduction_prod2_1", "res_ork_unitcostreduction_prod1_advanced_1", "res_ork_boost_infantry_armor_1", "res_ork_beastsnaggas_ap_1", "res_ork_choppa_toughness_1", "res_ork_productionspeed_overall_1", "res_ork_productionspeed_prod1_all_1", "res_ork_boost_xp_1", "res_ork_veterancy_basicboys_1", "res_ork_shoota_strength_1", "res_ork_mekvehicles_armor_1", "res_ork_selfheal_vehicle_1", "res_ork_turrets_damage_1", "res_ork_squigrider_conquerspeed_1", "res_ork_gunwagon_health_1", "res_ork_construction_price_reduced_1"]
+  },
+  "stratagems": {
+    "khorne": ["strat_ork_buff_bannerovercharge", "strat_ork_attack_rokdrop", "strat_ork_attack_bombsquig"],
+    "engines": ["strat_ork_buff_bannerovercharge", "strat_ork_attack_bombsquig", "strat_ork_attack_rokdrop"],
+    "legion": ["strat_ork_buff_bannerovercharge", "strat_ork_attack_rokdrop", "strat_ork_attack_bombsquig"]
   }
 }
