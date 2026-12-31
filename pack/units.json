@@ -26,6 +26,7 @@
     "abi_ork_bbosssquiguniq_squigbite": { "auto": "ranged_damage_model_count_prio" },
     "abi_ork_bbosssquiguniq_spawn_bombsquig": { "like": "abi_nec_skorpekhlduniq_spawn_skorpekh", "calls": "unit_ork_beastboy_choppa_default", "cooldown": 120 }
   },
+  "leaders": {"unit_ork_choppaboy": {"figure": "bloodreaper"}, "unit_ork_shootaboy": {"figure": "iridescent"}},
   "dropResearch": ["res_ork_boost_waaagh_1"],
   "stats": {
     "unit_ork_gretchin": {"hp": 1.3, "speed": 0.9, "damage": 0.7},

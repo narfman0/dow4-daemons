@@ -75,6 +75,8 @@ matches on 2026-12-30, and the computer player uses them. They are built from ab
 Upgrades, research, stratagems and abilities have pictures of the pack's own, and so has the build menu; none of the Orks' is left. The research *Gathering Storm*, which did
 nothing for this faction, is off the menu.
 
+The Bloodletters are led by a Bloodreaper and the Pink Horrors by an Iridescent Horror, each a larger figure of its own squad.
+
 ## Buildings
 
 | Chaos Daemons | Orks building it is a twin of |
@@ -92,7 +94,7 @@ nothing for this faction, is off the menu.
 | Obelisk Rows | `bdg_ork_squighut*` |
 | Ritual Circle | `bdg_ork_workshop*` |
 | Star Gateway | `bdg_ork_gorkanaut*` |
-| Bone Barricade | `bdg_ork_cover*` |
+| Obelisk Wall | `bdg_ork_cover*` |
 | Brass Gate | `bdg_ork_gate*` |
 
 ## Screenshots
@@ -112,7 +114,7 @@ nothing for this faction, is off the menu.
 | ![Bloodletters](docs/units/bloodletter.jpg)<br>Bloodletters | ![Furies](docs/units/fury.jpg)<br>Furies | ![Flesh Hounds](docs/units/flesh_hound.jpg)<br>Flesh Hounds |
 | ![Alpha Flesh Hound](docs/units/alpha_hound.jpg)<br>Alpha Flesh Hound | ![Fiends](docs/units/fiend.jpg)<br>Fiends | ![Lost Soul](docs/units/lost_soul.jpg)<br>Lost Soul |
 | ![Blight Drone](docs/units/blight_drone.jpg)<br>Blight Drones | ![Blood Slaughterer](docs/units/slaughterer.jpg)<br>Blood Slaughterer | ![Brass Scorpion](docs/units/brass_scorpion.jpg)<br>Brass Scorpion |
-| ![Soul Grinder](docs/units/soul_grinder.jpg)<br>Soul Grinder | ![Plaguebearers](docs/units/plaguebearer.jpg)<br>Plaguebearers | ![Daemonettes](docs/units/daemonette.jpg)<br>Daemonettes |
+| ![Soul Grinder](docs/units/soul_grinder.jpg)<br>Soul Grinder | ![Plaguebearers](docs/units/plaguebearer.jpg)<br>Plaguebearers |  |
 
 ### Building pictures
 

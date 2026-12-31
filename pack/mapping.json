@@ -47,6 +47,30 @@
       ],
       "height": 1.96
     },
+    "iridescent": {
+      "source": "horror",
+      "file": "horror.tyrm",
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "moveSpeed": 6.1,
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "idle_firing"
+      ],
+      "die": [
+        "die"
+      ],
+      "height": 2.6
+    },
     "bloodletter": {
       "source": "bloodletter",
       "idle": [
@@ -66,6 +90,28 @@
         "fb_death"
       ],
       "height": 2.7,
+      "fire": []
+    },
+    "bloodreaper": {
+      "source": "bloodletter",
+      "file": "bloodletter.tyrm",
+      "idle": [
+        "fb_idle_stand_01",
+        "fb_idle_stand_02"
+      ],
+      "moveSpeed": 3,
+      "move": [
+        "fb_run"
+      ],
+      "melee": [
+        "fb_melee_attack_01",
+        "fb_melee_attack_02",
+        "fb_melee_attack_03"
+      ],
+      "die": [
+        "fb_death"
+      ],
+      "height": 3.3,
       "fire": []
     },
     "daemonette": {
@@ -548,6 +594,11 @@
       "source": "bld_obelisks",
       "idle": [],
       "height": 8
+    },
+    "bld_cover": {
+      "source": "bld_cover",
+      "idle": [],
+      "height": 2.25
     }
   },
   "units": {
@@ -557,9 +608,11 @@
     "ork_shootaboy*": "horror",
     "mod_ork_shootaboy*": "horror",
     "dae_shootaboy*": "horror",
+    "dae_iridescent": "iridescent",
     "ork_choppaboy*": "bloodletter",
     "mod_ork_choppaboy*": "bloodletter",
     "dae_choppaboy*": "bloodletter",
+    "dae_bloodreaper": "bloodreaper",
     "ork_nob*": "daemonette",
     "mod_ork_nob*": "daemonette",
     "dae_nob*": "daemonette",
@@ -627,7 +680,8 @@
     "bdg_dae_listeningpost*": "bld_listening_post",
     "bdg_dae_mekgun*": "bld_turret",
     "bdg_dae_banner*": "bld_eye",
-    "bdg_dae_squighut*": "bld_obelisks"
+    "bdg_dae_squighut*": "bld_obelisks",
+    "bdg_dae_cover*": "bld_cover"
   },
   "cards": {
     "chopaboy": "bloodletter"

@@ -2,6 +2,8 @@
   "_comment": "The pack's own icons (dow4-factions docs/icons-plan.md). icons: donor id or donor picture -> icons/<name>.png. keep: donor pictures that stay on purpose, with the reason. palette and draw: how dow4-factions tools/icons/draw_icons.py makes the pictures; the plugin does not read them.",
   "icons": {
     "Icon_upg_ork_boy_nob": "leader",
+    "upg_dae_bloodreaper": "leader",
+    "upg_dae_iridescent": "leader",
     "Icon_upg_ork_moremodels1": "more1",
     "Icon_upg_ork_moremodels2": "more2",
     "Icon_upg_ork_listeningpost1": "beacon1",

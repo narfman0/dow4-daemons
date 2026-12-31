@@ -23,8 +23,7 @@
     ["slaughterer", "Blood Slaughterer"],
     ["brass_scorpion", "Brass Scorpion"],
     ["soul_grinder", "Soul Grinder"],
-    ["plaguebearer", "Plaguebearers"],
-    ["daemonette", "Daemonettes", "rt4-dae"]
+    ["plaguebearer", "Plaguebearers"]
   ],
   "buildings": [
     ["bld_hq", "Warp Rift"],

@@ -4,7 +4,6 @@
   "surface": {"organic": true},
   "cards": {"chopaboy": "bloodletter"},
   "_donor_look": {
-    "bdg_dae_cover*": "no barricade among the race's structure models; cover keeps the donor's shape so it reads as cover",
     "bdg_dae_gate*": "no gate among the race's structure models; a gate has to line up with the donor's wall pieces",
     "bdg_dae_powernode*": "the map's resource point (corner, edge and open variants): no source model fits the generator sites",
     "bdg_dae_healingpost*": "no structure model left: of the race's 12, sacrifice_slab and maledictum do not load and the other 10 are in use"
