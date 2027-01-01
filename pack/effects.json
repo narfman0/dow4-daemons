@@ -1,10 +1,10 @@
 {
   // What the pack's units show in place of the Orks' own effects: pictures and sound, never the rules. Keys: dow4-factions docs/effects-plan.md
   "shots": [
-    { "note": "Pink Horrors throw pink fire", "gun": "*ork_shootaboy_*", "like": "weapon_pistol_kustommegablasta", "flash": false, "hitSize": 0.5, "colour": "#ff50b8", "light": 0 },
-    { "note": "Blue Horrors throw blue fire", "gun": "weapon_pistol_snazzgun", "like": "weapon_pistol_kustommegablasta", "flash": false, "hitSize": 0.5, "colour": "#4a90ff", "light": 0 },
-    { "note": "Blight Drones and Nurglings spit green", "gun": ["*ork_deffkopta_slugga", "weapon_pistol_grotpistol"], "like": "weapon_pistol_kustommegablasta", "flash": false, "hitSize": 0.5, "colour": "#86ff30", "light": 0 },
-    { "note": "towers and turrets: blue fire", "gun": ["*bdg_ork_*bigshoota"], "like": "weapon_pistol_kustommegablasta", "flash": false, "hitSize": 0.5, "colour": "#4a90ff", "light": 0 },
+    { "note": "Pink Horrors throw pink fire", "gun": "*ork_shootaboy_*", "like": "weapon_phosphor_blaster", "flash": false, "hit": "weapon_rifle_lasgun", "colour": "#ff50b8", "light": 0 },
+    { "note": "Blue Horrors throw blue fire", "gun": "weapon_pistol_snazzgun", "like": "weapon_phosphor_blaster", "flash": false, "hit": "weapon_rifle_lasgun", "colour": "#4a90ff", "light": 0 },
+    { "note": "Blight Drones and Nurglings spit green", "gun": ["*ork_deffkopta_slugga", "weapon_pistol_grotpistol"], "like": "weapon_phosphor_blaster", "flash": false, "hit": "weapon_rifle_lasgun", "colour": "#86ff30", "light": 0 },
+    { "note": "towers and turrets: blue fire", "gun": ["*bdg_ork_*bigshoota"], "like": "weapon_phosphor_blaster", "flash": false, "hit": "weapon_rifle_lasgun", "colour": "#4a90ff", "light": 0 },
     { "note": "Blight Drones", "gun": "*ork_deffkopta_koptarokkit", "flash": false, "light": 0 },
     { "note": "towers that throw", "gun": ["*bdg_ork_*rokkitlauncha"], "flash": false, "light": 0 },
     { "note": "bile of the Plaguebearers", "gun": "*ork_meganob_kombiskorcha", "colour": "#86ff30 whites=1", "light": 0 }
@@ -28,7 +28,7 @@
   "damage": [
     { "note": "smoke: a pale cloud that rises and stays behind, and a small dark one beside it: one shows on dark ground, the other on light", "for": ["soul_grinder", "slaughterer", "brass_scorpion"], "below": 0.6, "effect": "338c1175b97251649b748b8c80e12b22", "form": "size=0.24 speed=1.7 life=1.6 rate=0.55 grey=3 trail", "at": [[0, 0.95, -0.8]] },
     { "for": ["soul_grinder", "slaughterer", "brass_scorpion"], "below": 0.6, "effect": "062c6c42a3e774c45817e82ee6985688", "form": "size=0.18 speed=1.4 life=1.5 rate=0.4 trail", "at": [[0.2, 0.9, -0.6]] },
-    { "for": ["soul_grinder", "slaughterer", "brass_scorpion"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "at": [[0.2, 0.75, -0.3]] },
-    { "for": ["bdg_*"], "below": 0.5, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "size": 2, "at": [[2, 0.4, 2], [-2, 0.5, -1]] }
+    { "for": ["soul_grinder", "slaughterer", "brass_scorpion"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "at": [[0.2, 0.75, -0.3]] },
+    { "for": ["bdg_*"], "below": 0.5, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "size": 2, "at": [[2, 0.4, 2], [-2, 0.5, -1]] }
   ]
 }
