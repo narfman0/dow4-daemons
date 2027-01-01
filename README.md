@@ -47,8 +47,8 @@ skirmish lobby, playing on the Orks rules. Skirmish; online play is experimental
 
 ## Abilities
 
-*New in 0.6.0; it needs the shared plugin 0.6.0, so update both together. Tested in matches on 2026-12-30.* Every unit has abilities that fit the Daemons. All of them were tested in
-matches on 2026-12-30, and the computer player uses them. They are built from abilities of the stock game (all factions) with own numbers, names and texts; their effects and sounds are stock.
+*New in 0.6.0. Tested in matches on 2026-12-30.* Every unit has abilities that fit the Daemons. All of them were tested in
+matches on 2026-12-30, and the computer player uses them. They are built from abilities of the stock game (all factions) with own numbers, names and texts; their sounds and most of their effects are stock. Since 0.8.0 a unit glows while one of them runs, the faction's shots and hits have colours of their own, and damaged vehicles and buildings smoke and burn (`OwnEffects = false` in the plugin's config turns this off).
 
 | Who | Ability |
 |---|---|
