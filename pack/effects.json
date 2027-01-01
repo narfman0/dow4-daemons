@@ -1,8 +1,8 @@
 {
   // What the pack's units show in place of the Orks' own effects: pictures and sound, never the rules. Keys: dow4-factions docs/effects-plan.md
   "shots": [
-    { "note": "Pink Horrors throw pink fire", "gun": "*ork_shootaboy_*", "like": "weapon_pistol_slugga", "flash": false, "hit": "weapon_rifle_lasgun", "colour": "#ff50b8", "light": 0 },
-    { "note": "Blue Horrors throw blue fire", "gun": "weapon_pistol_snazzgun", "like": "weapon_pistol_slugga", "flash": false, "hit": "weapon_rifle_lasgun", "colour": "#4a90ff", "light": 0 },
+    { "note": "Pink Horrors throw pink fire", "gun": "*ork_shootaboy_*", "like": "weapon_pistol_slugga", "flash": false, "hit": "weapon_beam_eyezofmork", "hitSize": 0.5, "colour": "#ff50b8", "light": 0 },
+    { "note": "Blue Horrors throw blue fire", "gun": "weapon_pistol_snazzgun", "like": "weapon_pistol_slugga", "flash": false, "hit": "weapon_beam_eyezofmork", "hitSize": 0.5, "colour": "#4a90ff", "light": 0 },
     { "note": "Blight Drones and Nurglings spit green", "gun": ["*ork_deffkopta_slugga", "weapon_pistol_grotpistol"], "like": "weapon_pistol_slugga", "flash": false, "hit": "weapon_rifle_lasgun", "colour": "#86ff30", "light": 0 },
     { "note": "towers and turrets: blue fire", "gun": ["*bdg_ork_*bigshoota"], "like": "weapon_pistol_slugga", "flash": false, "hit": "weapon_rifle_lasgun", "colour": "#4a90ff", "light": 0 },
     { "note": "Blight Drones", "gun": "*ork_deffkopta_koptarokkit", "flash": false, "light": 0 },
