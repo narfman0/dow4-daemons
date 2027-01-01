@@ -1,22 +1,22 @@
 {
   // What the pack's units show in place of the Orks' own effects: pictures and sound, never the rules. Keys: dow4-factions docs/effects-plan.md
   "shots": [
-    { "note": "Pink Horrors throw pink fire", "gun": "*ork_shootaboy_*", "like": "weapon_pistol_kustommegablasta", "flash": false, "colour": "#ff50b8" },
-    { "note": "Blue Horrors throw blue fire", "gun": "weapon_pistol_snazzgun", "like": "weapon_pistol_kustommegablasta", "flash": false, "colour": "#4a90ff" },
-    { "note": "Blight Drones and Nurglings spit green", "gun": ["*ork_deffkopta_slugga", "weapon_pistol_grotpistol"], "like": "weapon_pistol_kustommegablasta", "flash": false, "colour": "#86ff30" },
-    { "note": "towers and turrets: blue fire", "gun": ["*bdg_ork_*bigshoota"], "like": "weapon_pistol_kustommegablasta", "flash": false, "colour": "#4a90ff" },
-    { "note": "Blight Drones", "gun": "*ork_deffkopta_koptarokkit", "flash": false },
-    { "note": "towers that throw", "gun": ["*bdg_ork_*rokkitlauncha"], "flash": false },
-    { "note": "bile of the Plaguebearers", "gun": "*ork_meganob_kombiskorcha", "colour": "#86ff30 whites=1" }
+    { "note": "Pink Horrors throw pink fire", "gun": "*ork_shootaboy_*", "like": "weapon_pistol_kustommegablasta", "flash": false, "hitSize": 0.5, "colour": "#ff50b8", "light": 0 },
+    { "note": "Blue Horrors throw blue fire", "gun": "weapon_pistol_snazzgun", "like": "weapon_pistol_kustommegablasta", "flash": false, "hitSize": 0.5, "colour": "#4a90ff", "light": 0 },
+    { "note": "Blight Drones and Nurglings spit green", "gun": ["*ork_deffkopta_slugga", "weapon_pistol_grotpistol"], "like": "weapon_pistol_kustommegablasta", "flash": false, "hitSize": 0.5, "colour": "#86ff30", "light": 0 },
+    { "note": "towers and turrets: blue fire", "gun": ["*bdg_ork_*bigshoota"], "like": "weapon_pistol_kustommegablasta", "flash": false, "hitSize": 0.5, "colour": "#4a90ff", "light": 0 },
+    { "note": "Blight Drones", "gun": "*ork_deffkopta_koptarokkit", "flash": false, "light": 0 },
+    { "note": "towers that throw", "gun": ["*bdg_ork_*rokkitlauncha"], "flash": false, "light": 0 },
+    { "note": "bile of the Plaguebearers", "gun": "*ork_meganob_kombiskorcha", "colour": "#86ff30 whites=1", "light": 0 }
   ],
   "flying": [
-    { "what": ["prjctl_ork_deffkopta_rokkit"], "like": "prjctl_ork_mekgun_kustommegakannon", "colour": "#86ff30", "size": 0.6 },
-    { "what": ["prjctl_ork_hq_rokkit", "prjctl_ork_listeningpost_rokkit", "prjctl_ork_production3_rokkit"], "like": "prjctl_ork_mekgun_kustommegakannon", "colour": "#4a90ff", "size": 0.6 },
-    { "note": "psychic bolts and lightning: red in the game", "what": ["prjctl_spm_chflibruniq_*"], "colour": "#4a90ff" }
+    { "what": ["prjctl_ork_deffkopta_rokkit"], "like": "prjctl_ork_mekgun_kustommegakannon", "colour": "#86ff30", "form": "size=0.6 speed=0.6 light=0" },
+    { "what": ["prjctl_ork_hq_rokkit", "prjctl_ork_listeningpost_rokkit", "prjctl_ork_production3_rokkit"], "like": "prjctl_ork_mekgun_kustommegakannon", "colour": "#4a90ff", "form": "size=0.6 speed=0.6 light=0" },
+    { "note": "psychic bolts and lightning: red in the game", "what": ["prjctl_spm_chflibruniq_*"], "colour": "#4a90ff", "form": "light=0" }
   ],
   "blasts": [
     { "what": ["*aoe_prjctl_ork_deffkopta_rokkit"], "effect": "0f94923c3723ebe45872e6f489df78e8", "colour": "#86ff30", "form": "size=0.35 speed=0.35 light=0" },
-    { "what": ["*aoe_prjctl_spm_chflibruniq_*"], "colour": "#4a90ff" }
+    { "what": ["*aoe_prjctl_spm_chflibruniq_*"], "colour": "#4a90ff", "form": "light=0" }
   ],
   "bursts": [
     { "note": "gathering the bolt", "effect": "d2e045ca1555e3549be517014ee7e39a", "colour": "#4a90ff" },
