@@ -331,7 +331,7 @@
         "idle_1",
         "idle_2"
       ],
-      "moveSpeed": 3,
+      "moveSpeed": 3.75,
       "move": [
         "run_1"
       ],
@@ -343,7 +343,7 @@
       "die": [
         "die"
       ],
-      "height": 6.8,
+      "height": 8.5, "ring": 1.35,
       "fire": [],
       "muzzle": {
         "eff_skorcha_L_01": ["bip01 l hand left 2", -5.109, 3.903, -0.0007065],
@@ -401,7 +401,7 @@
         "idle_1",
         "idle_2"
       ],
-      "moveSpeed": 3.4,
+      "moveSpeed": 4.83,
       "move": [
         "run_1"
       ],
@@ -416,7 +416,7 @@
       "die": [
         "die"
       ],
-      "height": 5.0,
+      "height": 7.1,
       "muzzle": {
         "eff_kannon": ["bip01 head", 0.002469, 3.782, 1.637],
         "eff_mounted_bigshoota": ["bip01 head", 0.002469, 3.782, 1.637],

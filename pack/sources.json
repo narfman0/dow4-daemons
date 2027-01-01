@@ -78,7 +78,7 @@
     "soul_grinder": {
       "source": "daemon_soul_grinder", "surface": {"organic": false}, "donor": ["deffdread"],
       "args": "--clips idle_1,idle_2,run_1,melee_1,melee_2,melee_3,die",
-      "mapping": {"height": 6.8, "idle": ["idle_1", "idle_2"], "moveSpeed": 3, "move": ["run_1"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": [], "die": ["die"]}
+      "mapping": {"height": 8.5, "ring": 1.35, "idle": ["idle_1", "idle_2"], "moveSpeed": 3.75, "move": ["run_1"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": [], "die": ["die"]}
     },
     "blight_drone": {
       "source": "daemon_blight_drone", "surface": {"organic": false}, "donor": ["deffkopta"],
@@ -88,7 +88,7 @@
     "slaughterer": {
       "source": "daemon_blood_slaughterer", "donor": ["gunwagon"],
       "args": "--clips idle_1,idle_2,run_1,melee_1,melee_2,fire_main,fire_left,die",
-      "mapping": {"height": 5.0, "idle": ["idle_1", "idle_2"], "moveSpeed": 3.4, "move": ["run_1"], "melee": ["melee_1", "melee_2"], "fire": ["fire_main", "fire_left"], "die": ["die"]}
+      "mapping": {"height": 7.1, "idle": ["idle_1", "idle_2"], "moveSpeed": 4.83, "move": ["run_1"], "melee": ["melee_1", "melee_2"], "fire": ["fire_main", "fire_left"], "die": ["die"]}
     },
     "brass_scorpion": {
       "source": "daemon_greater_brass_scorpion", "surface": {"organic": false}, "donor": ["gorkanaut"],
