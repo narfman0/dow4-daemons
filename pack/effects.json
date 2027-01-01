@@ -1,0 +1,34 @@
+{
+  // What the pack's units show in place of the Orks' own effects: pictures and sound, never the rules. Keys: dow4-factions docs/effects-plan.md
+  "shots": [
+    { "note": "Pink Horrors throw pink fire", "gun": "*ork_shootaboy_*", "like": "weapon_pistol_kustommegablasta", "flash": false, "colour": "#ff50b8" },
+    { "note": "Blue Horrors throw blue fire", "gun": "weapon_pistol_snazzgun", "like": "weapon_pistol_kustommegablasta", "flash": false, "colour": "#4a90ff" },
+    { "note": "Blight Drones and Nurglings spit green", "gun": ["*ork_deffkopta_slugga", "weapon_pistol_grotpistol"], "like": "weapon_pistol_kustommegablasta", "flash": false, "colour": "#86ff30" },
+    { "note": "towers and turrets: blue fire", "gun": ["*bdg_ork_*bigshoota"], "like": "weapon_pistol_kustommegablasta", "flash": false, "colour": "#4a90ff" },
+    { "note": "Blight Drones", "gun": "*ork_deffkopta_koptarokkit", "flash": false },
+    { "note": "towers that throw", "gun": ["*bdg_ork_*rokkitlauncha"], "flash": false },
+    { "note": "bile of the Plaguebearers", "gun": "*ork_meganob_kombiskorcha", "colour": "#86ff30 whites=1" }
+  ],
+  "flying": [
+    { "what": ["prjctl_ork_deffkopta_rokkit"], "like": "prjctl_ork_mekgun_kustommegakannon", "colour": "#86ff30", "size": 0.6 },
+    { "what": ["prjctl_ork_hq_rokkit", "prjctl_ork_listeningpost_rokkit", "prjctl_ork_production3_rokkit"], "like": "prjctl_ork_mekgun_kustommegakannon", "colour": "#4a90ff", "size": 0.6 },
+    { "note": "psychic bolts and lightning: red in the game", "what": ["prjctl_spm_chflibruniq_*"], "colour": "#4a90ff" }
+  ],
+  "blasts": [
+    { "what": ["*aoe_prjctl_ork_deffkopta_rokkit"], "effect": "0f94923c3723ebe45872e6f489df78e8", "colour": "#86ff30", "form": "size=0.35 speed=0.35 light=0" },
+    { "what": ["*aoe_prjctl_spm_chflibruniq_*"], "colour": "#4a90ff" }
+  ],
+  "bursts": [
+    { "note": "gathering the bolt", "effect": "d2e045ca1555e3549be517014ee7e39a", "colour": "#4a90ff" },
+    { "note": "gathering the bolt", "effect": "96eee940fa68ec942ba523fdf8ac7cf3", "colour": "#4a90ff" }
+  ],
+  "glow": [
+    { "for": ["abi_dae_*"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#ff7030 light=0.7", "size": 0.75, "seconds": 8, "at": [[0, 0.05, 0]] }
+  ],
+  "damage": [
+    { "note": "smoke: a pale cloud that rises and stays behind, and a small dark one beside it: one shows on dark ground, the other on light", "for": ["soul_grinder", "slaughterer", "brass_scorpion"], "below": 0.6, "effect": "338c1175b97251649b748b8c80e12b22", "form": "size=0.24 speed=1.7 life=1.6 rate=0.55 grey=3 trail", "at": [[0, 0.95, -0.8]] },
+    { "for": ["soul_grinder", "slaughterer", "brass_scorpion"], "below": 0.6, "effect": "062c6c42a3e774c45817e82ee6985688", "form": "size=0.18 speed=1.4 life=1.5 rate=0.4 trail", "at": [[0.2, 0.9, -0.6]] },
+    { "for": ["soul_grinder", "slaughterer", "brass_scorpion"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "at": [[0.2, 0.75, -0.3]] },
+    { "for": ["bdg_*"], "below": 0.5, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "size": 2, "at": [[2, 0.4, 2], [-2, 0.5, -1]] }
+  ]
+}
