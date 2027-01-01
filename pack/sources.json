@@ -31,8 +31,8 @@
     },
     "fury": {
       "source": "daemon_fury", "donor": ["stormboy"],
-      "args": "--show blood_letter_body,head_02,bloodthirster_wing_l,bloodthirster_wing_r --clips fb_idle_stand_01,fb_idle_stand_02,fb_run,fb_melee_attack_01,fb_melee_attack_02,fb_melee_attack_03,fb_death",
-      "mapping": {"height": 3.2, "idle": ["fb_idle_stand_01", "fb_idle_stand_02"], "moveSpeed": 3, "move": ["fb_run"], "melee": ["fb_melee_attack_01", "fb_melee_attack_02", "fb_melee_attack_03"], "fire": [], "die": ["fb_death"]}
+      "args": "--show blood_letter_body,head_02,bloodthirster_wing_l,bloodthirster_wing_r --clips fb_idle_stand_01,fb_idle_stand_02,fb_run,fb_melee_attack_01,fb_melee_attack_02,fb_melee_attack_03,fb_death,fly",
+      "mapping": {"height": 3.2, "idle": ["fb_idle_stand_01", "fb_idle_stand_02"], "moveSpeed": 3, "move": ["fb_run"], "jump": ["fly"], "melee": ["fb_melee_attack_01", "fb_melee_attack_02", "fb_melee_attack_03"], "fire": [], "die": ["fb_death"]}
     },
     "plaguebearer": {
       "source": "daemon_plague_bearer", "donor": ["meganob"],
