@@ -1,0 +1,850 @@
+{
+ "_comment": "Translation into ja-JP, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Chaos Daemons": "ケイオス・ディーモン",
+  "Bloodthirster": "ブラッドサースター",
+  "Greater daemon of war.": "戦を司る上級ディーモン",
+  "Herald of Slaanesh": "スラーネッシュのヘラルド",
+  "Leads the lesser daemons.": "下級ディーモンを率いる",
+  "Lord of Change": "ロード・オヴ・チェンジ",
+  "Greater daemon of sorcery.": "妖術を司る上級ディーモン",
+  "Herald on Juggernaut": "ヘラルド（ジャガーノート騎乗）",
+  "Mounted herald.": "獣にまたがるヘラルド",
+  "Warp Favour": "歪みの恩寵",
+  "The gods watch the slaughter: every death your host deals or suffers earns their favour.": "神々は殺戮を見つめている。自軍が与えた死も、被った死も、すべてが神々の恩寵となる",
+  "Splitting Flesh": "分裂する肉体",
+  "Lost members return one by one over time, at no cost.": "失われたメンバーが、時間経過とともに一体ずつ無償で復活する",
+  "Hunger for Skulls": "髑髏への渇望",
+  "Deals more damage and cuts deeper into armour for a duration.": "一定時間、与ダメージとアーマー貫通が増加する",
+  "Bloodreaper": "ブラッドリーパー",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Hunger for Skulls</b></indent>": "• <indent=3%>このユニットにメンバーが追加される</indent>\n• <indent=3%>すべての与ダメージが増加する</indent>\n\nアビリティを付与：\n• <indent=3%><b>髑髏への渇望</b></indent>",
+  "Iridescent Horror": "イリデセントホラー",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Brimstone Bomb</b></indent>": "• <indent=3%>このユニットにメンバーが追加される</indent>\n• <indent=3%>すべての与ダメージが増加する</indent>\n\nアビリティを付与：\n• <indent=3%><b>ブリムストーン爆弾</b></indent>",
+  "Creeping Rot": "忍び寄る腐敗",
+  "Enemies nearby keep losing HP and Armour. Several units with it count once.": "周囲の敵のHPとアーマーが減少し続ける。複数のユニットがいても効果は重複しない",
+  "Fires of Spite": "悪意の炎",
+  "Increases attack speed for a duration.": "一定時間、攻撃速度が上がる",
+  "Pounce": "飛びかかり",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "障害物を無視して指定位置に跳躍し、着地時にダメージを与える",
+  "Stupefying Musk": "恍惚の麝香",
+  "Enemies in range move slower and deal less damage for a duration.": "一定時間、範囲内の敵の移動速度が下がり、与ダメージが減少する",
+  "Grind Souls": "魂の粉砕",
+  "Crush target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "対象の敵を握り潰してメンバーを一体殺し、生命体であればHPを回復する。機械に対してはダメージを与える",
+  "Corroding Fog": "腐食の霧",
+  "Enemies in range lose Armour and take more damage for a duration.": "一定時間、範囲内の敵のアーマーが減少し、被ダメージが増加する",
+  "Wards of Blood": "血の護り",
+  "Takes less damage for a duration.": "一定時間、被ダメージが減少する",
+  "Call a pack of Flesh Hounds to the Commander's side.": "司令官のもとにフレッシュハウンドの群れを呼び寄せる",
+  "Descent of Wrath": "憤怒の降臨",
+  "Dive onto target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "障害物を無視して指定位置に急降下し、着地時に範囲ダメージを与える。使用時に合流ユニットは離脱する",
+  "Blind Rage": "盲目の激怒",
+  "Deals far more damage for a duration. At first the Commander fights on his own and takes no orders.": "一定時間、与ダメージが飛躍的に増加する。発動直後は司令官が独断で戦い、命令を受け付けない",
+  "Bolt of Change": "変化の矢",
+  "Hurl warp lightning at target location, dealing area damage.": "指定位置に歪みの稲妻を放ち、範囲ダメージを与える",
+  "Veil of Fate": "宿命の帳",
+  "Daemons nearby take less damage. Several of them count once.": "周囲のディーモンの被ダメージが減少する。複数いても効果は重複しない",
+  "Loose the Hounds": "猟犬を放て",
+  "Loose a Screamer": "スクリーマー解放",
+  "Send a Screamer at target enemy. It bursts on contact, dealing area damage.": "対象の敵にスクリーマーを放つ。接触すると破裂し、範囲ダメージを与える",
+  "Cinder Storm": "燃え殻の嵐",
+  "Breathe a storm of cinders over target location, dealing area damage.": "指定位置に燃え殻の嵐を吐きかけ、範囲ダメージを与える",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Warp Favour</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>耐久力が低い</indent>\n• <indent=3%>歪みの恩寵が最大のとき無償</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>機動力が高い</indent>\n• <indent=3%>周囲の敵を朦朧とさせる</indent>",
+  "Explosive Daemons": "爆発するディーモン",
+  "Daemon Sorcerer": "ディーモンの妖術師",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>スクリーマーを放つ</indent>",
+  "Commander": "司令官",
+  "All-Purpose Daemon Engine": "万能ディーモンエンジン",
+  "Anti-Armour Daemon Engine": "対アーマーディーモンエンジン",
+  "Increases repair speed for Nurglings.": "ナーグリングの修理速度が上がる",
+  "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>耐久力に優れた近接戦闘ユニット</indent>\n• <indent=3%>すべての距離を得意とする</indent>\n• <indent=3%>敵めがけて急降下する</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>周囲のディーモンを防護する</indent>",
+  "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "ディーモンの策略は、歪みの恩寵が高まるにつれて解除される。自軍が与えた死と被った死、そして恐怖の眼の建設によって増加する",
+  "Build Eyes of Terror. Every death in battle earns favour too": "恐怖の眼を建設する。戦場のあらゆる死も恩寵となる",
+  "Objective Available": "目標が確保可能",
+  "Blood Call": "血の呼び声",
+  "Daemonic Hide": "魔性の外皮",
+  "$speaker_ork_battlevoice$The gods take notice!": "$speaker_ork_battlevoice$神々がこちらを見ておられる！",
+  "$speaker_ork_battlevoice$Our favour grows!": "$speaker_ork_battlevoice$我らへの恩寵が高まっている！",
+  "$speaker_ork_battlevoice$The gods are pleased!": "$speaker_ork_battlevoice$神々はお喜びだ！",
+  "$speaker_beastboss$Nothing will stop us now!": "$speaker_beastboss$もはや我らを止められるものはない！",
+  "Super-Heavy Walker": "スーパーヘヴィウォーカー",
+  "Utility Infantry": "支援歩兵",
+  "Hellblade and Warpflame": "ヘルブレイド/歪みの炎",
+  "Blood Feast": "血の饗宴",
+  "Champions' Tithe": "チャンピオンの貢ぎ物",
+  "No Escape": "逃れる術なし",
+  "Brass Hide": "真鍮の外皮",
+  "Great Hellblade": "グレートヘルブレイド",
+  "Reaping Hellblade": "刈り取るヘルブレイド",
+  "Shed in His Name": "その御名のもとに流されし血",
+  "Daunting Roar": "威圧の咆哮",
+  "Grand Gate Tithe": "門への大いなる貢ぎ物",
+  "Hellblade": "ヘルブレイド",
+  "Rending Strike": "引き裂く一撃",
+  "Axe of Khorne": "コーンの斧",
+  "Seething Brimstone": "煮えたぎるブリムストーン",
+  "Willing Thralls": "喜びて従う下僕",
+  "Call of the Warp": "歪みの呼び声",
+  "Summon Brimstone Horrors": "ブリムストーンホラー召喚",
+  "Wide Swing": "大振り",
+  "Open Gate": "開かれし門",
+  "Locus of Excess": "放縦の焦点",
+  "Brass Armour": "真鍮の鎧",
+  "Juggernaut Charge": "ジャガーノート突撃",
+  "Hurling Blow": "吹き飛ばす一撃",
+  "Beacon Anchors": "標の錨",
+  "Hellfire Breath": "業火の息",
+  "Hastened Summoning": "召喚の加速",
+  "Swift Claim": "迅速確保",
+  "Gate Tithe": "門への貢ぎ物",
+  "Pit Tithe": "坑への貢ぎ物",
+  "Molten Breath": "溶融の息",
+  "Sweeping Claws": "薙ぎ払う鉤爪",
+  "Release Brimstones": "ブリムストーン解放",
+  "Brass Trample": "真鍮の蹂躙",
+  "Grand Summoning": "至大なる召喚",
+  "Rage of Khorne": "コーンの激怒",
+  "Rite of the Scorpion": "蠍の儀式",
+  "Blood Tithe": "血の貢ぎ物",
+  "Great Axe of Khorne": "コーンの大斧",
+  "Claws and Warpflame": "鉤爪/歪みの炎",
+  "Engine Fury": "機関の怒り",
+  "Gaze of Terror": "恐怖の凝視",
+  "Greater Summoning": "大いなる召喚",
+  "Summoning Beacon": "召喚の標",
+  "Beacon Wards": "標の護り",
+  "Lord of Slaughter": "殺戮の王",
+  "Cinder Breath": "燃え殻の息",
+  "Fiend Revel": "フィーンドの狂宴",
+  "Greater Beacon": "大いなる標",
+  "Grand Beacon": "至大なる標",
+  "Hardened Brimstone": "ブリムストーンの硬化",
+  "Gift of Nurgle": "ナーグルの贈り物",
+  "Soul Mending": "魂の修復",
+  "Warp Hide I": "歪みの外皮 I",
+  "Warp Hide II": "歪みの外皮 II",
+  "Bound Stone": "縛られし石",
+  "Daemon Engine Plating I": "ディーモンエンジンの装甲 I",
+  "Daemon Engine Plating II": "ディーモンエンジンの装甲 II",
+  "Blooded Legions": "血塗られし軍勢",
+  "Herald's Presence": "ヘラルドの威容",
+  "Brimstone Bomb": "ブリムストーン爆弾",
+  "Flesh Hound Hunt": "フレッシュハウンドの狩り",
+  "Warp Blaster": "歪みのブラスター",
+  "Plague Breath": "疫病の息",
+  "Unerring Wrath": "過たぬ憤怒",
+  "Chaos Cry": "渾沌の叫び",
+  "Swoop": "急襲飛行",
+  "Greater Warpflame": "大いなる歪みの炎",
+  "Great Skull Shot": "大いなる髑髏の砲弾",
+  "Blight Launchers": "ブライトランチャー",
+  "Daemonic Meteor": "魔の流星",
+  "Gift of Khorne": "コーンの贈り物",
+  "Hell-Forged Armour I": "地獄鍛えの装甲 I",
+  "Hell-Forged Armour II": "地獄鍛えの装甲 II",
+  "Soul Tithe I": "魂の貢ぎ物 I",
+  "Soul Tithe II": "魂の貢ぎ物 II",
+  "Soul Tithe III": "魂の貢ぎ物 III",
+  "Brimstone Tide": "ブリムストーンの大波",
+  "Lesser Daemon Fury I": "下級ディーモンの怒り I",
+  "Lesser Daemon Fury II": "下級ディーモンの怒り II",
+  "Warding Flames I": "護りの炎 I",
+  "Warding Flames II": "護りの炎 II",
+  "Brass Skin": "真鍮の肌",
+  "Self-Knitting Hulls": "自己再生する車体",
+  "Warp Bolt": "歪みの矢",
+  "Brimstone Spit": "硫黄吐き",
+  "Flame Torrent": "炎の奔流",
+  "Skull Bombard": "髑髏の臼砲",
+  "Brass Fangs": "真鍮の牙",
+  "Nurgling Menders": "ナーグリングの修理屋",
+  "Slaughterer Plating": "スローターラーの装甲",
+  "Fiercer Flames": "さらに激しき炎",
+  "Rushing Legions": "突進する軍勢",
+  "Rain of Warpfire": "歪みの火の雨",
+  "Bile Mortar": "胆汁臼砲",
+  "Hellfire Lance": "ヘルファイア・ランス",
+  "Scorpion Charge": "蠍の突撃",
+  "Bone Crusher": "骨砕き",
+  "Unholy Vigour I": "不浄なる活力 I",
+  "Unholy Vigour II": "不浄なる活力 II",
+  "Obelisk Wrath I": "オベリスクの憤怒 I",
+  "Obelisk Wrath II": "オベリスクの憤怒 II",
+  "Alpha Flesh Hound": "アルファ・フレッシュハウンド",
+  "Warpfire Brand": "歪みの火の烙印",
+  "Iron Claws": "鉄の鉤爪",
+  "Warp Conduit I": "歪みの導管 I",
+  "Warp Conduit II": "歪みの導管 II",
+  "Warp Conduit III": "歪みの導管 III",
+  "Favour of the Gods": "神々の寵愛",
+  "Warp Conduit": "歪みの導管",
+  "Rending Claws I": "引き裂く鉤爪 I",
+  "Rending Claws II": "引き裂く鉤爪 II",
+  "Gathering Storm": "迫り来る嵐",
+  "Warp Tap I": "歪みの汲み上げ I",
+  "Warp Tap II": "歪みの汲み上げ II",
+  "Warp Tap III": "歪みの汲み上げ III",
+  "Warp Beacon": "歪みの標",
+  "Fiends": "フィーンド",
+  "Target Dummy": "訓練用標的",
+  "Daemon Gate": "ディーモンの門",
+  "Blood Pit": "血の坑",
+  "Warp Arch": "歪みのアーチ",
+  "Garden Shrine": "庭園の祭殿",
+  "Screamer": "スクリーマー",
+  "Pink Horrors": "ピンクホラー",
+  "Bloodletters": "ブラッドレター",
+  "Blue Horrors": "ブルーホラー",
+  "Brimstone Horrors": "ブリムストーンホラー",
+  "Soul Grinder": "ソウルグラインダー",
+  "Blight Drones": "ブライトドローン",
+  "Brass Scorpion": "ブラス・スコーピオン",
+  "Gift of Tzeentch": "ティーンチの贈り物",
+  "Claw Obelisk": "鉤爪のオベリスク",
+  "Nurglings": "ナーグリング",
+  "Furies": "フューリー",
+  "Flesh Hounds": "フレッシュハウンド",
+  "Blood Slaughterer": "ブラッド・スローターラー",
+  "Power Node": "電力ノード",
+  "Star Gateway": "星の門",
+  "Plaguebearers": "プレーグベアラー",
+  "Herald of Tzeentch": "ティーンチのヘラルド",
+  "Obelisk Rows": "オベリスクの列",
+  "Ritual Circle": "儀式の円陣",
+  "Lost Soul": "迷える魂",
+  "Daemonette Champion": "ディーモネット・チャンピオン",
+  "Eye of Terror": "恐怖の眼",
+  "Obelisk Wall": "オベリスクの壁",
+  "Brass Gate": "真鍮の門",
+  "Warp Rift": "歪みの裂け目",
+  "Daemons of Chaos Undivided": "渾沌全神のディーモン",
+  "Beasts of Apocalypse": "黙示録の獣",
+  "Daemonic Scourge": "ディーモンの災禍",
+  "Incursion of Shadows": "影の侵攻",
+  "Daemons of Khorne": "コーンのディーモン",
+  "Daemons of Nurgle": "ナーグルのディーモン",
+  "Daemons of Slaanesh": "スラーネッシュのディーモン",
+  "Daemons of Tzeentch": "ティーンチのディーモン",
+  "Nurgling": "ナーグリング",
+  "Horror": "ホラー",
+  "Iridescent": "イリデセント",
+  "Bloodletter": "ブラッドレター",
+  "Daemonette": "ディーモネット",
+  "Fury": "フューリー",
+  "Plaguebearer": "プレーグベアラー",
+  "Blue Horror": "ブルーホラー",
+  "Flesh Hound": "フレッシュハウンド",
+  "Fiend": "フィーンド",
+  "Brimstone": "ブリムストーン",
+  "Tzeentch Herald": "ティーンチのヘラルド",
+  "Blight Drone": "ブライトドローン",
+  "Slaughterer": "スローターラー",
+  "Herald": "ヘラルド",
+  "Changer": "チェンジャー",
+  "Juggernaut": "ジャガーノート",
+  "Alpha Hound": "アルファ・ハウンド",
+  "Headquarters": "本拠地",
+  "Lesser Portal": "小さな門",
+  "Doom Pit": "破滅の坑",
+  "Warpgate": "歪みの門",
+  "Circle": "円陣",
+  "Gateway": "門",
+  "Icon": "イコン",
+  "Listening Post": "監視哨",
+  "Turret": "タレット",
+  "Eye": "眼",
+  "Obelisks": "オベリスク",
+  "Cover": "遮蔽物"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "a6eb4619",
+   "• <indent=3%>建設されると歪みの恩寵が増加する</indent>\n• <indent=3%>歪炎放射器装備</indent>\n• <indent=3%>耐久力が低い</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "99dd2de4",
+   "恐怖の眼"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "82f7167e",
+   "オベリスクの壁"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "a8f79fea",
+   "ブラス・スコーピオン"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "a07fc1cf",
+   "歪みの裂け目"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "625e1830",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>歪炎放射器装備</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "5765c7c8",
+   "歪みの標 I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "3ed20654",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>胆汁臼砲装備</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "d401b843",
+   "歪みの標 II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "93c156da",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>髑髏の臼砲装備</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "c607f37d",
+   "歪みの標 III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "be945acc",
+   "鉤爪のオベリスク"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "9443eda3",
+   "歪みの導管"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "7d6609ab",
+   "• <indent=3%>歩兵を生産する</indent>\n• <indent=3%>研究が可能になる</indent>\n• <indent=3%>歪炎放射器装備</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "0559543f",
+   "ディーモンの門"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "1a16f1c7",
+   "• <indent=3%>フレッシュハウンドとフィーンドを生産する</indent>\n• <indent=3%>研究が可能になる</indent>\n• <indent=3%>歪炎放射器装備</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b62ff09e",
+   "血の坑"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "27fc0d41",
+   "• <indent=3%>ビークルを生産する</indent>\n• <indent=3%>研究が可能になる</indent>\n• <indent=3%>歪炎放射器装備</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "a4c60a6a",
+   "歪みのアーチ"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "aa851f11",
+   "• <indent=3%>ブリムストーンホラーを配置する</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>リチャージ時間が長い</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "f91d2cc8",
+   "オベリスクの列"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "b7aeb18a",
+   "• <indent=3%>研究が可能になる</indent>\n• <indent=3%>歪炎放射器装備</indent>\n• <indent=3%>歪みのブラスター装備</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "23fb2e1c",
+   "儀式の円陣"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "098c49ca",
+   "歪みの恩寵の獲得量"
+  ],
+  "graph_y_label_income_waaagh": [
+   "ed7ece38",
+   "歪みの恩寵を獲得"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "098c49ca",
+   "歪みの恩寵の獲得量"
+  ],
+  "rec_ork_build_banner": [
+   "3b578dc0",
+   "歪みの恩寵が足りない"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "7e23d666",
+   "ディーモンの門を増やしてユニットを並行生産する"
+  ],
+  "rec_ork_build_more_production2": [
+   "ae9ff695",
+   "フレッシュハウンドの生産ペースを上げる"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "87a512e5",
+   "血の坑を増やしてユニットを並行生産する"
+  ],
+  "rec_ork_build_production1": [
+   "ab94688c",
+   "ディーモンの門を建設する"
+  ],
+  "rec_ork_build_production2": [
+   "37029879",
+   "血の坑を建設する"
+  ],
+  "rec_ork_build_production2_plain": [
+   "90868561",
+   "建設してフレッシュハウンドとフィーンドを生産可能にする"
+  ],
+  "rec_ork_build_production3": [
+   "82a89bae",
+   "歪みのアーチを建設する"
+  ],
+  "rec_ork_build_workshop": [
+   "125ccd75",
+   "儀式の円陣を建設する"
+  ],
+  "rec_ork_research_production1": [
+   "bf4a8113",
+   "研究が利用可能：ディーモンの門"
+  ],
+  "rec_ork_research_production2": [
+   "6092a2aa",
+   "研究が利用可能：血の坑"
+  ],
+  "rec_ork_research_production3": [
+   "bdaa1462",
+   "研究が利用可能：歪みのアーチ"
+  ],
+  "rec_ork_research_workshop": [
+   "f41158ee",
+   "研究が利用可能：儀式の円陣"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "ff256e8a",
+   "以下のユニットのアーマー貫通が強化される\n• <indent=3%>フレッシュハウンド</indent>\n• <indent=3%>フィーンド</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "ba80993e",
+   "ディーモンの全歩兵のアーマーが強化される\n\n以下には適用されない\n• <indent=3%>フィーンド</indent>\n• <indent=3%>プレーグベアラー</indent>\n• <indent=3%>ブライトドローン</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "0795311c",
+   "敵にダメージを与えた時の歪みの恩寵の獲得量が増加する"
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "d946aff5",
+   "さらなる歪みの恩寵"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "3b4a148c",
+   "以下のユニットのアーマーが強化される\n• <indent=3%>ブラッドレター</indent>\n• <indent=3%>フューリー</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "5666ad4c",
+   "全建造物の建設コストが下がる\n\n以下には適用されない\n• <indent=3%>ブラス・スコーピオン</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "aeee916a",
+   "以下のユニットの生産時間が短縮される\n• <indent=3%>ブラッドレター</indent>\n• <indent=3%>ピンクホラー</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "74acb62c",
+   "以下のユニットの修理速度が上がる\n• <indent=3%>ナーグリング</indent>\n• <indent=3%>迷える魂</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "d7726cc1",
+   "ブラッド・スローターラーの最大HPが増加する"
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "0d697344",
+   "以下のユニットのアーマーが強化される\n• <indent=3%>ブライトドローン</indent>\n• <indent=3%>ソウルグラインダー</indent>\n• <indent=3%>ブラッド・スローターラー</indent>\n• <indent=3%>ブラス・スコーピオン</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "7eded930",
+   "ディーモンの門が生産するユニットの生産時間が短縮される"
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "dda3fb7d",
+   "以下のユニットのすべての与ダメージが増加する\n• <indent=3%>ピンクホラー</indent>\n• <indent=3%>ブルーホラー</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "9dad7a6e",
+   "フィーンドの制圧速度が上がる"
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "52ae8239",
+   "以下のユニットの生産コストが減少する\n• <indent=3%>ブルーホラー</indent>\n• <indent=3%>プレーグベアラー</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "cc2c2ffd",
+   "血の坑が生産するユニットの生産コストが減少する"
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "447a8716",
+   "以下のユニットがベテラン度1で登場する\n• <indent=3%>ブラッドレター</indent>\n• <indent=3%>ピンクホラー</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "一定時間、範囲内のユニットの与ダメージが増加する"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "fd478eca",
+   "以下のユニットがビークルから受けるダメージが減少する\n• <indent=3%>フレッシュハウンド</indent>\n• <indent=3%>フィーンド</indent>\n• <indent=3%>ブリムストーンホラー</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>一定時間、敵のすべての与ダメージが減少する</indent>\n• <indent=3%>範囲内の敵に効果がある</indent>\n• <indent=3%>範囲内の敵を倒すと、このアビリティのクールダウンが短縮される</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "一定時間、範囲内のユニットの与ダメージが増加する"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "3717bd8d",
+   "司令官の近くにブリムストーンホラーの群れを2つ配置する"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "67dfa3f9",
+   "ジャガーノートが対象ユニットを踏みつけてダメージを与え、対象が生命体であればHPを回復する"
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "一定時間、範囲内のユニットの与ダメージが増加する"
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "1c9815dd",
+   "司令官の近くにブリムストーンホラーの群れを配置する"
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "fd478eca",
+   "以下のユニットがビークルから受けるダメージが減少する\n• <indent=3%>フレッシュハウンド</indent>\n• <indent=3%>フィーンド</indent>\n• <indent=3%>ブリムストーンホラー</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "685aba18",
+   "薙ぎ払う鉤爪"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "一定時間、範囲内のユニットの与ダメージが増加する"
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "4438b845",
+   "ブリムストーン爆弾"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "合流ユニットの最大HP、獲得経験値、与ダメージが増加する"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "合流ユニットの最大HP、獲得経験値、与ダメージが増加する"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "913b4d00",
+   "指定位置を薙ぎ払い、範囲ダメージを与える"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "913b4d00",
+   "指定位置を薙ぎ払い、範囲ダメージを与える"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "cfb7a71f",
+   "燃え殻の嵐"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "cfb7a71f",
+   "燃え殻の嵐"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "baa5e60c",
+   "• <indent=3%>指定位置に燃え盛る流星を落とし、範囲ダメージを与える</indent>\n• <indent=3%>一定確率でディーモンのユニットをランダムに配置する</indent>\n• <indent=3%>この方法で配置したユニットは、倒されても復活しない</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "12acd2a7",
+   "歪みの恩寵が足りない"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "33781c6d",
+   "ディーモンの策略"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "d7f418ae",
+   "指定位置に、操作できないブリムストーンホラーを複数配置する"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "921e3bf8",
+   "ブリムストーンホラーの大暴走"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "e1406664",
+   "指定位置に燃え盛る流星を落とし、範囲ダメージを与えてディーモンのユニットをランダムに配置する"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "418da47e",
+   "• <indent=3%>一定時間、すべてのユニットと建造物の攻撃速度と与ダメージが増加する</indent>\n• <indent=3%>恐怖の眼の付近の効果が上がる</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "ef54f4c4",
+   "歪みの恩寵大解放"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "0f218e9f",
+   "指定位置にフレッシュハウンドのユニットを配置する"
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "c71c12d3",
+   "指定位置にフィーンドのユニットを配置する"
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "30131ce7",
+   "アルファ・フレッシュハウンド"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "6ddce010",
+   "ヘラルド（ジャガーノート騎乗）"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "6ddce010",
+   "ヘラルド（ジャガーノート騎乗）"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "6ddce010",
+   "ヘラルド（ジャガーノート騎乗）"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "6ddce010",
+   "ヘラルド（ジャガーノート騎乗）"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "6ddce010",
+   "ヘラルド（ジャガーノート騎乗）"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "4ac077c2",
+   "ヘラルド"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "64999b7c",
+   "フレッシュハウンド"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "c88a5c7f",
+   "ブリムストーンホラー"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "eb73ed13",
+   "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>耐久力が低い</indent>\n• <indent=3%>歪みの恩寵が最大のとき無償</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "706a619b",
+   "ブラッドレター"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "2fc1ad53",
+   "ソウルグラインダー"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "2fc1ad53",
+   "ソウルグラインダー"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "2fc1ad53",
+   "ソウルグラインダー"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "2fc1ad53",
+   "ソウルグラインダー"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "2fc1ad53",
+   "ソウルグラインダー"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "dd8a0e68",
+   "ブライトドローン"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "1f97bb40",
+   "ブルーホラー"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "a8f79fea",
+   "ブラス・スコーピオン"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "fc95772d",
+   "ナーグリング"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "fc95772d",
+   "ナーグリング"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "e1e9dd6a",
+   "ブラッド・スローターラー"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "e1e9dd6a",
+   "ブラッド・スローターラー"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "e1e9dd6a",
+   "ブラッド・スローターラー"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "0d9bb412",
+   "プレーグベアラー"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "f1622b37",
+   "迷える魂"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "eb73ed13",
+   "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>耐久力が低い</indent>\n• <indent=3%>歪みの恩寵が最大のとき無償</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "5b6cad7d",
+   "ピンクホラー"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "53cdc133",
+   "フィーンド"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "b01ec3da",
+   "フューリー"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "2e5f682e",
+   "ディーモンの死骸"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "0a37b32f",
+   "ブラッドサースター"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "0a37b32f",
+   "ブラッドサースター"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "0a37b32f",
+   "ブラッドサースター"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "0a37b32f",
+   "ブラッドサースター"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "1d7e0d2e",
+   "ティーンチのヘラルド"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "75a1a632",
+   "ロード・オヴ・チェンジ"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "一定時間、範囲内のユニットの与ダメージが増加する"
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "3717bd8d",
+   "司令官の近くにブリムストーンホラーの群れを2つ配置する"
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "fd478eca",
+   "以下のユニットがビークルから受けるダメージが減少する\n• <indent=3%>フレッシュハウンド</indent>\n• <indent=3%>フィーンド</indent>\n• <indent=3%>ブリムストーンホラー</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>一定時間、敵のすべての与ダメージが減少する</indent>\n• <indent=3%>範囲内の敵に効果がある</indent>\n• <indent=3%>範囲内の敵を倒すと、このアビリティのクールダウンが短縮される</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "一定時間、範囲内のユニットの与ダメージが増加する"
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "3717bd8d",
+   "司令官の近くにブリムストーンホラーの群れを2つ配置する"
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "67dfa3f9",
+   "ジャガーノートが対象ユニットを踏みつけてダメージを与え、対象が生命体であればHPを回復する"
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "1c9815dd",
+   "司令官の近くにブリムストーンホラーの群れを配置する"
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "fd478eca",
+   "以下のユニットがビークルから受けるダメージが減少する\n• <indent=3%>フレッシュハウンド</indent>\n• <indent=3%>フィーンド</indent>\n• <indent=3%>ブリムストーンホラー</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "一定時間、範囲内のユニットの与ダメージが増加する"
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc713d7f",
+   "• <indent=3%>標準装備の武器がアップグレードされる</indent>\n• <indent=3%>ほとんどの対象に有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>薙ぎ払う鉤爪</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "8e23468b",
+   "• <indent=3%>このユニットにメンバーが追加される</indent>\n• <indent=3%>すべての与ダメージが増加する</indent>\n\nアビリティを付与：\n• <indent=3%><b>ブリムストーン爆弾</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "edf78766",
+   "歪みのブラスター"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "8c02347b",
+   "胆汁臼砲"
+  ],
+  "upg_ork_listeningpost_name": [
+   "5765c7c8",
+   "歪みの標 I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "d401b843",
+   "歪みの標 II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "c607f37d",
+   "歪みの標 III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "992e5510",
+   "コンビ胆汁臼砲"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "9443eda3",
+   "歪みの導管"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "9443eda3",
+   "歪みの導管"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "9443eda3",
+   "歪みの導管"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "d6c6a7c6",
+   "歪炎放射器"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "合流ユニットの最大HP、獲得経験値、与ダメージが増加する"
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "d6c6a7c6",
+   "歪炎放射器"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "0a1a5d2c",
+   "歪みのブラスター"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "55e2e4ca",
+   "• <indent=3%>標準装備の武器がアップグレードされる</indent>\n• <indent=3%>歩兵にきわめて有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>燃え殻の嵐</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "a09b6253",
+   "ツイン歪炎放射器"
+  ]
+ }
+}

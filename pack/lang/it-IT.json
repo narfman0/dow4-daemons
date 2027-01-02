@@ -1,0 +1,850 @@
+{
+ "_comment": "Translation into it-IT, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Chaos Daemons": "Demoni del Caos",
+  "Bloodthirster": "Assetato di Sangue",
+  "Greater daemon of war.": "Demone maggiore della guerra.",
+  "Herald of Slaanesh": "Araldo di Slaanesh",
+  "Leads the lesser daemons.": "Guida i demoni minori.",
+  "Lord of Change": "Signore del Mutamento",
+  "Greater daemon of sorcery.": "Demone maggiore della stregoneria.",
+  "Herald on Juggernaut": "Araldo su Juggernaut",
+  "Mounted herald.": "Araldo in sella.",
+  "Warp Favour": "Favore del Warp",
+  "The gods watch the slaughter: every death your host deals or suffers earns their favour.": "Gli dei osservano il massacro: ogni morte che la tua schiera infligge o subisce ti procura il loro favore.",
+  "Splitting Flesh": "Carne che si scinde",
+  "Lost members return one by one over time, at no cost.": "I membri persi ritornano uno alla volta nel tempo, senza alcun costo.",
+  "Hunger for Skulls": "Fame di teschi",
+  "Deals more damage and cuts deeper into armour for a duration.": "Infligge più danni e penetra più a fondo nelle armature per breve tempo.",
+  "Bloodreaper": "Mietisangue",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Hunger for Skulls</b></indent>": "• <indent=3%>Aggiunge un membro a questa unità</indent>\n• <indent=3%>Aumenta tutti i danni inflitti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Fame di teschi</b></indent>",
+  "Iridescent Horror": "Orrore Iridescente",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Brimstone Bomb</b></indent>": "• <indent=3%>Aggiunge un membro a questa unità</indent>\n• <indent=3%>Aumenta tutti i danni inflitti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Bomba sulfurea</b></indent>",
+  "Creeping Rot": "Marciume strisciante",
+  "Enemies nearby keep losing HP and Armour. Several units with it count once.": "I nemici vicini perdono continuamente PS e armatura. Più unità con questa abilità contano una volta sola.",
+  "Fires of Spite": "Fuochi del rancore",
+  "Increases attack speed for a duration.": "Aumenta la velocità d'attacco per breve tempo.",
+  "Pounce": "Balzo predatorio",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "Balza sulla posizione bersaglio, ignorando gli ostacoli e infliggendo danni all'atterraggio.",
+  "Stupefying Musk": "Effluvio inebriante",
+  "Enemies in range move slower and deal less damage for a duration.": "I nemici nel raggio d'azione si muovono più lentamente e infliggono meno danni per breve tempo.",
+  "Grind Souls": "Strazia anime",
+  "Crush target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "Schiaccia il nemico bersaglio, uccidendo un membro e ripristinando PS se era vivo. Alle macchine infligge invece danni.",
+  "Corroding Fog": "Nebbia corrosiva",
+  "Enemies in range lose Armour and take more damage for a duration.": "I nemici nel raggio d'azione perdono armatura e subiscono più danni per breve tempo.",
+  "Wards of Blood": "Protezioni di sangue",
+  "Takes less damage for a duration.": "Subisce meno danni per breve tempo.",
+  "Call a pack of Flesh Hounds to the Commander's side.": "Chiama un branco di Segugi di Khorne al fianco del Comandante.",
+  "Descent of Wrath": "Discesa dell'ira",
+  "Dive onto target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "Piomba sulla posizione bersaglio, ignorando gli ostacoli e infliggendo danni ad area all'atterraggio. Prima scollega l'unità.",
+  "Blind Rage": "Furia cieca",
+  "Deals far more damage for a duration. At first the Commander fights on his own and takes no orders.": "Infligge molti più danni per breve tempo. All'inizio il Comandante combatte da solo e non accetta ordini.",
+  "Bolt of Change": "Dardo del mutamento",
+  "Hurl warp lightning at target location, dealing area damage.": "Scaglia fulmini del Warp sulla posizione bersaglio, infliggendo danni ad area.",
+  "Veil of Fate": "Velo del destino",
+  "Daemons nearby take less damage. Several of them count once.": "I Demoni vicini subiscono meno danni. Più unità di questo tipo contano una volta sola.",
+  "Loose the Hounds": "Sguinzaglia i segugi",
+  "Loose a Screamer": "Libera uno Strillatore",
+  "Send a Screamer at target enemy. It bursts on contact, dealing area damage.": "Manda uno Strillatore contro il nemico bersaglio. Esplode al contatto, infliggendo danni ad area.",
+  "Cinder Storm": "Tempesta di braci",
+  "Breathe a storm of cinders over target location, dealing area damage.": "Soffia una tempesta di braci sulla posizione bersaglio, infliggendo danni ad area.",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Warp Favour</indent>": "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>\n• <indent=3%>Gratis con Favore del Warp al massimo</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Mobilità elevata</indent>\n• <indent=3%>Stordisce i nemici vicini</indent>",
+  "Explosive Daemons": "Demoni esplosivi",
+  "Daemon Sorcerer": "Demone stregone",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Efficace contro tutti i bersagli</indent>\n• <indent=3%>Libera uno Strillatore</indent>",
+  "Commander": "Comandante",
+  "All-Purpose Daemon Engine": "Macchina demoniaca multiuso",
+  "Anti-Armour Daemon Engine": "Macchina demoniaca anti-armature",
+  "Increases repair speed for Nurglings.": "Aumenta la velocità di riparazione dei Nurglini.",
+  "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Combattente a elevata durevolezza</indent>\n• <indent=3%>Efficace a tutte le distanze</indent>\n• <indent=3%>Piomba sul nemico</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Efficace contro tutti i bersagli</indent>\n• <indent=3%>Fa da scudo ai Demoni vicini</indent>",
+  "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "Gli stratagemmi dei Demoni si sbloccano con l'aumentare del Favore del Warp. Lo ottieni a ogni morte che la tua schiera infligge o subisce e costruendo Occhi del Terrore.",
+  "Build Eyes of Terror. Every death in battle earns favour too": "Costruisci Occhi del Terrore. Anche ogni morte in battaglia dà favore",
+  "Objective Available": "Obiettivo disponibile",
+  "Blood Call": "Richiamo di sangue",
+  "Daemonic Hide": "Scorza demoniaca",
+  "$speaker_ork_battlevoice$The gods take notice!": "$speaker_ork_battlevoice$Gli dei ci osservano!",
+  "$speaker_ork_battlevoice$Our favour grows!": "$speaker_ork_battlevoice$Il nostro favore cresce!",
+  "$speaker_ork_battlevoice$The gods are pleased!": "$speaker_ork_battlevoice$Gli dei sono compiaciuti!",
+  "$speaker_beastboss$Nothing will stop us now!": "$speaker_beastboss$Ora nulla ci fermerà!",
+  "Super-Heavy Walker": "Camminatore super pesante",
+  "Utility Infantry": "Fanteria semplice",
+  "Hellblade and Warpflame": "Lama infernale e fiamma del Warp",
+  "Blood Feast": "Banchetto di sangue",
+  "Champions' Tithe": "Tributo dei Campioni",
+  "No Escape": "Nessuna fuga",
+  "Brass Hide": "Scorza d'ottone",
+  "Great Hellblade": "Grande lama infernale",
+  "Reaping Hellblade": "Lama infernale mietitrice",
+  "Shed in His Name": "Sangue in Suo nome",
+  "Daunting Roar": "Ruggito intimidatorio",
+  "Grand Gate Tithe": "Tributo del gran Portale",
+  "Hellblade": "Lama infernale",
+  "Rending Strike": "Colpo dilaniante",
+  "Axe of Khorne": "Ascia di Khorne",
+  "Seething Brimstone": "Zolfo ribollente",
+  "Willing Thralls": "Schiavi volenterosi",
+  "Call of the Warp": "Richiamo del Warp",
+  "Summon Brimstone Horrors": "Evoca Orrori Sulfurei",
+  "Wide Swing": "Fendente ampio",
+  "Open Gate": "Portale aperto",
+  "Locus of Excess": "Locus dell'eccesso",
+  "Brass Armour": "Armatura d'ottone",
+  "Juggernaut Charge": "Carica del Juggernaut",
+  "Hurling Blow": "Colpo travolgente",
+  "Beacon Anchors": "Ancore dei Fari",
+  "Hellfire Breath": "Soffio del fuoco infernale",
+  "Hastened Summoning": "Evocazione accelerata",
+  "Swift Claim": "Rivendicazione rapida",
+  "Gate Tithe": "Tributo del Portale",
+  "Pit Tithe": "Tributo della Fossa",
+  "Molten Breath": "Soffio incandescente",
+  "Sweeping Claws": "Artigli roteanti",
+  "Release Brimstones": "Libera gli Orrori Sulfurei",
+  "Brass Trample": "Zoccoli d'ottone",
+  "Grand Summoning": "Grande evocazione",
+  "Rage of Khorne": "Furia di Khorne",
+  "Rite of the Scorpion": "Rito dello scorpione",
+  "Blood Tithe": "Tributo di Sangue",
+  "Great Axe of Khorne": "Grande ascia di Khorne",
+  "Claws and Warpflame": "Artigli e fiamma del Warp",
+  "Engine Fury": "Furia della macchina",
+  "Gaze of Terror": "Sguardo del terrore",
+  "Greater Summoning": "Evocazione superiore",
+  "Summoning Beacon": "Faro di evocazione",
+  "Beacon Wards": "Protezioni dei Fari",
+  "Lord of Slaughter": "Signore del massacro",
+  "Cinder Breath": "Soffio di braci",
+  "Fiend Revel": "Baldoria dei Diavoli",
+  "Greater Beacon": "Faro superiore",
+  "Grand Beacon": "Gran faro",
+  "Hardened Brimstone": "Zolfo temprato",
+  "Gift of Nurgle": "Dono di Nurgle",
+  "Soul Mending": "Risanamento d'anime",
+  "Warp Hide I": "Scorza del Warp I",
+  "Warp Hide II": "Scorza del Warp II",
+  "Bound Stone": "Pietra vincolata",
+  "Daemon Engine Plating I": "Corazzatura delle macchine demoniache I",
+  "Daemon Engine Plating II": "Corazzatura delle macchine demoniache II",
+  "Blooded Legions": "Legioni veterane",
+  "Herald's Presence": "Presenza dell'Araldo",
+  "Brimstone Bomb": "Bomba sulfurea",
+  "Flesh Hound Hunt": "Caccia dei Segugi di Khorne",
+  "Warp Blaster": "Folgoratore del Warp",
+  "Plague Breath": "Soffio pestilenziale",
+  "Unerring Wrath": "Ira infallibile",
+  "Chaos Cry": "Grido del Caos",
+  "Swoop": "Picchiata",
+  "Greater Warpflame": "Fiamma del Warp superiore",
+  "Great Skull Shot": "Gran salva di teschi",
+  "Blight Launchers": "Lanciapiaga",
+  "Daemonic Meteor": "Meteora demoniaca",
+  "Gift of Khorne": "Dono di Khorne",
+  "Hell-Forged Armour I": "Armatura forgiata negli inferi I",
+  "Hell-Forged Armour II": "Armatura forgiata negli inferi II",
+  "Soul Tithe I": "Tributo d'anime I",
+  "Soul Tithe II": "Tributo d'anime II",
+  "Soul Tithe III": "Tributo d'anime III",
+  "Brimstone Tide": "Marea sulfurea",
+  "Lesser Daemon Fury I": "Furia dei demoni minori I",
+  "Lesser Daemon Fury II": "Furia dei demoni minori II",
+  "Warding Flames I": "Fiamme protettrici I",
+  "Warding Flames II": "Fiamme protettrici II",
+  "Brass Skin": "Pelle d'ottone",
+  "Self-Knitting Hulls": "Scafi autorigeneranti",
+  "Warp Bolt": "Dardo del Warp",
+  "Brimstone Spit": "Sputo sulfureo",
+  "Flame Torrent": "Torrente di fiamme",
+  "Skull Bombard": "Bombarda di teschi",
+  "Brass Fangs": "Zanne d'ottone",
+  "Nurgling Menders": "Nurglini riparatori",
+  "Slaughterer Plating": "Corazzatura dei Massacratori",
+  "Fiercer Flames": "Fiamme più feroci",
+  "Rushing Legions": "Legioni impetuose",
+  "Rain of Warpfire": "Pioggia di fuoco del Warp",
+  "Bile Mortar": "Mortaio di bile",
+  "Hellfire Lance": "Lancia del fuoco infernale",
+  "Scorpion Charge": "Carica dello scorpione",
+  "Bone Crusher": "Frantumaossa",
+  "Unholy Vigour I": "Vigore empio I",
+  "Unholy Vigour II": "Vigore empio II",
+  "Obelisk Wrath I": "Ira degli Obelischi I",
+  "Obelisk Wrath II": "Ira degli Obelischi II",
+  "Alpha Flesh Hound": "Segugio di Khorne Alfa",
+  "Warpfire Brand": "Marchio di fuoco del Warp",
+  "Iron Claws": "Artigli di ferro",
+  "Warp Conduit I": "Condotto del Warp I",
+  "Warp Conduit II": "Condotto del Warp II",
+  "Warp Conduit III": "Condotto del Warp III",
+  "Favour of the Gods": "Favore degli dei",
+  "Warp Conduit": "Condotto del Warp",
+  "Rending Claws I": "Artigli dilanianti I",
+  "Rending Claws II": "Artigli dilanianti II",
+  "Gathering Storm": "Tempesta in arrivo",
+  "Warp Tap I": "Fonte del Warp I",
+  "Warp Tap II": "Fonte del Warp II",
+  "Warp Tap III": "Fonte del Warp III",
+  "Warp Beacon": "Faro del Warp",
+  "Fiends": "Diavoli",
+  "Target Dummy": "Manichino bersaglio",
+  "Daemon Gate": "Portale demoniaco",
+  "Blood Pit": "Fossa di sangue",
+  "Warp Arch": "Arco del Warp",
+  "Garden Shrine": "Santuario del giardino",
+  "Screamer": "Strillatore",
+  "Pink Horrors": "Orrori Rosa",
+  "Bloodletters": "Sanguinari",
+  "Blue Horrors": "Orrori Blu",
+  "Brimstone Horrors": "Orrori Sulfurei",
+  "Soul Grinder": "Strazia-anime",
+  "Blight Drones": "Droni della Piaga",
+  "Brass Scorpion": "Scorpione d'Ottone",
+  "Gift of Tzeentch": "Dono di Tzeentch",
+  "Claw Obelisk": "Obelisco degli artigli",
+  "Nurglings": "Nurglini",
+  "Furies": "Furie",
+  "Flesh Hounds": "Segugi di Khorne",
+  "Blood Slaughterer": "Massacratore di Sangue",
+  "Power Node": "Nodo energetico",
+  "Star Gateway": "Varco stellare",
+  "Plaguebearers": "Untori",
+  "Herald of Tzeentch": "Araldo di Tzeentch",
+  "Obelisk Rows": "File di obelischi",
+  "Ritual Circle": "Cerchio rituale",
+  "Lost Soul": "Anima Perduta",
+  "Daemonette Champion": "Campionessa delle Demonette",
+  "Eye of Terror": "Occhio del Terrore",
+  "Obelisk Wall": "Muro di obelischi",
+  "Brass Gate": "Cancello d'ottone",
+  "Warp Rift": "Squarcio del Warp",
+  "Daemons of Chaos Undivided": "Demoni del Caos Indiviso",
+  "Beasts of Apocalypse": "Bestie dell'Apocalisse",
+  "Daemonic Scourge": "Flagello Demoniaco",
+  "Incursion of Shadows": "Incursione delle Ombre",
+  "Daemons of Khorne": "Demoni di Khorne",
+  "Daemons of Nurgle": "Demoni di Nurgle",
+  "Daemons of Slaanesh": "Demoni di Slaanesh",
+  "Daemons of Tzeentch": "Demoni di Tzeentch",
+  "Nurgling": "Nurglino",
+  "Horror": "Orrore",
+  "Iridescent": "Iridescente",
+  "Bloodletter": "Sanguinario",
+  "Daemonette": "Demonetta",
+  "Fury": "Furia",
+  "Plaguebearer": "Untore",
+  "Blue Horror": "Orrore Blu",
+  "Flesh Hound": "Segugio di Khorne",
+  "Fiend": "Diavolo",
+  "Brimstone": "Orrore Sulfureo",
+  "Tzeentch Herald": "Araldo di Tzeentch",
+  "Blight Drone": "Drone della Piaga",
+  "Slaughterer": "Massacratore",
+  "Herald": "Araldo",
+  "Changer": "Signore del Mutamento",
+  "Juggernaut": "Juggernaut",
+  "Alpha Hound": "Segugio Alfa",
+  "Headquarters": "Quartier generale",
+  "Lesser Portal": "Portale minore",
+  "Doom Pit": "Fossa della condanna",
+  "Warpgate": "Portale del Warp",
+  "Circle": "Cerchio",
+  "Gateway": "Varco",
+  "Icon": "Icona",
+  "Listening Post": "Posto d'ascolto",
+  "Turret": "Torretta",
+  "Eye": "Occhio",
+  "Obelisks": "Obelischi",
+  "Cover": "Riparo"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "a6eb4619",
+   "• <indent=3%>Aumenta il Favore del Warp quando viene costruito</indent>\n• <indent=3%>Possiede uno sputafiamme del Warp</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "99dd2de4",
+   "Occhio del Terrore"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "82f7167e",
+   "Muro di obelischi"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "a8f79fea",
+   "Scorpione d'Ottone"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "a07fc1cf",
+   "Squarcio del Warp"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "625e1830",
+   "• <indent=3%>Fornisce Requisizione</indent>\n• <indent=3%>Impedisce la cattura da parte del nemico</indent>\n• <indent=3%>Possiede uno sputafiamme del Warp</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "5765c7c8",
+   "Faro del Warp I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "3ed20654",
+   "• <indent=3%>Fornisce Requisizione</indent>\n• <indent=3%>Impedisce la cattura da parte del nemico</indent>\n• <indent=3%>Possiede un mortaio di bile</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "d401b843",
+   "Faro del Warp II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "93c156da",
+   "• <indent=3%>Fornisce Requisizione</indent>\n• <indent=3%>Impedisce la cattura da parte del nemico</indent>\n• <indent=3%>Possiede una bombarda di teschi</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "c607f37d",
+   "Faro del Warp III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "be945acc",
+   "Obelisco degli artigli"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "9443eda3",
+   "Condotto del Warp"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "7d6609ab",
+   "• <indent=3%>Produce fanteria</indent>\n• <indent=3%>Fornisce ricerca</indent>\n• <indent=3%>Possiede uno sputafiamme del Warp</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "0559543f",
+   "Portale demoniaco"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "1a16f1c7",
+   "• <indent=3%>Produce Segugi di Khorne e Diavoli</indent>\n• <indent=3%>Fornisce ricerca</indent>\n• <indent=3%>Possiede uno sputafiamme del Warp</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b62ff09e",
+   "Fossa di sangue"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "27fc0d41",
+   "• <indent=3%>Produce veicoli</indent>\n• <indent=3%>Fornisce ricerca</indent>\n• <indent=3%>Possiede sputafiamme del Warp</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "a4c60a6a",
+   "Arco del Warp"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "aa851f11",
+   "• <indent=3%>Schiera Orrori Sulfurei</indent>\n• <indent=3%>Efficace contro i veicoli</indent>\n• <indent=3%>Tempo di ricarica lungo</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "f91d2cc8",
+   "File di obelischi"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "b7aeb18a",
+   "• <indent=3%>Fornisce ricerca</indent>\n• <indent=3%>Possiede sputafiamme del Warp</indent>\n• <indent=3%>Possiede un folgoratore del Warp</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "23fb2e1c",
+   "Cerchio rituale"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "098c49ca",
+   "Ottenimento Favore del Warp"
+  ],
+  "graph_y_label_income_waaagh": [
+   "ed7ece38",
+   "Favore del Warp ottenuto"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "098c49ca",
+   "Ottenimento Favore del Warp"
+  ],
+  "rec_ork_build_banner": [
+   "3b578dc0",
+   "Favore del Warp insufficiente"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "7e23d666",
+   "Costruisci altri Portali demoniaci per produrre unità in parallelo"
+  ],
+  "rec_ork_build_more_production2": [
+   "ae9ff695",
+   "Produci Segugi di Khorne più velocemente"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "87a512e5",
+   "Costruisci altre Fosse di sangue per produrre unità in parallelo"
+  ],
+  "rec_ork_build_production1": [
+   "ab94688c",
+   "Costruisci un Portale demoniaco"
+  ],
+  "rec_ork_build_production2": [
+   "37029879",
+   "Costruisci una Fossa di sangue"
+  ],
+  "rec_ork_build_production2_plain": [
+   "90868561",
+   "Costruisci per produrre Segugi di Khorne e Diavoli"
+  ],
+  "rec_ork_build_production3": [
+   "82a89bae",
+   "Costruisci un Arco del Warp"
+  ],
+  "rec_ork_build_workshop": [
+   "125ccd75",
+   "Costruisci un Cerchio rituale"
+  ],
+  "rec_ork_research_production1": [
+   "bf4a8113",
+   "Ricerca disponibile: Portale demoniaco"
+  ],
+  "rec_ork_research_production2": [
+   "6092a2aa",
+   "Ricerca disponibile: Fossa di sangue"
+  ],
+  "rec_ork_research_production3": [
+   "bdaa1462",
+   "Ricerca disponibile: Arco del Warp"
+  ],
+  "rec_ork_research_workshop": [
+   "f41158ee",
+   "Ricerca disponibile: Cerchio rituale"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "ff256e8a",
+   "Aumenta la Penetrazione armatura di queste unità:\n• <indent=3%>Segugi di Khorne</indent>\n• <indent=3%>Diavoli</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "ba80993e",
+   "Aumenta l'armatura per tutta la fanteria dei Demoni.\n\nNon si applica a:\n• <indent=3%>Diavoli</indent>\n• <indent=3%>Untori</indent>\n• <indent=3%>Droni della Piaga</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "0795311c",
+   "Aumenta l'ottenimento di Favore del Warp quando si infliggono danni ai nemici."
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "d946aff5",
+   "Favore del Warp superiore"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "3b4a148c",
+   "Aumenta l'armatura di queste unità:\n• <indent=3%>Sanguinari</indent>\n• <indent=3%>Furie</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "5666ad4c",
+   "Riduce i costi di produzione per tutte le strutture.\n\nNon si applica a:\n• <indent=3%>Scorpione d'Ottone</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "aeee916a",
+   "Riduce il tempo di produzione di queste unità:\n• <indent=3%>Sanguinari</indent>\n• <indent=3%>Orrori Rosa</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "74acb62c",
+   "Aumenta la velocità di riparazione di queste unità:\n• <indent=3%>Nurglini</indent>\n• <indent=3%>Anime Perdute</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "d7726cc1",
+   "Aumenta i PS massimi dei Massacratori di Sangue."
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "0d697344",
+   "Aumenta l'armatura di queste unità:\n• <indent=3%>Droni della Piaga</indent>\n• <indent=3%>Strazia-anime</indent>\n• <indent=3%>Massacratore di Sangue</indent>\n• <indent=3%>Scorpione d'Ottone</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "7eded930",
+   "Riduce il tempo di produzione delle unità dei Portali demoniaci."
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "dda3fb7d",
+   "Aumenta tutti i danni inflitti dalle seguenti unità:\n• <indent=3%>Orrori Rosa</indent>\n• <indent=3%>Orrori Blu</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "9dad7a6e",
+   "Aumenta la velocità di cattura dei Diavoli."
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "52ae8239",
+   "Riduce i costi di produzione di queste unità:\n• <indent=3%>Orrori Blu</indent>\n• <indent=3%>Untori</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "cc2c2ffd",
+   "Riduce i costi di produzione delle unità delle Fosse di sangue."
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "447a8716",
+   "Queste unità vengono prodotte con livello di maestria 1:\n• <indent=3%>Sanguinari</indent>\n• <indent=3%>Orrori Rosa</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "Aumenta per breve tempo i danni inflitti dalle unità nel raggio d'azione."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "fd478eca",
+   "Riduce i danni inflitti dai veicoli a queste unità:\n• <indent=3%>Segugi di Khorne</indent>\n• <indent=3%>Diavoli</indent>\n• <indent=3%>Orrori Sulfurei</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>Riduce per breve tempo tutti i danni inflitti dai nemici</indent>\n• <indent=3%>Ha effetto sui nemici nel raggio d'azione</indent>\n• <indent=3%>Uccidere nemici nel raggio d'azione riduce il tempo di ricarica di questa abilità</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "Aumenta per breve tempo i danni inflitti dalle unità nel raggio d'azione."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "3717bd8d",
+   "Schiera 2 branchi di Orrori Sulfurei vicino al Comandante."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "67dfa3f9",
+   "Il Juggernaut travolge l'unità bersaglio, infliggendo danni e ripristinando PS se il bersaglio era biologico."
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "Aumenta per breve tempo i danni inflitti dalle unità nel raggio d'azione."
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "1c9815dd",
+   "Schiera un branco di Orrori Sulfurei vicino al Comandante."
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "fd478eca",
+   "Riduce i danni inflitti dai veicoli a queste unità:\n• <indent=3%>Segugi di Khorne</indent>\n• <indent=3%>Diavoli</indent>\n• <indent=3%>Orrori Sulfurei</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "685aba18",
+   "Artigli roteanti"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "Aumenta per breve tempo i danni inflitti dalle unità nel raggio d'azione."
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "4438b845",
+   "Bomba sulfurea"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "Aumenta PS massimi, ottenimento di ESP e danni inflitti dell'unità assegnata."
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "Aumenta PS massimi, ottenimento di ESP e danni inflitti dell'unità assegnata."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "913b4d00",
+   "Sferza la posizione bersaglio, infliggendo danni ad area."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "913b4d00",
+   "Sferza la posizione bersaglio, infliggendo danni ad area."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "cfb7a71f",
+   "Tempesta di braci"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "cfb7a71f",
+   "Tempesta di braci"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "baa5e60c",
+   "• <indent=3%>Scaglia una meteora ardente sulla posizione bersaglio, infliggendo danni ad area</indent>\n• <indent=3%>Ha una probabilità di schierare unità casuali di Demoni</indent>\n• <indent=3%>Le unità schierate in questo modo non vengono ripristinate se uccise</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "12acd2a7",
+   "Non abbastanza Favore del Warp"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "33781c6d",
+   "Stratagemmi dei Demoni"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "d7f418ae",
+   "Schiera numerosi Orrori Sulfurei incontrollabili nella posizione bersaglio."
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "921e3bf8",
+   "Carica di Orrori Sulfurei"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "e1406664",
+   "Scaglia una meteora ardente sulla posizione bersaglio, infliggendo danni ad area e schierando unità casuali di Demoni."
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "418da47e",
+   "• <indent=3%>Aumenta per breve tempo la velocità d'attacco e i danni inflitti da tutte le unità e strutture</indent>\n• <indent=3%>Effetto aumentato in prossimità di Occhi del Terrore</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "ef54f4c4",
+   "Scatena il Favore del Warp"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "0f218e9f",
+   "Schiera un'unità di Segugi di Khorne nella posizione bersaglio."
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "c71c12d3",
+   "Schiera un'unità di Diavoli nella posizione bersaglio."
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "30131ce7",
+   "Segugio di Khorne Alfa"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "6ddce010",
+   "Araldo su Juggernaut"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "6ddce010",
+   "Araldo su Juggernaut"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "6ddce010",
+   "Araldo su Juggernaut"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "6ddce010",
+   "Araldo su Juggernaut"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "6ddce010",
+   "Araldo su Juggernaut"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "4ac077c2",
+   "Araldo"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "64999b7c",
+   "Segugi di Khorne"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "c88a5c7f",
+   "Orrori Sulfurei"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "eb73ed13",
+   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>\n• <indent=3%>Gratis con Favore del Warp al massimo</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "706a619b",
+   "Sanguinari"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "2fc1ad53",
+   "Strazia-anime"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "2fc1ad53",
+   "Strazia-anime"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "2fc1ad53",
+   "Strazia-anime"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "2fc1ad53",
+   "Strazia-anime"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "2fc1ad53",
+   "Strazia-anime"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "dd8a0e68",
+   "Droni della Piaga"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "1f97bb40",
+   "Orrori Blu"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "a8f79fea",
+   "Scorpione d'Ottone"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "fc95772d",
+   "Nurglini"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "fc95772d",
+   "Nurglini"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "e1e9dd6a",
+   "Massacratore di Sangue"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "e1e9dd6a",
+   "Massacratore di Sangue"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "e1e9dd6a",
+   "Massacratore di Sangue"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "0d9bb412",
+   "Untori"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "f1622b37",
+   "Anima Perduta"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "eb73ed13",
+   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>\n• <indent=3%>Gratis con Favore del Warp al massimo</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "5b6cad7d",
+   "Orrori Rosa"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "53cdc133",
+   "Diavoli"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "b01ec3da",
+   "Furie"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "2e5f682e",
+   "Cadavere di Demone"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "0a37b32f",
+   "Assetato di Sangue"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "0a37b32f",
+   "Assetato di Sangue"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "0a37b32f",
+   "Assetato di Sangue"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "0a37b32f",
+   "Assetato di Sangue"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "1d7e0d2e",
+   "Araldo di Tzeentch"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "75a1a632",
+   "Signore del Mutamento"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "Aumenta per breve tempo i danni inflitti dalle unità nel raggio d'azione."
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "3717bd8d",
+   "Schiera 2 branchi di Orrori Sulfurei vicino al Comandante."
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "fd478eca",
+   "Riduce i danni inflitti dai veicoli a queste unità:\n• <indent=3%>Segugi di Khorne</indent>\n• <indent=3%>Diavoli</indent>\n• <indent=3%>Orrori Sulfurei</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>Riduce per breve tempo tutti i danni inflitti dai nemici</indent>\n• <indent=3%>Ha effetto sui nemici nel raggio d'azione</indent>\n• <indent=3%>Uccidere nemici nel raggio d'azione riduce il tempo di ricarica di questa abilità</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "Aumenta per breve tempo i danni inflitti dalle unità nel raggio d'azione."
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "3717bd8d",
+   "Schiera 2 branchi di Orrori Sulfurei vicino al Comandante."
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "67dfa3f9",
+   "Il Juggernaut travolge l'unità bersaglio, infliggendo danni e ripristinando PS se il bersaglio era biologico."
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "1c9815dd",
+   "Schiera un branco di Orrori Sulfurei vicino al Comandante."
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "fd478eca",
+   "Riduce i danni inflitti dai veicoli a queste unità:\n• <indent=3%>Segugi di Khorne</indent>\n• <indent=3%>Diavoli</indent>\n• <indent=3%>Orrori Sulfurei</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "Aumenta per breve tempo i danni inflitti dalle unità nel raggio d'azione."
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc713d7f",
+   "• <indent=3%>Potenzia l'armamento predefinito</indent>\n• <indent=3%>Efficace contro la maggior parte dei bersagli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Artigli roteanti</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "8e23468b",
+   "• <indent=3%>Aggiunge un membro a questa unità</indent>\n• <indent=3%>Aumenta tutti i danni inflitti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Bomba sulfurea</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "edf78766",
+   "Folgoratori del Warp"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "8c02347b",
+   "Mortai di bile"
+  ],
+  "upg_ork_listeningpost_name": [
+   "5765c7c8",
+   "Faro del Warp I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "d401b843",
+   "Faro del Warp II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "c607f37d",
+   "Faro del Warp III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "992e5510",
+   "Combi-mortaio di bile"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "9443eda3",
+   "Condotto del Warp"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "9443eda3",
+   "Condotto del Warp"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "9443eda3",
+   "Condotto del Warp"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "d6c6a7c6",
+   "Sputafiamme del Warp"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "Aumenta PS massimi, ottenimento di ESP e danni inflitti dell'unità assegnata."
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "d6c6a7c6",
+   "Sputafiamme del Warp"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "0a1a5d2c",
+   "Folgoratore del Warp"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "55e2e4ca",
+   "• <indent=3%>Potenzia l'armamento predefinito</indent>\n• <indent=3%>Eccellente contro la fanteria</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Tempesta di braci</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "a09b6253",
+   "Doppio sputafiamme del Warp"
+  ]
+ }
+}

@@ -1,0 +1,850 @@
+{
+ "_comment": "Translation into zh-CN, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Chaos Daemons": "混沌恶魔",
+  "Bloodthirster": "嗜血狂魔",
+  "Greater daemon of war.": "司掌战争的大魔。",
+  "Herald of Slaanesh": "色孽先驱",
+  "Leads the lesser daemons.": "统领低阶恶魔。",
+  "Lord of Change": "万变魔君",
+  "Greater daemon of sorcery.": "司掌巫术的大魔。",
+  "Herald on Juggernaut": "铁甲魔兽先驱",
+  "Mounted herald.": "骑乘魔兽的先驱。",
+  "Warp Favour": "亚空间恩宠",
+  "The gods watch the slaughter: every death your host deals or suffers earns their favour.": "诸神注视着这场屠杀：你的大军每造成或承受一次死亡，都会赢得祂们的恩宠。",
+  "Splitting Flesh": "分裂之躯",
+  "Lost members return one by one over time, at no cost.": "失去的成员会随时间逐一返回，无需费用。",
+  "Hunger for Skulls": "颅骨饥渴",
+  "Deals more damage and cuts deeper into armour for a duration.": "一段时间内提升造成的伤害与穿甲。",
+  "Bloodreaper": "血腥收割者",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Hunger for Skulls</b></indent>": "• <indent=3%>为此单位增加一个成员</indent>\n• <indent=3%>提升所有造成的伤害</indent>\n\n获得能力：\n• <indent=3%><b>颅骨饥渴</b></indent>",
+  "Iridescent Horror": "虹彩惧妖",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Brimstone Bomb</b></indent>": "• <indent=3%>为此单位增加一个成员</indent>\n• <indent=3%>提升所有造成的伤害</indent>\n\n获得能力：\n• <indent=3%><b>硫磺炸弹</b></indent>",
+  "Creeping Rot": "蔓延腐败",
+  "Enemies nearby keep losing HP and Armour. Several units with it count once.": "附近的敌人持续损失生命值与护甲。多个单位拥有此能力时效果不叠加。",
+  "Fires of Spite": "怨恨之火",
+  "Increases attack speed for a duration.": "一段时间内提升攻击速度。",
+  "Pounce": "扑击",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "跃至目标位置，无视障碍物，落地时造成伤害。",
+  "Stupefying Musk": "迷魂麝香",
+  "Enemies in range move slower and deal less damage for a duration.": "一段时间内降低范围内敌人的移动速度与造成的伤害。",
+  "Grind Souls": "碾磨灵魂",
+  "Crush target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "碾碎目标敌人，击杀一个成员，若目标为活物则恢复生命值。对机械则改为造成伤害。",
+  "Corroding Fog": "腐蚀之雾",
+  "Enemies in range lose Armour and take more damage for a duration.": "一段时间内降低范围内敌人的护甲，并提升其受到的伤害。",
+  "Wards of Blood": "鲜血结界",
+  "Takes less damage for a duration.": "一段时间内降低受到的伤害。",
+  "Call a pack of Flesh Hounds to the Commander's side.": "召唤一群血肉猎犬至指挥官身边。",
+  "Descent of Wrath": "天怒降临",
+  "Dive onto target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "俯冲至目标位置，无视障碍物，落地时造成范围伤害。会先与单位分离。",
+  "Blind Rage": "盲目狂怒",
+  "Deals far more damage for a duration. At first the Commander fights on his own and takes no orders.": "一段时间内大幅提升造成的伤害。起初指挥官会自行战斗，不听从命令。",
+  "Bolt of Change": "万变魔箭",
+  "Hurl warp lightning at target location, dealing area damage.": "朝目标位置投射亚空间闪电，造成范围伤害。",
+  "Veil of Fate": "命运帷幕",
+  "Daemons nearby take less damage. Several of them count once.": "降低附近恶魔受到的伤害。多个同类单位时效果不叠加。",
+  "Loose the Hounds": "放出猎犬",
+  "Loose a Screamer": "放出尖啸者",
+  "Send a Screamer at target enemy. It bursts on contact, dealing area damage.": "派出一只尖啸者攻击目标敌人。接触时爆裂，造成范围伤害。",
+  "Cinder Storm": "余烬风暴",
+  "Breathe a storm of cinders over target location, dealing area damage.": "朝目标位置喷吐余烬风暴，造成范围伤害。",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Warp Favour</indent>": "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>耐力低</indent>\n• <indent=3%>亚空间恩宠爆满时免费</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>近战效果佳</indent>\n• <indent=3%>机动性高</indent>\n• <indent=3%>可使附近的敌人眩晕</indent>",
+  "Explosive Daemons": "爆炸恶魔",
+  "Daemon Sorcerer": "恶魔术士",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>远程效果佳</indent>\n• <indent=3%>对所有目标效果佳</indent>\n• <indent=3%>可派出尖啸者</indent>",
+  "Commander": "指挥官",
+  "All-Purpose Daemon Engine": "多功能恶魔引擎",
+  "Anti-Armour Daemon Engine": "对装甲恶魔引擎",
+  "Increases repair speed for Nurglings.": "提升纳垢灵的维修速度。",
+  "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>高耐力肉搏者</indent>\n• <indent=3%>远近距离效果皆佳</indent>\n• <indent=3%>可俯冲攻击敌人</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>远程效果佳</indent>\n• <indent=3%>对所有目标效果佳</indent>\n• <indent=3%>可为附近的恶魔提供护盾</indent>",
+  "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "恶魔策略随亚空间恩宠增长而解锁。你的大军每造成或承受一次死亡都能获得恩宠，建造恐惧之眼亦然。",
+  "Build Eyes of Terror. Every death in battle earns favour too": "建造恐惧之眼。战斗中的每次死亡也会赢得恩宠",
+  "Objective Available": "目标出现",
+  "Blood Call": "鲜血召唤",
+  "Daemonic Hide": "恶魔外皮",
+  "$speaker_ork_battlevoice$The gods take notice!": "$speaker_ork_battlevoice$诸神已经注意到了！",
+  "$speaker_ork_battlevoice$Our favour grows!": "$speaker_ork_battlevoice$我们的恩宠正在增长！",
+  "$speaker_ork_battlevoice$The gods are pleased!": "$speaker_ork_battlevoice$诸神甚悦！",
+  "$speaker_beastboss$Nothing will stop us now!": "$speaker_beastboss$如今无人能挡！",
+  "Super-Heavy Walker": "超重型行者",
+  "Utility Infantry": "辅助步兵",
+  "Hellblade and Warpflame": "地狱之刃与亚空间烈焰",
+  "Blood Feast": "鲜血盛宴",
+  "Champions' Tithe": "冠军贡赋",
+  "No Escape": "无处可逃",
+  "Brass Hide": "黄铜外皮",
+  "Great Hellblade": "巨型地狱之刃",
+  "Reaping Hellblade": "收割地狱之刃",
+  "Shed in His Name": "为祂而流",
+  "Daunting Roar": "骇人咆哮",
+  "Grand Gate Tithe": "宏伟之门贡赋",
+  "Hellblade": "地狱之刃",
+  "Rending Strike": "撕裂打击",
+  "Axe of Khorne": "恐虐战斧",
+  "Seething Brimstone": "沸腾硫磺",
+  "Willing Thralls": "自愿奴仆",
+  "Call of the Warp": "亚空间召唤",
+  "Summon Brimstone Horrors": "召唤硫磺惧妖",
+  "Wide Swing": "大幅挥击",
+  "Open Gate": "开启之门",
+  "Locus of Excess": "放纵焦点",
+  "Brass Armour": "黄铜护甲",
+  "Juggernaut Charge": "铁甲魔兽冲锋",
+  "Hurling Blow": "抛飞重击",
+  "Beacon Anchors": "信标之锚",
+  "Hellfire Breath": "地狱火吐息",
+  "Hastened Summoning": "加速召唤",
+  "Swift Claim": "迅捷占据",
+  "Gate Tithe": "大门贡赋",
+  "Pit Tithe": "鲜血坑贡赋",
+  "Molten Breath": "熔火吐息",
+  "Sweeping Claws": "横扫利爪",
+  "Release Brimstones": "释放硫磺惧妖",
+  "Brass Trample": "黄铜践踏",
+  "Grand Summoning": "宏伟召唤",
+  "Rage of Khorne": "恐虐之怒",
+  "Rite of the Scorpion": "魔蝎仪式",
+  "Blood Tithe": "血税",
+  "Great Axe of Khorne": "恐虐巨斧",
+  "Claws and Warpflame": "利爪与亚空间烈焰",
+  "Engine Fury": "引擎狂怒",
+  "Gaze of Terror": "恐惧凝视",
+  "Greater Summoning": "强化召唤",
+  "Summoning Beacon": "召唤信标",
+  "Beacon Wards": "信标结界",
+  "Lord of Slaughter": "屠杀领主",
+  "Cinder Breath": "余烬吐息",
+  "Fiend Revel": "妖兽狂欢",
+  "Greater Beacon": "强化信标",
+  "Grand Beacon": "宏伟信标",
+  "Hardened Brimstone": "硬化硫磺",
+  "Gift of Nurgle": "纳垢的恩赐",
+  "Soul Mending": "灵魂修补",
+  "Warp Hide I": "亚空间外皮 I",
+  "Warp Hide II": "亚空间外皮 II",
+  "Bound Stone": "束缚之石",
+  "Daemon Engine Plating I": "恶魔引擎装甲 I",
+  "Daemon Engine Plating II": "恶魔引擎装甲 II",
+  "Blooded Legions": "浴血军团",
+  "Herald's Presence": "先驱威仪",
+  "Brimstone Bomb": "硫磺炸弹",
+  "Flesh Hound Hunt": "血肉猎犬狩猎",
+  "Warp Blaster": "亚空间爆破炮",
+  "Plague Breath": "瘟疫吐息",
+  "Unerring Wrath": "精准之怒",
+  "Chaos Cry": "混沌呐喊",
+  "Swoop": "飞掠",
+  "Greater Warpflame": "强化亚空间烈焰",
+  "Great Skull Shot": "巨颅炮击",
+  "Blight Launchers": "枯萎发射器",
+  "Daemonic Meteor": "恶魔陨石",
+  "Gift of Khorne": "恐虐的恩赐",
+  "Hell-Forged Armour I": "地狱锻甲 I",
+  "Hell-Forged Armour II": "地狱锻甲 II",
+  "Soul Tithe I": "灵魂贡赋 I",
+  "Soul Tithe II": "灵魂贡赋 II",
+  "Soul Tithe III": "灵魂贡赋 III",
+  "Brimstone Tide": "硫磺之潮",
+  "Lesser Daemon Fury I": "低阶恶魔狂怒 I",
+  "Lesser Daemon Fury II": "低阶恶魔狂怒 II",
+  "Warding Flames I": "守护之焰 I",
+  "Warding Flames II": "守护之焰 II",
+  "Brass Skin": "黄铜皮肤",
+  "Self-Knitting Hulls": "自愈机体",
+  "Warp Bolt": "亚空间箭",
+  "Brimstone Spit": "硫磺喷吐",
+  "Flame Torrent": "烈焰洪流",
+  "Skull Bombard": "颅骨臼炮",
+  "Brass Fangs": "黄铜尖牙",
+  "Nurgling Menders": "纳垢灵修补匠",
+  "Slaughterer Plating": "屠戮者装甲",
+  "Fiercer Flames": "更猛烈的火焰",
+  "Rushing Legions": "奔袭军团",
+  "Rain of Warpfire": "亚空间火雨",
+  "Bile Mortar": "胆汁迫击炮",
+  "Hellfire Lance": "地狱火长矛",
+  "Scorpion Charge": "魔蝎冲锋",
+  "Bone Crusher": "碎骨者",
+  "Unholy Vigour I": "邪异活力 I",
+  "Unholy Vigour II": "邪异活力 II",
+  "Obelisk Wrath I": "方尖碑之怒 I",
+  "Obelisk Wrath II": "方尖碑之怒 II",
+  "Alpha Flesh Hound": "血肉猎犬首领",
+  "Warpfire Brand": "亚空间火印",
+  "Iron Claws": "钢铁利爪",
+  "Warp Conduit I": "亚空间导管 I",
+  "Warp Conduit II": "亚空间导管 II",
+  "Warp Conduit III": "亚空间导管 III",
+  "Favour of the Gods": "诸神恩宠",
+  "Warp Conduit": "亚空间导管",
+  "Rending Claws I": "撕裂利爪 I",
+  "Rending Claws II": "撕裂利爪 II",
+  "Gathering Storm": "风暴将至",
+  "Warp Tap I": "亚空间汲取 I",
+  "Warp Tap II": "亚空间汲取 II",
+  "Warp Tap III": "亚空间汲取 III",
+  "Warp Beacon": "亚空间信标",
+  "Fiends": "妖兽",
+  "Target Dummy": "训练假人",
+  "Daemon Gate": "恶魔之门",
+  "Blood Pit": "鲜血坑",
+  "Warp Arch": "亚空间拱门",
+  "Garden Shrine": "花园神龛",
+  "Screamer": "尖啸者",
+  "Pink Horrors": "粉红惧妖",
+  "Bloodletters": "放血鬼",
+  "Blue Horrors": "蓝色惧妖",
+  "Brimstone Horrors": "硫磺惧妖",
+  "Soul Grinder": "磨魂者",
+  "Blight Drones": "枯萎无人机",
+  "Brass Scorpion": "黄铜魔蝎",
+  "Gift of Tzeentch": "奸奇的恩赐",
+  "Claw Obelisk": "利爪方尖碑",
+  "Nurglings": "纳垢灵",
+  "Furies": "狂怒魔",
+  "Flesh Hounds": "血肉猎犬",
+  "Blood Slaughterer": "血腥屠戮者",
+  "Power Node": "电力节点",
+  "Star Gateway": "群星之门",
+  "Plaguebearers": "瘟疫使者",
+  "Herald of Tzeentch": "奸奇先驱",
+  "Obelisk Rows": "方尖碑列",
+  "Ritual Circle": "仪式法阵",
+  "Lost Soul": "失落之魂",
+  "Daemonette Champion": "欲魔冠军",
+  "Eye of Terror": "恐惧之眼",
+  "Obelisk Wall": "方尖碑墙",
+  "Brass Gate": "黄铜之门",
+  "Warp Rift": "亚空间裂隙",
+  "Daemons of Chaos Undivided": "混沌无分恶魔",
+  "Beasts of Apocalypse": "天启之兽",
+  "Daemonic Scourge": "恶魔天灾",
+  "Incursion of Shadows": "暗影入侵",
+  "Daemons of Khorne": "恐虐恶魔",
+  "Daemons of Nurgle": "纳垢恶魔",
+  "Daemons of Slaanesh": "色孽恶魔",
+  "Daemons of Tzeentch": "奸奇恶魔",
+  "Nurgling": "纳垢灵",
+  "Horror": "惧妖",
+  "Iridescent": "虹彩惧妖",
+  "Bloodletter": "放血鬼",
+  "Daemonette": "欲魔",
+  "Fury": "狂怒魔",
+  "Plaguebearer": "瘟疫使者",
+  "Blue Horror": "蓝色惧妖",
+  "Flesh Hound": "血肉猎犬",
+  "Fiend": "妖兽",
+  "Brimstone": "硫磺惧妖",
+  "Tzeentch Herald": "奸奇先驱",
+  "Blight Drone": "枯萎无人机",
+  "Slaughterer": "血腥屠戮者",
+  "Herald": "先驱",
+  "Changer": "万变魔君",
+  "Juggernaut": "铁甲魔兽",
+  "Alpha Hound": "血肉猎犬首领",
+  "Headquarters": "总部",
+  "Lesser Portal": "小型传送门",
+  "Doom Pit": "末日坑",
+  "Warpgate": "亚空间门",
+  "Circle": "法阵",
+  "Gateway": "群星之门",
+  "Icon": "圣像",
+  "Listening Post": "监听哨",
+  "Turret": "炮台",
+  "Eye": "恐惧之眼",
+  "Obelisks": "方尖碑",
+  "Cover": "掩体"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "a6eb4619",
+   "• <indent=3%>建造完毕时增加亚空间恩宠</indent>\n• <indent=3%>装备亚空间烈焰喷吐器</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "99dd2de4",
+   "恐惧之眼"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "82f7167e",
+   "方尖碑墙"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "a8f79fea",
+   "黄铜魔蝎"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "a07fc1cf",
+   "亚空间裂隙"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "625e1830",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>装备亚空间烈焰喷吐器</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "5765c7c8",
+   "亚空间信标 I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "3ed20654",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>装备胆汁迫击炮</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "d401b843",
+   "亚空间信标 II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "93c156da",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>装备颅骨臼炮</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "c607f37d",
+   "亚空间信标 III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "be945acc",
+   "利爪方尖碑"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "9443eda3",
+   "亚空间导管"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "7d6609ab",
+   "• <indent=3%>生产步兵</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>装备亚空间烈焰喷吐器</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "0559543f",
+   "恶魔之门"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "1a16f1c7",
+   "• <indent=3%>生产血肉猎犬与妖兽</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>装备亚空间烈焰喷吐器</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b62ff09e",
+   "鲜血坑"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "27fc0d41",
+   "• <indent=3%>生产载具</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>装备亚空间烈焰喷吐器</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "a4c60a6a",
+   "亚空间拱门"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "aa851f11",
+   "• <indent=3%>部署硫磺惧妖</indent>\n• <indent=3%>对载具效果佳</indent>\n• <indent=3%>充能时间长</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "f91d2cc8",
+   "方尖碑列"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "b7aeb18a",
+   "• <indent=3%>提供研究</indent>\n• <indent=3%>装备亚空间烈焰喷吐器</indent>\n• <indent=3%>装备亚空间爆破炮</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "23fb2e1c",
+   "仪式法阵"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "098c49ca",
+   "亚空间恩宠获得量"
+  ],
+  "graph_y_label_income_waaagh": [
+   "ed7ece38",
+   "已获得的亚空间恩宠"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "098c49ca",
+   "亚空间恩宠获得量"
+  ],
+  "rec_ork_build_banner": [
+   "3b578dc0",
+   "亚空间恩宠不足"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "7e23d666",
+   "建造更多恶魔之门以同时生产多个单位"
+  ],
+  "rec_ork_build_more_production2": [
+   "ae9ff695",
+   "血肉猎犬生产速度加快"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "87a512e5",
+   "建造更多鲜血坑以同时生产多个单位"
+  ],
+  "rec_ork_build_production1": [
+   "ab94688c",
+   "建造恶魔之门"
+  ],
+  "rec_ork_build_production2": [
+   "37029879",
+   "建造鲜血坑"
+  ],
+  "rec_ork_build_production2_plain": [
+   "90868561",
+   "建造以生产血肉猎犬与妖兽"
+  ],
+  "rec_ork_build_production3": [
+   "82a89bae",
+   "建造亚空间拱门"
+  ],
+  "rec_ork_build_workshop": [
+   "125ccd75",
+   "建造仪式法阵"
+  ],
+  "rec_ork_research_production1": [
+   "bf4a8113",
+   "可进行研究：恶魔之门"
+  ],
+  "rec_ork_research_production2": [
+   "6092a2aa",
+   "可进行研究：鲜血坑"
+  ],
+  "rec_ork_research_production3": [
+   "bdaa1462",
+   "可进行研究：亚空间拱门"
+  ],
+  "rec_ork_research_workshop": [
+   "f41158ee",
+   "可进行研究：仪式法阵"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "ff256e8a",
+   "提升下列单位的穿甲：\n• <indent=3%>血肉猎犬</indent>\n• <indent=3%>妖兽</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "ba80993e",
+   "提升所有恶魔步兵的护甲。\n\n不适用于：\n• <indent=3%>妖兽</indent>\n• <indent=3%>瘟疫使者</indent>\n• <indent=3%>枯萎无人机</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "0795311c",
+   "提升对敌人造成伤害时的亚空间恩宠获得量。"
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "d946aff5",
+   "更盛的亚空间恩宠"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "3b4a148c",
+   "提升下列单位的护甲：\n• <indent=3%>放血鬼</indent>\n• <indent=3%>狂怒魔</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "5666ad4c",
+   "降低所有建筑的建造费用。\n\n不适用于：\n• <indent=3%>黄铜魔蝎</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "aeee916a",
+   "缩短下列单位的生产时间：\n• <indent=3%>放血鬼</indent>\n• <indent=3%>粉红惧妖</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "74acb62c",
+   "提升下列单位的维修速度：\n• <indent=3%>纳垢灵</indent>\n• <indent=3%>失落之魂</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "d7726cc1",
+   "增加血腥屠戮者的最大生命值。"
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "0d697344",
+   "提升下列单位的护甲：\n• <indent=3%>枯萎无人机</indent>\n• <indent=3%>磨魂者</indent>\n• <indent=3%>血腥屠戮者</indent>\n• <indent=3%>黄铜魔蝎</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "7eded930",
+   "缩短恶魔之门单位的生产时间。"
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "dda3fb7d",
+   "提升下列单位造成的所有伤害：\n• <indent=3%>粉红惧妖</indent>\n• <indent=3%>蓝色惧妖</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "9dad7a6e",
+   "提升妖兽的占领速度。"
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "52ae8239",
+   "降低下列单位的生产成本：\n• <indent=3%>蓝色惧妖</indent>\n• <indent=3%>瘟疫使者</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "cc2c2ffd",
+   "降低鲜血坑单位的生产成本。"
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "447a8716",
+   "下列单位生产时初始老兵等级为 1：\n• <indent=3%>放血鬼</indent>\n• <indent=3%>粉红惧妖</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "一段时间内提升范围内单位造成的伤害。"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "fd478eca",
+   "降低下列单位受到的载具伤害：\n• <indent=3%>血肉猎犬</indent>\n• <indent=3%>妖兽</indent>\n• <indent=3%>硫磺惧妖</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>一段时间内降低敌人造成的所有伤害</indent>\n• <indent=3%>对范围内的敌人生效</indent>\n• <indent=3%>击杀范围内的敌人会缩短此能力的冷却时间</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "一段时间内提升范围内单位造成的伤害。"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "3717bd8d",
+   "在指挥官附近部署 2 群硫磺惧妖。"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "67dfa3f9",
+   "铁甲魔兽践踏目标单位，造成伤害，若目标为生物则恢复生命值。"
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "一段时间内提升范围内单位造成的伤害。"
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "1c9815dd",
+   "在指挥官附近部署一群硫磺惧妖。"
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "fd478eca",
+   "降低下列单位受到的载具伤害：\n• <indent=3%>血肉猎犬</indent>\n• <indent=3%>妖兽</indent>\n• <indent=3%>硫磺惧妖</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "685aba18",
+   "横扫利爪"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "一段时间内提升范围内单位造成的伤害。"
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "4438b845",
+   "硫磺炸弹"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "提升附编单位的最大生命值、经验值获得量和造成的伤害。"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "提升附编单位的最大生命值、经验值获得量和造成的伤害。"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "913b4d00",
+   "猛击目标位置，造成范围伤害。"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "913b4d00",
+   "猛击目标位置，造成范围伤害。"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "cfb7a71f",
+   "余烬风暴"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "cfb7a71f",
+   "余烬风暴"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "baa5e60c",
+   "• <indent=3%>朝目标位置投下燃烧陨石，造成范围伤害</indent>\n• <indent=3%>有几率部署随机恶魔单位</indent>\n• <indent=3%>以此方式部署的单位被击杀后无法恢复</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "12acd2a7",
+   "亚空间恩宠不足"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "33781c6d",
+   "恶魔策略"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "d7f418ae",
+   "在目标位置部署多个无法控制的硫磺惧妖。"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "921e3bf8",
+   "硫磺惧妖狂奔"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "e1406664",
+   "朝目标位置投下燃烧陨石，造成范围伤害并部署随机恶魔单位。"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "418da47e",
+   "• <indent=3%>一段时间内提升所有单位和建筑的攻击速度与造成的伤害</indent>\n• <indent=3%>在恐惧之眼附近提升更高</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "ef54f4c4",
+   "释放亚空间恩宠"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "0f218e9f",
+   "将一个血肉猎犬单位部署至目标位置。"
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "c71c12d3",
+   "将一个妖兽单位部署至目标位置。"
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "30131ce7",
+   "血肉猎犬首领"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "6ddce010",
+   "铁甲魔兽先驱"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "6ddce010",
+   "铁甲魔兽先驱"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "6ddce010",
+   "铁甲魔兽先驱"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "6ddce010",
+   "铁甲魔兽先驱"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "6ddce010",
+   "铁甲魔兽先驱"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "4ac077c2",
+   "先驱"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "64999b7c",
+   "血肉猎犬"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "c88a5c7f",
+   "硫磺惧妖"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "eb73ed13",
+   "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>耐力低</indent>\n• <indent=3%>亚空间恩宠爆满时免费</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "706a619b",
+   "放血鬼"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "2fc1ad53",
+   "磨魂者"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "2fc1ad53",
+   "磨魂者"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "2fc1ad53",
+   "磨魂者"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "2fc1ad53",
+   "磨魂者"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "2fc1ad53",
+   "磨魂者"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "dd8a0e68",
+   "枯萎无人机"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "1f97bb40",
+   "蓝色惧妖"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "a8f79fea",
+   "黄铜魔蝎"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "fc95772d",
+   "纳垢灵"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "fc95772d",
+   "纳垢灵"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "e1e9dd6a",
+   "血腥屠戮者"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "e1e9dd6a",
+   "血腥屠戮者"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "e1e9dd6a",
+   "血腥屠戮者"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "0d9bb412",
+   "瘟疫使者"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "f1622b37",
+   "失落之魂"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "eb73ed13",
+   "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>耐力低</indent>\n• <indent=3%>亚空间恩宠爆满时免费</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "5b6cad7d",
+   "粉红惧妖"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "53cdc133",
+   "妖兽"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "b01ec3da",
+   "狂怒魔"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "2e5f682e",
+   "恶魔尸体"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "0a37b32f",
+   "嗜血狂魔"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "0a37b32f",
+   "嗜血狂魔"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "0a37b32f",
+   "嗜血狂魔"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "0a37b32f",
+   "嗜血狂魔"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "1d7e0d2e",
+   "奸奇先驱"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "75a1a632",
+   "万变魔君"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "一段时间内提升范围内单位造成的伤害。"
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "3717bd8d",
+   "在指挥官附近部署 2 群硫磺惧妖。"
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "fd478eca",
+   "降低下列单位受到的载具伤害：\n• <indent=3%>血肉猎犬</indent>\n• <indent=3%>妖兽</indent>\n• <indent=3%>硫磺惧妖</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>一段时间内降低敌人造成的所有伤害</indent>\n• <indent=3%>对范围内的敌人生效</indent>\n• <indent=3%>击杀范围内的敌人会缩短此能力的冷却时间</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "一段时间内提升范围内单位造成的伤害。"
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "3717bd8d",
+   "在指挥官附近部署 2 群硫磺惧妖。"
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "67dfa3f9",
+   "铁甲魔兽践踏目标单位，造成伤害，若目标为生物则恢复生命值。"
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "1c9815dd",
+   "在指挥官附近部署一群硫磺惧妖。"
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "fd478eca",
+   "降低下列单位受到的载具伤害：\n• <indent=3%>血肉猎犬</indent>\n• <indent=3%>妖兽</indent>\n• <indent=3%>硫磺惧妖</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "一段时间内提升范围内单位造成的伤害。"
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc713d7f",
+   "• <indent=3%>升级默认武器</indent>\n• <indent=3%>对大多数目标效果佳</indent>\n\n获得能力：\n• <indent=3%><b>横扫利爪</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "8e23468b",
+   "• <indent=3%>为此单位增加一个成员</indent>\n• <indent=3%>提升所有造成的伤害</indent>\n\n获得能力：\n• <indent=3%><b>硫磺炸弹</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "edf78766",
+   "亚空间爆破炮"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "8c02347b",
+   "胆汁迫击炮"
+  ],
+  "upg_ork_listeningpost_name": [
+   "5765c7c8",
+   "亚空间信标 I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "d401b843",
+   "亚空间信标 II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "c607f37d",
+   "亚空间信标 III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "992e5510",
+   "双联胆汁迫击炮"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "9443eda3",
+   "亚空间导管"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "9443eda3",
+   "亚空间导管"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "9443eda3",
+   "亚空间导管"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "d6c6a7c6",
+   "亚空间烈焰喷吐器"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "提升附编单位的最大生命值、经验值获得量和造成的伤害。"
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "d6c6a7c6",
+   "亚空间烈焰喷吐器"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "0a1a5d2c",
+   "亚空间爆破炮"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "55e2e4ca",
+   "• <indent=3%>升级默认武器</indent>\n• <indent=3%>对步兵效果极佳</indent>\n\n获得能力：\n• <indent=3%><b>余烬风暴</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "a09b6253",
+   "双联亚空间烈焰喷吐器"
+  ]
+ }
+}

@@ -1,0 +1,850 @@
+{
+ "_comment": "Translation into pt-BR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Chaos Daemons": "Demônios do Caos",
+  "Bloodthirster": "Sedento de Sangue",
+  "Greater daemon of war.": "Grande demônio da guerra.",
+  "Herald of Slaanesh": "Arauto de Slaanesh",
+  "Leads the lesser daemons.": "Lidera os demônios menores.",
+  "Lord of Change": "Senhor da Mudança",
+  "Greater daemon of sorcery.": "Grande demônio da feitiçaria.",
+  "Herald on Juggernaut": "Arauto em Juggernaut",
+  "Mounted herald.": "Arauto montado.",
+  "Warp Favour": "Favor do Warp",
+  "The gods watch the slaughter: every death your host deals or suffers earns their favour.": "Os deuses assistem à matança: cada morte que sua hoste causa ou sofre atrai o favor deles.",
+  "Splitting Flesh": "Carne que se Divide",
+  "Lost members return one by one over time, at no cost.": "Integrantes perdidos retornam um a um ao longo do tempo, sem custo.",
+  "Hunger for Skulls": "Fome de Crânios",
+  "Deals more damage and cuts deeper into armour for a duration.": "Causa mais dano e perfura mais a armadura por um tempo.",
+  "Bloodreaper": "Ceifador de Sangue",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Hunger for Skulls</b></indent>": "• <indent=3%>Acrescenta um integrante a esta unidade</indent>\n• <indent=3%>Aumenta todo o dano causado</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Fome de Crânios</b></indent>",
+  "Iridescent Horror": "Horror Iridescente",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Brimstone Bomb</b></indent>": "• <indent=3%>Acrescenta um integrante a esta unidade</indent>\n• <indent=3%>Aumenta todo o dano causado</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Bomba de Enxofre</b></indent>",
+  "Creeping Rot": "Podridão Rastejante",
+  "Enemies nearby keep losing HP and Armour. Several units with it count once.": "Inimigos próximos perdem PV e Armadura continuamente. Várias unidades com esta habilidade contam como uma só.",
+  "Fires of Spite": "Fogos do Rancor",
+  "Increases attack speed for a duration.": "Aumenta a velocidade de ataque por um tempo.",
+  "Pounce": "Bote",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "Salta até o local designado, ignorando obstáculos e causando dano ao pousar.",
+  "Stupefying Musk": "Almíscar Entorpecente",
+  "Enemies in range move slower and deal less damage for a duration.": "Inimigos ao alcance ficam mais lentos e causam menos dano por um tempo.",
+  "Grind Souls": "Triturar Almas",
+  "Crush target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "Esmaga o inimigo designado, matando um integrante e recuperando PV se ele estava vivo. Em vez disso, causa dano a máquinas.",
+  "Corroding Fog": "Névoa Corrosiva",
+  "Enemies in range lose Armour and take more damage for a duration.": "Inimigos ao alcance perdem Armadura e sofrem mais dano por um tempo.",
+  "Wards of Blood": "Proteções de Sangue",
+  "Takes less damage for a duration.": "Sofre menos dano por um tempo.",
+  "Call a pack of Flesh Hounds to the Commander's side.": "Convoca uma matilha de Mastins Carniceiros para junto do Comandante.",
+  "Descent of Wrath": "Descida da Ira",
+  "Dive onto target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "Mergulha no local designado, ignorando obstáculos e causando dano em área ao pousar. Antes, desanexa-se da unidade.",
+  "Blind Rage": "Fúria Cega",
+  "Deals far more damage for a duration. At first the Commander fights on his own and takes no orders.": "Causa muito mais dano por um tempo. No início, o Comandante luta por conta própria e não aceita ordens.",
+  "Bolt of Change": "Raio da Mudança",
+  "Hurl warp lightning at target location, dealing area damage.": "Arremessa um relâmpago do Warp no local designado, causando dano em área.",
+  "Veil of Fate": "Véu do Destino",
+  "Daemons nearby take less damage. Several of them count once.": "Demônios próximos sofrem menos dano. Vários deles contam como um só.",
+  "Loose the Hounds": "Soltar os Mastins",
+  "Loose a Screamer": "Soltar um Gritador",
+  "Send a Screamer at target enemy. It bursts on contact, dealing area damage.": "Envia um Gritador contra o inimigo designado. Ele explode ao contato, causando dano em área.",
+  "Cinder Storm": "Tempestade de Brasas",
+  "Breathe a storm of cinders over target location, dealing area damage.": "Sopra uma tempestade de brasas sobre o local designado, causando dano em área.",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Warp Favour</indent>": "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>\n• <indent=3%>Grátis com Favor do Warp completo</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>Eficaz em combate corpo a corpo</indent>\n• <indent=3%>Alta mobilidade</indent>\n• <indent=3%>Atordoa inimigos próximos</indent>",
+  "Explosive Daemons": "Demônios Explosivos",
+  "Daemon Sorcerer": "Demônio Feiticeiro",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Eficaz contra todos os alvos</indent>\n• <indent=3%>Envia um Gritador</indent>",
+  "Commander": "Comandante",
+  "All-Purpose Daemon Engine": "Máquina Demoníaca Polivalente",
+  "Anti-Armour Daemon Engine": "Máquina Demoníaca Antiarmadura",
+  "Increases repair speed for Nurglings.": "Aumenta a velocidade de reparo dos Nurglings.",
+  "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Combatente corpo a corpo de alta durabilidade</indent>\n• <indent=3%>Eficaz a qualquer distância</indent>\n• <indent=3%>Mergulha sobre o inimigo</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Eficaz contra todos os alvos</indent>\n• <indent=3%>Protege Demônios próximos com escudo</indent>",
+  "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "Os Estratagemas dos Demônios são desbloqueados conforme o Favor do Warp cresce. Cada morte que sua hoste causa ou sofre o aumenta, assim como construir Olhos do Terror.",
+  "Build Eyes of Terror. Every death in battle earns favour too": "Construa Olhos do Terror. Cada morte em batalha também atrai favor",
+  "Objective Available": "Objetivo disponível",
+  "Blood Call": "Chamado do Sangue",
+  "Daemonic Hide": "Couro Demoníaco",
+  "$speaker_ork_battlevoice$The gods take notice!": "$speaker_ork_battlevoice$Os deuses nos observam!",
+  "$speaker_ork_battlevoice$Our favour grows!": "$speaker_ork_battlevoice$Nosso favor cresce!",
+  "$speaker_ork_battlevoice$The gods are pleased!": "$speaker_ork_battlevoice$Os deuses estão satisfeitos!",
+  "$speaker_beastboss$Nothing will stop us now!": "$speaker_beastboss$Nada vai nos deter agora!",
+  "Super-Heavy Walker": "Caminhante Superpesado",
+  "Utility Infantry": "Infantaria Utilitária",
+  "Hellblade and Warpflame": "Lâmina Infernal/Chama do Warp",
+  "Blood Feast": "Banquete de Sangue",
+  "Champions' Tithe": "Dízimo dos Campeões",
+  "No Escape": "Sem Escapatória",
+  "Brass Hide": "Couro de Bronze",
+  "Great Hellblade": "Grande Lâmina Infernal",
+  "Reaping Hellblade": "Lâmina Infernal Ceifadora",
+  "Shed in His Name": "Derramado em Seu Nome",
+  "Daunting Roar": "Rugido Intimidador",
+  "Grand Gate Tithe": "Grande Dízimo do Portão",
+  "Hellblade": "Lâmina Infernal",
+  "Rending Strike": "Golpe Dilacerante",
+  "Axe of Khorne": "Machado de Khorne",
+  "Seething Brimstone": "Enxofre Fervente",
+  "Willing Thralls": "Servos Voluntários",
+  "Call of the Warp": "Chamado do Warp",
+  "Summon Brimstone Horrors": "Invocar Horrores de Enxofre",
+  "Wide Swing": "Golpe Amplo",
+  "Open Gate": "Portão Aberto",
+  "Locus of Excess": "Lócus do Excesso",
+  "Brass Armour": "Armadura de Bronze",
+  "Juggernaut Charge": "Investida do Juggernaut",
+  "Hurling Blow": "Golpe Arremessador",
+  "Beacon Anchors": "Âncoras dos Faróis",
+  "Hellfire Breath": "Sopro de Fogo Infernal",
+  "Hastened Summoning": "Invocação Acelerada",
+  "Swift Claim": "Tomada Veloz",
+  "Gate Tithe": "Dízimo do Portão",
+  "Pit Tithe": "Dízimo do Fosso",
+  "Molten Breath": "Sopro Incandescente",
+  "Sweeping Claws": "Garras Varredoras",
+  "Release Brimstones": "Libertar Horrores de Enxofre",
+  "Brass Trample": "Pisoteio de Bronze",
+  "Grand Summoning": "Invocação Suprema",
+  "Rage of Khorne": "Fúria de Khorne",
+  "Rite of the Scorpion": "Rito do Escorpião",
+  "Blood Tithe": "Dízimo de Sangue",
+  "Great Axe of Khorne": "Grande Machado de Khorne",
+  "Claws and Warpflame": "Garras/Chama do Warp",
+  "Engine Fury": "Fúria da Máquina",
+  "Gaze of Terror": "Olhar do Terror",
+  "Greater Summoning": "Invocação Maior",
+  "Summoning Beacon": "Farol de Invocação",
+  "Beacon Wards": "Proteções dos Faróis",
+  "Lord of Slaughter": "Senhor do Massacre",
+  "Cinder Breath": "Sopro de Brasas",
+  "Fiend Revel": "Folia dos Malignos",
+  "Greater Beacon": "Farol Maior",
+  "Grand Beacon": "Farol Supremo",
+  "Hardened Brimstone": "Enxofre Endurecido",
+  "Gift of Nurgle": "Dádiva de Nurgle",
+  "Soul Mending": "Cura das Almas",
+  "Warp Hide I": "Couro do Warp I",
+  "Warp Hide II": "Couro do Warp II",
+  "Bound Stone": "Pedra Aprisionada",
+  "Daemon Engine Plating I": "Blindagem das Máquinas Demoníacas I",
+  "Daemon Engine Plating II": "Blindagem das Máquinas Demoníacas II",
+  "Blooded Legions": "Legiões Batizadas em Sangue",
+  "Herald's Presence": "Presença do Arauto",
+  "Brimstone Bomb": "Bomba de Enxofre",
+  "Flesh Hound Hunt": "Caçada dos Mastins Carniceiros",
+  "Warp Blaster": "Rajadeira do Warp",
+  "Plague Breath": "Sopro da Praga",
+  "Unerring Wrath": "Ira Infalível",
+  "Chaos Cry": "Grito do Caos",
+  "Swoop": "Rasante",
+  "Greater Warpflame": "Chama do Warp Maior",
+  "Great Skull Shot": "Grande Disparo de Crânio",
+  "Blight Launchers": "Lança-pestilência",
+  "Daemonic Meteor": "Meteoro Demoníaco",
+  "Gift of Khorne": "Dádiva de Khorne",
+  "Hell-Forged Armour I": "Armadura Forjada no Inferno I",
+  "Hell-Forged Armour II": "Armadura Forjada no Inferno II",
+  "Soul Tithe I": "Dízimo de Almas I",
+  "Soul Tithe II": "Dízimo de Almas II",
+  "Soul Tithe III": "Dízimo de Almas III",
+  "Brimstone Tide": "Maré de Enxofre",
+  "Lesser Daemon Fury I": "Fúria dos Demônios Menores I",
+  "Lesser Daemon Fury II": "Fúria dos Demônios Menores II",
+  "Warding Flames I": "Chamas Protetoras I",
+  "Warding Flames II": "Chamas Protetoras II",
+  "Brass Skin": "Pele de Bronze",
+  "Self-Knitting Hulls": "Cascos que se Recompõem",
+  "Warp Bolt": "Raio do Warp",
+  "Brimstone Spit": "Cuspe de Enxofre",
+  "Flame Torrent": "Torrente de Chamas",
+  "Skull Bombard": "Bombarda de Crânios",
+  "Brass Fangs": "Presas de Bronze",
+  "Nurgling Menders": "Nurglings Reparadores",
+  "Slaughterer Plating": "Blindagem dos Chacinadores",
+  "Fiercer Flames": "Chamas Mais Ferozes",
+  "Rushing Legions": "Legiões Impetuosas",
+  "Rain of Warpfire": "Chuva de Fogo do Warp",
+  "Bile Mortar": "Morteiro de Bile",
+  "Hellfire Lance": "Lança de Fogo Infernal",
+  "Scorpion Charge": "Investida do Escorpião",
+  "Bone Crusher": "Esmaga-ossos",
+  "Unholy Vigour I": "Vigor Profano I",
+  "Unholy Vigour II": "Vigor Profano II",
+  "Obelisk Wrath I": "Ira dos Obeliscos I",
+  "Obelisk Wrath II": "Ira dos Obeliscos II",
+  "Alpha Flesh Hound": "Mastim Carniceiro Alfa",
+  "Warpfire Brand": "Marca de Fogo do Warp",
+  "Iron Claws": "Garras de Ferro",
+  "Warp Conduit I": "Conduíte do Warp I",
+  "Warp Conduit II": "Conduíte do Warp II",
+  "Warp Conduit III": "Conduíte do Warp III",
+  "Favour of the Gods": "Favor dos Deuses",
+  "Warp Conduit": "Conduíte do Warp",
+  "Rending Claws I": "Garras Dilacerantes I",
+  "Rending Claws II": "Garras Dilacerantes II",
+  "Gathering Storm": "Tempestade Iminente",
+  "Warp Tap I": "Dreno do Warp I",
+  "Warp Tap II": "Dreno do Warp II",
+  "Warp Tap III": "Dreno do Warp III",
+  "Warp Beacon": "Farol do Warp",
+  "Fiends": "Malignos",
+  "Target Dummy": "Alvo de Treinamento",
+  "Daemon Gate": "Portão dos Demônios",
+  "Blood Pit": "Fosso de Sangue",
+  "Warp Arch": "Arco do Warp",
+  "Garden Shrine": "Santuário do Jardim",
+  "Screamer": "Gritador",
+  "Pink Horrors": "Horrores Rosa",
+  "Bloodletters": "Sangradores",
+  "Blue Horrors": "Horrores Azuis",
+  "Brimstone Horrors": "Horrores de Enxofre",
+  "Soul Grinder": "Triturador de Almas",
+  "Blight Drones": "Drones da Pestilência",
+  "Brass Scorpion": "Escorpião de Bronze",
+  "Gift of Tzeentch": "Dádiva de Tzeentch",
+  "Claw Obelisk": "Obelisco da Garra",
+  "Nurglings": "Nurglings",
+  "Furies": "Fúrias",
+  "Flesh Hounds": "Mastins Carniceiros",
+  "Blood Slaughterer": "Chacinador de Sangue",
+  "Power Node": "Nodo Elétrico",
+  "Star Gateway": "Portal Estelar",
+  "Plaguebearers": "Portadores da Praga",
+  "Herald of Tzeentch": "Arauto de Tzeentch",
+  "Obelisk Rows": "Fileiras de Obeliscos",
+  "Ritual Circle": "Círculo Ritual",
+  "Lost Soul": "Alma Perdida",
+  "Daemonette Champion": "Campeã Demonete",
+  "Eye of Terror": "Olho do Terror",
+  "Obelisk Wall": "Muralha de Obeliscos",
+  "Brass Gate": "Portão de Bronze",
+  "Warp Rift": "Fenda do Warp",
+  "Daemons of Chaos Undivided": "Demônios do Caos Indiviso",
+  "Beasts of Apocalypse": "Bestas do Apocalipse",
+  "Daemonic Scourge": "Flagelo Demoníaco",
+  "Incursion of Shadows": "Incursão das Sombras",
+  "Daemons of Khorne": "Demônios de Khorne",
+  "Daemons of Nurgle": "Demônios de Nurgle",
+  "Daemons of Slaanesh": "Demônios de Slaanesh",
+  "Daemons of Tzeentch": "Demônios de Tzeentch",
+  "Nurgling": "Nurgling",
+  "Horror": "Horror",
+  "Iridescent": "Iridescente",
+  "Bloodletter": "Sangrador",
+  "Daemonette": "Demonete",
+  "Fury": "Fúria",
+  "Plaguebearer": "Portador da Praga",
+  "Blue Horror": "Horror Azul",
+  "Flesh Hound": "Mastim Carniceiro",
+  "Fiend": "Maligno",
+  "Brimstone": "Horror de Enxofre",
+  "Tzeentch Herald": "Arauto de Tzeentch",
+  "Blight Drone": "Drone da Pestilência",
+  "Slaughterer": "Chacinador",
+  "Herald": "Arauto",
+  "Changer": "Senhor da Mudança",
+  "Juggernaut": "Juggernaut",
+  "Alpha Hound": "Mastim Alfa",
+  "Headquarters": "Quartel-general",
+  "Lesser Portal": "Portal Menor",
+  "Doom Pit": "Fosso da Perdição",
+  "Warpgate": "Portal do Warp",
+  "Circle": "Círculo",
+  "Gateway": "Portal",
+  "Icon": "Ícone",
+  "Listening Post": "Posto de Escuta",
+  "Turret": "Torreta",
+  "Eye": "Olho",
+  "Obelisks": "Obeliscos",
+  "Cover": "Cobertura"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "a6eb4619",
+   "• <indent=3%>Aumenta o Favor do Warp ao construir</indent>\n• <indent=3%>Armada com um Cuspidor de Chama do Warp</indent>\n• <indent=3%>Baixa durabilidade</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "99dd2de4",
+   "Olho do Terror"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "82f7167e",
+   "Muralha de Obeliscos"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "a8f79fea",
+   "Escorpião de Bronze"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "a07fc1cf",
+   "Fenda do Warp"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "625e1830",
+   "• <indent=3%>Provê Requisições</indent>\n• <indent=3%>Impede a captura por inimigos</indent>\n• <indent=3%>Armada com um Cuspidor de Chama do Warp</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "5765c7c8",
+   "Farol do Warp I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "3ed20654",
+   "• <indent=3%>Provê Requisições</indent>\n• <indent=3%>Impede a captura por inimigos</indent>\n• <indent=3%>Armada com um Morteiro de Bile</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "d401b843",
+   "Farol do Warp II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "93c156da",
+   "• <indent=3%>Provê Requisições</indent>\n• <indent=3%>Impede a captura por inimigos</indent>\n• <indent=3%>Armada com uma Bombarda de Crânios</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "c607f37d",
+   "Farol do Warp III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "be945acc",
+   "Obelisco da Garra"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "9443eda3",
+   "Conduíte do Warp"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "7d6609ab",
+   "• <indent=3%>Produz infantaria</indent>\n• <indent=3%>Provê pesquisa</indent>\n• <indent=3%>Armada com um Cuspidor de Chama do Warp</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "0559543f",
+   "Portão dos Demônios"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "1a16f1c7",
+   "• <indent=3%>Produz Mastins Carniceiros e Malignos</indent>\n• <indent=3%>Provê pesquisa</indent>\n• <indent=3%>Armada com um Cuspidor de Chama do Warp</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b62ff09e",
+   "Fosso de Sangue"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "27fc0d41",
+   "• <indent=3%>Produz veículos</indent>\n• <indent=3%>Provê pesquisa</indent>\n• <indent=3%>Armada com Cuspidores de Chama do Warp</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "a4c60a6a",
+   "Arco do Warp"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "aa851f11",
+   "• <indent=3%>Mobiliza Horrores de Enxofre</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n• <indent=3%>Grande tempo de recarga</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "f91d2cc8",
+   "Fileiras de Obeliscos"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "b7aeb18a",
+   "• <indent=3%>Provê pesquisa</indent>\n• <indent=3%>Armada com Cuspidores de Chama do Warp</indent>\n• <indent=3%>Armada com uma Rajadeira do Warp</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "23fb2e1c",
+   "Círculo Ritual"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "098c49ca",
+   "Ganho de Favor do Warp"
+  ],
+  "graph_y_label_income_waaagh": [
+   "ed7ece38",
+   "Favor do Warp Obtido"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "098c49ca",
+   "Ganho de Favor do Warp"
+  ],
+  "rec_ork_build_banner": [
+   "3b578dc0",
+   "Favor do Warp insuficiente"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "7e23d666",
+   "Construa mais Portões dos Demônios para produzir unidades em paralelo"
+  ],
+  "rec_ork_build_more_production2": [
+   "ae9ff695",
+   "Produza Mastins Carniceiros mais rápido"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "87a512e5",
+   "Construa mais Fossos de Sangue para produzir unidades em paralelo"
+  ],
+  "rec_ork_build_production1": [
+   "ab94688c",
+   "Construa um Portão dos Demônios"
+  ],
+  "rec_ork_build_production2": [
+   "37029879",
+   "Construa um Fosso de Sangue"
+  ],
+  "rec_ork_build_production2_plain": [
+   "90868561",
+   "Construa para produzir Mastins Carniceiros e Malignos"
+  ],
+  "rec_ork_build_production3": [
+   "82a89bae",
+   "Construa um Arco do Warp"
+  ],
+  "rec_ork_build_workshop": [
+   "125ccd75",
+   "Construa um Círculo Ritual"
+  ],
+  "rec_ork_research_production1": [
+   "bf4a8113",
+   "Pesquisa disponível: Portão dos Demônios"
+  ],
+  "rec_ork_research_production2": [
+   "6092a2aa",
+   "Pesquisa disponível: Fosso de Sangue"
+  ],
+  "rec_ork_research_production3": [
+   "bdaa1462",
+   "Pesquisa disponível: Arco do Warp"
+  ],
+  "rec_ork_research_workshop": [
+   "f41158ee",
+   "Pesquisa disponível: Círculo Ritual"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "ff256e8a",
+   "Aumenta a Perfuração de Armadura das seguintes unidades:\n• <indent=3%>Mastins Carniceiros</indent>\n• <indent=3%>Malignos</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "ba80993e",
+   "Aumenta a Armadura de toda a infantaria dos Demônios.\n\nNão se aplica a:\n• <indent=3%>Malignos</indent>\n• <indent=3%>Portadores da Praga</indent>\n• <indent=3%>Drones da Pestilência</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "0795311c",
+   "Aumenta o ganho de Favor do Warp ao causar dano a inimigos."
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "d946aff5",
+   "Favor do Warp Maior"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "3b4a148c",
+   "Aumenta a Armadura das seguintes unidades:\n• <indent=3%>Sangradores</indent>\n• <indent=3%>Fúrias</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "5666ad4c",
+   "Reduz o custo de construção de todas as estruturas.\n\nNão se aplica a:\n• <indent=3%>Escorpião de Bronze</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "aeee916a",
+   "Reduz o tempo de produção das seguintes unidades:\n• <indent=3%>Sangradores</indent>\n• <indent=3%>Horrores Rosa</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "74acb62c",
+   "Aumenta a velocidade de reparo das seguintes unidades:\n• <indent=3%>Nurglings</indent>\n• <indent=3%>Almas Perdidas</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "d7726cc1",
+   "Aumenta os PV máximos dos Chacinadores de Sangue."
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "0d697344",
+   "Aumenta a Armadura das seguintes unidades:\n• <indent=3%>Drones da Pestilência</indent>\n• <indent=3%>Triturador de Almas</indent>\n• <indent=3%>Chacinador de Sangue</indent>\n• <indent=3%>Escorpião de Bronze</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "7eded930",
+   "Reduz o tempo de produção das unidades dos Portões dos Demônios."
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "dda3fb7d",
+   "Aumenta todo o dano causado pelas seguintes unidades:\n• <indent=3%>Horrores Rosa</indent>\n• <indent=3%>Horrores Azuis</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "9dad7a6e",
+   "Aumenta a velocidade de captura dos Malignos."
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "52ae8239",
+   "Reduz o custo de produção das seguintes unidades:\n• <indent=3%>Horrores Azuis</indent>\n• <indent=3%>Portadores da Praga</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "cc2c2ffd",
+   "Reduz o custo de produção das unidades dos Fossos de Sangue."
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "447a8716",
+   "As seguintes unidades são produzidas com Nível de Veteranice 1:\n• <indent=3%>Sangradores</indent>\n• <indent=3%>Horrores Rosa</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "Aumenta o dano causado por unidades ao alcance por um tempo."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "fd478eca",
+   "Reduz o dano causado por veículos às seguintes unidades:\n• <indent=3%>Mastins Carniceiros</indent>\n• <indent=3%>Malignos</indent>\n• <indent=3%>Horrores de Enxofre</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>Reduz todo o dano causado por inimigos por um tempo</indent>\n• <indent=3%>Afeta inimigos ao alcance</indent>\n• <indent=3%>Matar inimigos ao alcance reduz o tempo de reativação desta habilidade</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "Aumenta o dano causado por unidades ao alcance por um tempo."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "3717bd8d",
+   "Mobiliza 2 bandos de Horrores de Enxofre perto do Comandante."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "67dfa3f9",
+   "O Juggernaut pisoteia a unidade designada, causando dano e recuperando PV se o alvo for biológico."
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "Aumenta o dano causado por unidades ao alcance por um tempo."
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "1c9815dd",
+   "Mobiliza um bando de Horrores de Enxofre perto do Comandante."
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "fd478eca",
+   "Reduz o dano causado por veículos às seguintes unidades:\n• <indent=3%>Mastins Carniceiros</indent>\n• <indent=3%>Malignos</indent>\n• <indent=3%>Horrores de Enxofre</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "685aba18",
+   "Garras Varredoras"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "Aumenta o dano causado por unidades ao alcance por um tempo."
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "4438b845",
+   "Bomba de Enxofre"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "Aumenta os PV máximos, o ganho de EXP e o dano da unidade anexada."
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "Aumenta os PV máximos, o ganho de EXP e o dano da unidade anexada."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "913b4d00",
+   "Golpeia o local designado, causando dano em área."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "913b4d00",
+   "Golpeia o local designado, causando dano em área."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "cfb7a71f",
+   "Tempestade de Brasas"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "cfb7a71f",
+   "Tempestade de Brasas"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "baa5e60c",
+   "• <indent=3%>Lança um meteoro em chamas no local designado, causando dano em área</indent>\n• <indent=3%>Tem chance de mobilizar unidades de Demônios aleatórias</indent>\n• <indent=3%>Unidades mobilizadas assim não são restauradas quando mortas</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "12acd2a7",
+   "Favor do Warp insuficiente"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "33781c6d",
+   "Estratagemas dos Demônios"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "d7f418ae",
+   "Mobiliza vários Horrores de Enxofre incontroláveis no local designado."
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "921e3bf8",
+   "Estouro de Horrores de Enxofre"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "e1406664",
+   "Lança um meteoro em chamas no local designado, causando dano em área e mobilizando unidades de Demônios aleatórias."
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "418da47e",
+   "• <indent=3%>Aumenta a velocidade de ataque e o dano de todas as unidades e estruturas por um tempo</indent>\n• <indent=3%>O efeito é amplificado perto de Olhos do Terror</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "ef54f4c4",
+   "Desencadear o Favor do Warp"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "0f218e9f",
+   "Mobiliza uma unidade de Mastins Carniceiros no local designado."
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "c71c12d3",
+   "Mobiliza uma unidade de Malignos no local designado."
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "30131ce7",
+   "Mastim Carniceiro Alfa"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "6ddce010",
+   "Arauto em Juggernaut"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "6ddce010",
+   "Arauto em Juggernaut"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "6ddce010",
+   "Arauto em Juggernaut"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "6ddce010",
+   "Arauto em Juggernaut"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "6ddce010",
+   "Arauto em Juggernaut"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "4ac077c2",
+   "Arauto"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "64999b7c",
+   "Mastins Carniceiros"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "c88a5c7f",
+   "Horrores de Enxofre"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "eb73ed13",
+   "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>\n• <indent=3%>Grátis com Favor do Warp no máximo</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "706a619b",
+   "Sangradores"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "2fc1ad53",
+   "Triturador de Almas"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "2fc1ad53",
+   "Triturador de Almas"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "2fc1ad53",
+   "Triturador de Almas"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "2fc1ad53",
+   "Triturador de Almas"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "2fc1ad53",
+   "Triturador de Almas"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "dd8a0e68",
+   "Drones da Pestilência"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "1f97bb40",
+   "Horrores Azuis"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "a8f79fea",
+   "Escorpião de Bronze"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "fc95772d",
+   "Nurglings"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "fc95772d",
+   "Nurglings"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "e1e9dd6a",
+   "Chacinador de Sangue"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "e1e9dd6a",
+   "Chacinador de Sangue"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "e1e9dd6a",
+   "Chacinador de Sangue"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "0d9bb412",
+   "Portadores da Praga"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "f1622b37",
+   "Alma Perdida"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "eb73ed13",
+   "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>\n• <indent=3%>Grátis com Favor do Warp no máximo</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "5b6cad7d",
+   "Horrores Rosa"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "53cdc133",
+   "Malignos"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "b01ec3da",
+   "Fúrias"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "2e5f682e",
+   "Cadáver de Demônio"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "0a37b32f",
+   "Sedento de Sangue"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "0a37b32f",
+   "Sedento de Sangue"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "0a37b32f",
+   "Sedento de Sangue"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "0a37b32f",
+   "Sedento de Sangue"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "1d7e0d2e",
+   "Arauto de Tzeentch"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "75a1a632",
+   "Senhor da Mudança"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "Aumenta o dano causado por unidades ao alcance por um tempo."
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "3717bd8d",
+   "Mobiliza 2 bandos de Horrores de Enxofre perto do Comandante."
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "fd478eca",
+   "Reduz o dano causado por veículos às seguintes unidades:\n• <indent=3%>Mastins Carniceiros</indent>\n• <indent=3%>Malignos</indent>\n• <indent=3%>Horrores de Enxofre</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>Reduz todo o dano causado por inimigos por um tempo</indent>\n• <indent=3%>Afeta inimigos ao alcance</indent>\n• <indent=3%>Matar inimigos ao alcance reduz o tempo de reativação desta habilidade</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "Aumenta o dano causado por unidades ao alcance por um tempo."
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "3717bd8d",
+   "Mobiliza 2 bandos de Horrores de Enxofre perto do Comandante."
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "67dfa3f9",
+   "O Juggernaut pisoteia a unidade designada, causando dano e recuperando PV se o alvo for biológico."
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "1c9815dd",
+   "Mobiliza um bando de Horrores de Enxofre perto do Comandante."
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "fd478eca",
+   "Reduz o dano causado por veículos às seguintes unidades:\n• <indent=3%>Mastins Carniceiros</indent>\n• <indent=3%>Malignos</indent>\n• <indent=3%>Horrores de Enxofre</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "Aumenta o dano causado por unidades ao alcance por um tempo."
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc713d7f",
+   "• <indent=3%>Melhora a arma padrão</indent>\n• <indent=3%>Eficaz contra a maioria dos alvos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Garras Varredoras</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "8e23468b",
+   "• <indent=3%>Acrescenta um integrante a esta unidade</indent>\n• <indent=3%>Aumenta todo o dano causado</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Bomba de Enxofre</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "edf78766",
+   "Rajadeiras do Warp"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "8c02347b",
+   "Morteiros de Bile"
+  ],
+  "upg_ork_listeningpost_name": [
+   "5765c7c8",
+   "Farol do Warp I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "d401b843",
+   "Farol do Warp II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "c607f37d",
+   "Farol do Warp III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "992e5510",
+   "Combi-morteiro de Bile"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "9443eda3",
+   "Conduíte do Warp"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "9443eda3",
+   "Conduíte do Warp"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "9443eda3",
+   "Conduíte do Warp"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "d6c6a7c6",
+   "Cuspidor de Chama do Warp"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "Aumenta os PV máximos, o ganho de EXP e o dano da unidade anexada."
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "d6c6a7c6",
+   "Cuspidor de Chama do Warp"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "0a1a5d2c",
+   "Rajadeira do Warp"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "55e2e4ca",
+   "• <indent=3%>Melhora a arma padrão</indent>\n• <indent=3%>Muito eficaz contra infantaria</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tempestade de Brasas</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "a09b6253",
+   "Cuspidor de Chama do Warp Duplo"
+  ]
+ }
+}

@@ -1,0 +1,850 @@
+{
+ "_comment": "Translation into ko-KR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Chaos Daemons": "카오스 데몬",
+  "Bloodthirster": "블러드써스터",
+  "Greater daemon of war.": "전쟁의 그레이터 데몬.",
+  "Herald of Slaanesh": "슬라네쉬의 헤럴드",
+  "Leads the lesser daemons.": "하급 데몬들을 이끈다.",
+  "Lord of Change": "로드 오브 체인지",
+  "Greater daemon of sorcery.": "마법의 그레이터 데몬.",
+  "Herald on Juggernaut": "저거너트를 탄 헤럴드",
+  "Mounted herald.": "저거너트에 올라탄 헤럴드.",
+  "Warp Favour": "워프의 총애",
+  "The gods watch the slaughter: every death your host deals or suffers earns their favour.": "신들이 학살을 지켜본다. 죽이든 죽든, 모든 죽음이 신들의 총애를 부른다.",
+  "Splitting Flesh": "갈라지는 살점",
+  "Lost members return one by one over time, at no cost.": "잃은 분대원이 시간 경과에 따라 한 명씩 무료로 돌아옵니다.",
+  "Hunger for Skulls": "해골을 향한 굶주림",
+  "Deals more damage and cuts deeper into armour for a duration.": "일정 시간 동안 주는 피해량과 장갑 관통이 증가합니다.",
+  "Bloodreaper": "블러드리퍼",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Hunger for Skulls</b></indent>": "• <indent=3%>이 유닛에 분대원을 추가함</indent>\n• <indent=3%>주는 모든 피해 증가</indent>\n\n능력 부여:\n• <indent=3%><b>해골을 향한 굶주림</b></indent>",
+  "Iridescent Horror": "이리데센트 호러",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Brimstone Bomb</b></indent>": "• <indent=3%>이 유닛에 분대원을 추가함</indent>\n• <indent=3%>주는 모든 피해 증가</indent>\n\n능력 부여:\n• <indent=3%><b>브림스톤 폭탄</b></indent>",
+  "Creeping Rot": "퍼져 가는 부패",
+  "Enemies nearby keep losing HP and Armour. Several units with it count once.": "주변에 있는 적의 체력과 장갑이 계속 감소합니다. 같은 능력을 지닌 유닛이 여럿이어도 한 번만 적용됩니다.",
+  "Fires of Spite": "악의의 불길",
+  "Increases attack speed for a duration.": "일정 시간 동안 공격 속도가 증가합니다.",
+  "Pounce": "덮치기",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "장애물을 무시하고 대상 지점으로 도약하여 착지할 때 피해를 줍니다.",
+  "Stupefying Musk": "혼미한 사향",
+  "Enemies in range move slower and deal less damage for a duration.": "일정 시간 동안 범위 내에 있는 적의 이동 속도와 주는 피해량이 감소합니다.",
+  "Grind Souls": "영혼 분쇄",
+  "Crush target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "적 대상을 짓이겨 분대원 하나를 처치하고, 살아있는 대상이면 체력을 회복합니다. 기계에는 대신 피해를 줍니다.",
+  "Corroding Fog": "부식의 안개",
+  "Enemies in range lose Armour and take more damage for a duration.": "일정 시간 동안 범위 내에 있는 적의 장갑이 감소하고 받는 피해량이 증가합니다.",
+  "Wards of Blood": "피의 수호 결계",
+  "Takes less damage for a duration.": "일정 시간 동안 받는 피해량이 감소합니다.",
+  "Call a pack of Flesh Hounds to the Commander's side.": "지휘관 곁으로 플레시 하운드 무리를 부릅니다.",
+  "Descent of Wrath": "분노의 강하",
+  "Dive onto target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "장애물을 무시하고 대상 지점으로 급강하하여 착지할 때 광역 피해를 줍니다. 먼저 유닛을 분리합니다.",
+  "Blind Rage": "눈먼 격노",
+  "Deals far more damage for a duration. At first the Commander fights on his own and takes no orders.": "일정 시간 동안 주는 피해량이 크게 증가합니다. 처음에는 지휘관이 스스로 싸우며 명령을 받지 않습니다.",
+  "Bolt of Change": "변화의 화살",
+  "Hurl warp lightning at target location, dealing area damage.": "대상 지점에 워프 번개를 던져 광역 피해를 줍니다.",
+  "Veil of Fate": "운명의 장막",
+  "Daemons nearby take less damage. Several of them count once.": "주변의 데몬이 받는 피해량이 감소합니다. 여럿이어도 한 번만 적용됩니다.",
+  "Loose the Hounds": "하운드 풀기",
+  "Loose a Screamer": "스크리머 풀기",
+  "Send a Screamer at target enemy. It bursts on contact, dealing area damage.": "적 대상에게 스크리머를 보냅니다. 접촉 시 폭발하여 광역 피해를 줍니다.",
+  "Cinder Storm": "잿불 폭풍",
+  "Breathe a storm of cinders over target location, dealing area damage.": "대상 지점에 잿불 폭풍을 내뿜어 광역 피해를 줍니다.",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Warp Favour</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>내구도 낮음</indent>\n• <indent=3%>워프의 총애가 최대치일 때 무료</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>높은 기동성</indent>\n• <indent=3%>주변의 적을 혼미하게 만듦</indent>",
+  "Explosive Daemons": "폭발성 데몬",
+  "Daemon Sorcerer": "데몬 소서러",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상을 상대로 좋음</indent>\n• <indent=3%>스크리머를 내보냄</indent>",
+  "Commander": "지휘관",
+  "All-Purpose Daemon Engine": "만능형 데몬 엔진",
+  "Anti-Armour Daemon Engine": "대장갑 데몬 엔진",
+  "Increases repair speed for Nurglings.": "너글링의 수리 속도가 빨라집니다.",
+  "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>튼튼한 싸움꾼</indent>\n• <indent=3%>모든 거리에서 효과적임</indent>\n• <indent=3%>적에게 급강하함</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상을 상대로 좋음</indent>\n• <indent=3%>주변의 데몬을 보호함</indent>",
+  "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "데몬 스트라타젬은 워프의 총애가 쌓이면 잠금 해제됩니다. 아군이 적을 죽이거나 병력을 잃을 때마다 총애를 얻으며, 공포의 눈을 건설해도 얻습니다.",
+  "Build Eyes of Terror. Every death in battle earns favour too": "공포의 눈을 건설하십시오. 전투에서 일어나는 모든 죽음도 총애를 부릅니다",
+  "Objective Available": "목표 준비됨",
+  "Blood Call": "피의 부름",
+  "Daemonic Hide": "데몬의 가죽",
+  "$speaker_ork_battlevoice$The gods take notice!": "$speaker_ork_battlevoice$신들이 우리를 주목하신다!",
+  "$speaker_ork_battlevoice$Our favour grows!": "$speaker_ork_battlevoice$우리를 향한 총애가 커진다!",
+  "$speaker_ork_battlevoice$The gods are pleased!": "$speaker_ork_battlevoice$신들께서 기뻐하신다!",
+  "$speaker_beastboss$Nothing will stop us now!": "$speaker_beastboss$이제 아무도 우리를 막지 못한다!",
+  "Super-Heavy Walker": "초중형 워커",
+  "Utility Infantry": "보조 보병",
+  "Hellblade and Warpflame": "헬블레이드/워프플레임",
+  "Blood Feast": "피의 잔치",
+  "Champions' Tithe": "챔피언의 공물",
+  "No Escape": "도망칠 곳은 없다",
+  "Brass Hide": "황동 가죽",
+  "Great Hellblade": "그레이트 헬블레이드",
+  "Reaping Hellblade": "수확의 헬블레이드",
+  "Shed in His Name": "그분의 이름으로 흘린 피",
+  "Daunting Roar": "위압적인 포효",
+  "Grand Gate Tithe": "위대한 관문 공물",
+  "Hellblade": "헬블레이드",
+  "Rending Strike": "찢어발기는 일격",
+  "Axe of Khorne": "코온의 도끼",
+  "Seething Brimstone": "끓어오르는 브림스톤",
+  "Willing Thralls": "자발적인 노예",
+  "Call of the Warp": "워프의 부름",
+  "Summon Brimstone Horrors": "브림스톤 호러 소환",
+  "Wide Swing": "넓게 휘두르기",
+  "Open Gate": "열린 관문",
+  "Locus of Excess": "탐닉의 중심",
+  "Brass Armour": "황동 갑옷",
+  "Juggernaut Charge": "저거너트 돌격",
+  "Hurling Blow": "날려버리는 일격",
+  "Beacon Anchors": "비컨 고정",
+  "Hellfire Breath": "헬파이어 숨결",
+  "Hastened Summoning": "소환 가속",
+  "Swift Claim": "신속한 점유",
+  "Gate Tithe": "관문 공물",
+  "Pit Tithe": "구덩이 공물",
+  "Molten Breath": "용암 숨결",
+  "Sweeping Claws": "휩쓰는 발톱",
+  "Release Brimstones": "브림스톤 방출",
+  "Brass Trample": "황동 짓밟기",
+  "Grand Summoning": "위대한 소환",
+  "Rage of Khorne": "코온의 격노",
+  "Rite of the Scorpion": "스콜피온의 의식",
+  "Blood Tithe": "피의 공물",
+  "Great Axe of Khorne": "코온의 대도끼",
+  "Claws and Warpflame": "발톱/워프플레임",
+  "Engine Fury": "엔진의 분노",
+  "Gaze of Terror": "공포의 시선",
+  "Greater Summoning": "상급 소환",
+  "Summoning Beacon": "소환 비컨",
+  "Beacon Wards": "비컨 수호 결계",
+  "Lord of Slaughter": "학살의 군주",
+  "Cinder Breath": "잿불 숨결",
+  "Fiend Revel": "핀드의 향연",
+  "Greater Beacon": "상급 비컨",
+  "Grand Beacon": "위대한 비컨",
+  "Hardened Brimstone": "단련된 브림스톤",
+  "Gift of Nurgle": "너글의 선물",
+  "Soul Mending": "영혼 수선",
+  "Warp Hide I": "워프 가죽 I",
+  "Warp Hide II": "워프 가죽 II",
+  "Bound Stone": "속박된 돌",
+  "Daemon Engine Plating I": "데몬 엔진 장갑판 I",
+  "Daemon Engine Plating II": "데몬 엔진 장갑판 II",
+  "Blooded Legions": "피로 단련된 군단",
+  "Herald's Presence": "헤럴드의 존재감",
+  "Brimstone Bomb": "브림스톤 폭탄",
+  "Flesh Hound Hunt": "플레시 하운드 사냥",
+  "Warp Blaster": "워프 블래스터",
+  "Plague Breath": "역병 숨결",
+  "Unerring Wrath": "빗나가지 않는 분노",
+  "Chaos Cry": "카오스의 외침",
+  "Swoop": "급습",
+  "Greater Warpflame": "상급 워프플레임",
+  "Great Skull Shot": "거대 해골 포탄",
+  "Blight Launchers": "블라이트 발사기",
+  "Daemonic Meteor": "데몬 운석",
+  "Gift of Khorne": "코온의 선물",
+  "Hell-Forged Armour I": "지옥 단조 장갑 I",
+  "Hell-Forged Armour II": "지옥 단조 장갑 II",
+  "Soul Tithe I": "영혼 공물 I",
+  "Soul Tithe II": "영혼 공물 II",
+  "Soul Tithe III": "영혼 공물 III",
+  "Brimstone Tide": "브림스톤 물결",
+  "Lesser Daemon Fury I": "하급 데몬의 분노 I",
+  "Lesser Daemon Fury II": "하급 데몬의 분노 II",
+  "Warding Flames I": "수호의 불길 I",
+  "Warding Flames II": "수호의 불길 II",
+  "Brass Skin": "황동 피부",
+  "Self-Knitting Hulls": "스스로 엮이는 선체",
+  "Warp Bolt": "워프 화살",
+  "Brimstone Spit": "유황 뱉기",
+  "Flame Torrent": "화염 급류",
+  "Skull Bombard": "스컬 봄바드",
+  "Brass Fangs": "황동 송곳니",
+  "Nurgling Menders": "너글링 수선공",
+  "Slaughterer Plating": "슬로터러 장갑판",
+  "Fiercer Flames": "더 거센 불길",
+  "Rushing Legions": "질주하는 군단",
+  "Rain of Warpfire": "워프파이어 비",
+  "Bile Mortar": "담즙 박격포",
+  "Hellfire Lance": "헬파이어 랜스",
+  "Scorpion Charge": "스콜피온 돌격",
+  "Bone Crusher": "뼈 분쇄기",
+  "Unholy Vigour I": "부정한 활력 I",
+  "Unholy Vigour II": "부정한 활력 II",
+  "Obelisk Wrath I": "오벨리스크의 분노 I",
+  "Obelisk Wrath II": "오벨리스크의 분노 II",
+  "Alpha Flesh Hound": "알파 플레시 하운드",
+  "Warpfire Brand": "워프파이어 낙인",
+  "Iron Claws": "강철 발톱",
+  "Warp Conduit I": "워프 도관 I",
+  "Warp Conduit II": "워프 도관 II",
+  "Warp Conduit III": "워프 도관 III",
+  "Favour of the Gods": "신들의 총애",
+  "Warp Conduit": "워프 도관",
+  "Rending Claws I": "찢어발기는 발톱 I",
+  "Rending Claws II": "찢어발기는 발톱 II",
+  "Gathering Storm": "몰려오는 폭풍",
+  "Warp Tap I": "워프 추출 I",
+  "Warp Tap II": "워프 추출 II",
+  "Warp Tap III": "워프 추출 III",
+  "Warp Beacon": "워프 비컨",
+  "Fiends": "핀드",
+  "Target Dummy": "훈련용 표적",
+  "Daemon Gate": "데몬 관문",
+  "Blood Pit": "피의 구덩이",
+  "Warp Arch": "워프 아치",
+  "Garden Shrine": "정원 성소",
+  "Screamer": "스크리머",
+  "Pink Horrors": "핑크 호러",
+  "Bloodletters": "블러드레터",
+  "Blue Horrors": "블루 호러",
+  "Brimstone Horrors": "브림스톤 호러",
+  "Soul Grinder": "소울 그라인더",
+  "Blight Drones": "블라이트 드론",
+  "Brass Scorpion": "브라스 스콜피온",
+  "Gift of Tzeentch": "친취의 선물",
+  "Claw Obelisk": "발톱 오벨리스크",
+  "Nurglings": "너글링",
+  "Furies": "퓨리",
+  "Flesh Hounds": "플레시 하운드",
+  "Blood Slaughterer": "블러드 슬로터러",
+  "Power Node": "전력 노드",
+  "Star Gateway": "별의 관문",
+  "Plaguebearers": "플레이그베어러",
+  "Herald of Tzeentch": "친취의 헤럴드",
+  "Obelisk Rows": "오벨리스크 행렬",
+  "Ritual Circle": "의식의 제단",
+  "Lost Soul": "길 잃은 영혼",
+  "Daemonette Champion": "데모네트 챔피언",
+  "Eye of Terror": "공포의 눈",
+  "Obelisk Wall": "오벨리스크 벽",
+  "Brass Gate": "황동 관문",
+  "Warp Rift": "워프 균열",
+  "Daemons of Chaos Undivided": "카오스 언디바이디드 데몬",
+  "Beasts of Apocalypse": "종말의 야수",
+  "Daemonic Scourge": "데몬의 재앙",
+  "Incursion of Shadows": "그림자의 침공",
+  "Daemons of Khorne": "코온의 데몬",
+  "Daemons of Nurgle": "너글의 데몬",
+  "Daemons of Slaanesh": "슬라네쉬의 데몬",
+  "Daemons of Tzeentch": "친취의 데몬",
+  "Nurgling": "너글링",
+  "Horror": "호러",
+  "Iridescent": "이리데센트",
+  "Bloodletter": "블러드레터",
+  "Daemonette": "데모네트",
+  "Fury": "퓨리",
+  "Plaguebearer": "플레이그베어러",
+  "Blue Horror": "블루 호러",
+  "Flesh Hound": "플레시 하운드",
+  "Fiend": "핀드",
+  "Brimstone": "브림스톤",
+  "Tzeentch Herald": "친취 헤럴드",
+  "Blight Drone": "블라이트 드론",
+  "Slaughterer": "슬로터러",
+  "Herald": "헤럴드",
+  "Changer": "체인저",
+  "Juggernaut": "저거너트",
+  "Alpha Hound": "알파 하운드",
+  "Headquarters": "본부",
+  "Lesser Portal": "하급 포탈",
+  "Doom Pit": "파멸의 구덩이",
+  "Warpgate": "워프 관문",
+  "Circle": "제단",
+  "Gateway": "관문",
+  "Icon": "아이콘",
+  "Listening Post": "청음 초소",
+  "Turret": "터렛",
+  "Eye": "눈",
+  "Obelisks": "오벨리스크",
+  "Cover": "엄폐물"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "a6eb4619",
+   "• <indent=3%>건설 시 워프의 총애 증가</indent>\n• <indent=3%>워프플레임 분사기로 무장함</indent>\n• <indent=3%>내구도 낮음</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "99dd2de4",
+   "공포의 눈"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "82f7167e",
+   "오벨리스크 벽"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "a8f79fea",
+   "브라스 스콜피온"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "a07fc1cf",
+   "워프 균열"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "625e1830",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>워프플레임 분사기로 무장함</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "5765c7c8",
+   "워프 비컨 I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "3ed20654",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>담즙 박격포로 무장함</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "d401b843",
+   "워프 비컨 II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "93c156da",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>스컬 봄바드로 무장함</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "c607f37d",
+   "워프 비컨 III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "be945acc",
+   "발톱 오벨리스크"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "9443eda3",
+   "워프 도관"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "7d6609ab",
+   "• <indent=3%>보병을 생산함</indent>\n• <indent=3%>연구를 제공함</indent>\n• <indent=3%>워프플레임 분사기로 무장함</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "0559543f",
+   "데몬 관문"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "1a16f1c7",
+   "• <indent=3%>플레시 하운드와 핀드를 생산함</indent>\n• <indent=3%>연구를 제공함</indent>\n• <indent=3%>워프플레임 분사기로 무장함</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b62ff09e",
+   "피의 구덩이"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "27fc0d41",
+   "• <indent=3%>차량을 생산함</indent>\n• <indent=3%>연구를 제공함</indent>\n• <indent=3%>워프플레임 분사기로 무장함</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "a4c60a6a",
+   "워프 아치"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "aa851f11",
+   "• <indent=3%>브림스톤 호러를 배치함</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>충전 시간이 오래 걸림</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "f91d2cc8",
+   "오벨리스크 행렬"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "b7aeb18a",
+   "• <indent=3%>연구를 제공함</indent>\n• <indent=3%>워프플레임 분사기로 무장함</indent>\n• <indent=3%>워프 블래스터로 무장함</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "23fb2e1c",
+   "의식의 제단"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "098c49ca",
+   "워프의 총애 획득량"
+  ],
+  "graph_y_label_income_waaagh": [
+   "ed7ece38",
+   "워프의 총애 획득"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "098c49ca",
+   "워프의 총애 획득량"
+  ],
+  "rec_ork_build_banner": [
+   "3b578dc0",
+   "워프의 총애 부족"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "7e23d666",
+   "데몬 관문을 더 건설하여 유닛을 동시에 생산하십시오"
+  ],
+  "rec_ork_build_more_production2": [
+   "ae9ff695",
+   "더 빠르게 플레시 하운드 생산하기"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "87a512e5",
+   "피의 구덩이를 더 건설하여 유닛을 동시에 생산하십시오"
+  ],
+  "rec_ork_build_production1": [
+   "ab94688c",
+   "데몬 관문 건설"
+  ],
+  "rec_ork_build_production2": [
+   "37029879",
+   "피의 구덩이 건설"
+  ],
+  "rec_ork_build_production2_plain": [
+   "90868561",
+   "건설 시 플레시 하운드와 핀드를 생산할 수 있습니다"
+  ],
+  "rec_ork_build_production3": [
+   "82a89bae",
+   "워프 아치 건설"
+  ],
+  "rec_ork_build_workshop": [
+   "125ccd75",
+   "의식의 제단 건설"
+  ],
+  "rec_ork_research_production1": [
+   "bf4a8113",
+   "연구 가능: 데몬 관문"
+  ],
+  "rec_ork_research_production2": [
+   "6092a2aa",
+   "연구 가능: 피의 구덩이"
+  ],
+  "rec_ork_research_production3": [
+   "bdaa1462",
+   "연구 가능: 워프 아치"
+  ],
+  "rec_ork_research_workshop": [
+   "f41158ee",
+   "연구 가능: 의식의 제단"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "ff256e8a",
+   "다음 유닛의 장갑 관통이 증가합니다.\n• <indent=3%>플레시 하운드</indent>\n• <indent=3%>핀드</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "ba80993e",
+   "모든 데몬 보병의 장갑이 증가합니다.\n\n다음 유닛에는 적용되지 않습니다.\n• <indent=3%>핀드</indent>\n• <indent=3%>플레이그베어러</indent>\n• <indent=3%>블라이트 드론</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "0795311c",
+   "적에게 피해를 주었을 때 획득하는 워프의 총애가 증가합니다."
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "d946aff5",
+   "더 큰 워프의 총애"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "3b4a148c",
+   "다음 유닛의 장갑이 증가합니다.\n• <indent=3%>블러드레터</indent>\n• <indent=3%>퓨리</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "5666ad4c",
+   "모든 구조물의 건설 비용이 감소합니다.\n\n다음 유닛에는 적용되지 않습니다.\n• <indent=3%>브라스 스콜피온</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "aeee916a",
+   "다음 유닛의 생산 시간이 감소합니다.\n• <indent=3%>블러드레터</indent>\n• <indent=3%>핑크 호러</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "74acb62c",
+   "다음 유닛의 수리 속도가 빨라집니다.\n• <indent=3%>너글링</indent>\n• <indent=3%>길 잃은 영혼</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "d7726cc1",
+   "블러드 슬로터러의 최대 체력이 증가합니다."
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "0d697344",
+   "다음 유닛의 장갑이 증가합니다.\n• <indent=3%>블라이트 드론</indent>\n• <indent=3%>소울 그라인더</indent>\n• <indent=3%>블러드 슬로터러</indent>\n• <indent=3%>브라스 스콜피온</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "7eded930",
+   "데몬 관문에서 생산되는 유닛의 생산 시간이 감소합니다."
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "dda3fb7d",
+   "다음 유닛이 주는 모든 피해량이 증가합니다.\n• <indent=3%>핑크 호러</indent>\n• <indent=3%>블루 호러</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "9dad7a6e",
+   "핀드의 점령 속도가 향상됩니다."
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "52ae8239",
+   "다음 유닛의 생산 비용이 감소합니다.\n• <indent=3%>블루 호러</indent>\n• <indent=3%>플레이그베어러</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "cc2c2ffd",
+   "피의 구덩이에서 생산되는 유닛의 생산 비용이 감소합니다."
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "447a8716",
+   "다음 유닛이 생산될 때 숙련도 레벨 1로 시작합니다.\n• <indent=3%>블러드레터</indent>\n• <indent=3%>핑크 호러</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "fd478eca",
+   "다음 유닛이 차량에게 받는 피해량이 감소합니다.\n• <indent=3%>플레시 하운드</indent>\n• <indent=3%>핀드</indent>\n• <indent=3%>브림스톤 호러</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>일정 시간 동안 적이 주는 모든 피해량이 감소함</indent>\n• <indent=3%>범위 내에 있는 적에게 적용됨</indent>\n• <indent=3%>범위 내에 있는 적을 처치하면 이 능력의 재사용 대기시간이 감소함</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "3717bd8d",
+   "지휘관 근처에 브림스톤 호러 무리 2개를 배치합니다."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "67dfa3f9",
+   "저거너트가 대상 유닛을 짓밟아 피해를 주고, 생물 대상이면 체력을 회복합니다."
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다."
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "1c9815dd",
+   "지휘관 근처에 브림스톤 호러 무리를 배치합니다."
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "fd478eca",
+   "다음 유닛이 차량에게 받는 피해량이 감소합니다.\n• <indent=3%>플레시 하운드</indent>\n• <indent=3%>핀드</indent>\n• <indent=3%>브림스톤 호러</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "685aba18",
+   "휩쓰는 발톱"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다."
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "4438b845",
+   "브림스톤 폭탄"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "합류한 유닛의 최대 체력, 경험치 획득량, 주는 피해량이 증가합니다."
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "합류한 유닛의 최대 체력, 경험치 획득량, 주는 피해량이 증가합니다."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "913b4d00",
+   "대상 지점을 후려쳐 광역 피해를 줍니다."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "913b4d00",
+   "대상 지점을 후려쳐 광역 피해를 줍니다."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "cfb7a71f",
+   "잿불 폭풍"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "cfb7a71f",
+   "잿불 폭풍"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "baa5e60c",
+   "• <indent=3%>대상 지점에 불타는 운석을 떨어뜨려 광역 피해를 줌</indent>\n• <indent=3%>일정 확률로 무작위 데몬 유닛을 배치함</indent>\n• <indent=3%>이 방식으로 배치된 유닛은 처치되어도 복구되지 않음</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "12acd2a7",
+   "워프의 총애 부족"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "33781c6d",
+   "데몬 스트라타젬"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "d7f418ae",
+   "대상 지점에 통제할 수 없는 브림스톤 호러를 다수 배치합니다."
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "921e3bf8",
+   "브림스톤 호러 대이동"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "e1406664",
+   "대상 지점에 불타는 운석을 떨어뜨려 광역 피해를 주고 무작위 데몬 유닛을 배치합니다."
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "418da47e",
+   "• <indent=3%>일정 시간 동안 모든 유닛과 구조물의 공격 속도와 주는 피해량이 증가함</indent>\n• <indent=3%>공포의 눈 근처에서 효과가 증가함</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "ef54f4c4",
+   "워프의 총애를 풀어라"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "0f218e9f",
+   "대상 지점에 플레시 하운드 유닛을 배치합니다."
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "c71c12d3",
+   "대상 지점에 핀드 유닛을 배치합니다."
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "30131ce7",
+   "알파 플레시 하운드"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "6ddce010",
+   "저거너트를 탄 헤럴드"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "6ddce010",
+   "저거너트를 탄 헤럴드"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "6ddce010",
+   "저거너트를 탄 헤럴드"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "6ddce010",
+   "저거너트를 탄 헤럴드"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "6ddce010",
+   "저거너트를 탄 헤럴드"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "4ac077c2",
+   "헤럴드"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "64999b7c",
+   "플레시 하운드"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "c88a5c7f",
+   "브림스톤 호러"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "eb73ed13",
+   "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>내구도 낮음</indent>\n• <indent=3%>워프의 총애가 최대치일 때 무료</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "706a619b",
+   "블러드레터"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "2fc1ad53",
+   "소울 그라인더"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "2fc1ad53",
+   "소울 그라인더"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "2fc1ad53",
+   "소울 그라인더"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "2fc1ad53",
+   "소울 그라인더"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "2fc1ad53",
+   "소울 그라인더"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "dd8a0e68",
+   "블라이트 드론"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "1f97bb40",
+   "블루 호러"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "a8f79fea",
+   "브라스 스콜피온"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "fc95772d",
+   "너글링"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "fc95772d",
+   "너글링"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "e1e9dd6a",
+   "블러드 슬로터러"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "e1e9dd6a",
+   "블러드 슬로터러"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "e1e9dd6a",
+   "블러드 슬로터러"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "0d9bb412",
+   "플레이그베어러"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "f1622b37",
+   "길 잃은 영혼"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "eb73ed13",
+   "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>내구도 낮음</indent>\n• <indent=3%>워프의 총애가 최대치일 때 무료</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "5b6cad7d",
+   "핑크 호러"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "53cdc133",
+   "핀드"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "b01ec3da",
+   "퓨리"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "2e5f682e",
+   "데몬 시체"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "0a37b32f",
+   "블러드써스터"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "0a37b32f",
+   "블러드써스터"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "0a37b32f",
+   "블러드써스터"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "0a37b32f",
+   "블러드써스터"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "1d7e0d2e",
+   "친취의 헤럴드"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "75a1a632",
+   "로드 오브 체인지"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다."
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "3717bd8d",
+   "지휘관 근처에 브림스톤 호러 무리 2개를 배치합니다."
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "fd478eca",
+   "다음 유닛이 차량에게 받는 피해량이 감소합니다.\n• <indent=3%>플레시 하운드</indent>\n• <indent=3%>핀드</indent>\n• <indent=3%>브림스톤 호러</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>일정 시간 동안 적이 주는 모든 피해량이 감소함</indent>\n• <indent=3%>범위 내에 있는 적에게 적용됨</indent>\n• <indent=3%>범위 내에 있는 적을 처치하면 이 능력의 재사용 대기시간이 감소함</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다."
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "3717bd8d",
+   "지휘관 근처에 브림스톤 호러 무리 2개를 배치합니다."
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "67dfa3f9",
+   "저거너트가 대상 유닛을 짓밟아 피해를 주고, 생물 대상이면 체력을 회복합니다."
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "1c9815dd",
+   "지휘관 근처에 브림스톤 호러 무리를 배치합니다."
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "fd478eca",
+   "다음 유닛이 차량에게 받는 피해량이 감소합니다.\n• <indent=3%>플레시 하운드</indent>\n• <indent=3%>핀드</indent>\n• <indent=3%>브림스톤 호러</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다."
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc713d7f",
+   "• <indent=3%>기본 장비를 업그레이드함</indent>\n• <indent=3%>대부분의 대상을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>휩쓰는 발톱</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "8e23468b",
+   "• <indent=3%>이 유닛에 분대원을 추가함</indent>\n• <indent=3%>주는 모든 피해 증가</indent>\n\n능력 부여:\n• <indent=3%><b>브림스톤 폭탄</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "edf78766",
+   "워프 블래스터"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "8c02347b",
+   "담즙 박격포"
+  ],
+  "upg_ork_listeningpost_name": [
+   "5765c7c8",
+   "워프 비컨 I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "d401b843",
+   "워프 비컨 II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "c607f37d",
+   "워프 비컨 III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "992e5510",
+   "콤비 담즙 박격포"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "9443eda3",
+   "워프 도관"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "9443eda3",
+   "워프 도관"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "9443eda3",
+   "워프 도관"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "d6c6a7c6",
+   "워프플레임 분사기"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "합류한 유닛의 최대 체력, 경험치 획득량, 주는 피해량이 증가합니다."
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "d6c6a7c6",
+   "워프플레임 분사기"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "0a1a5d2c",
+   "워프 블래스터"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "55e2e4ca",
+   "• <indent=3%>기본 장비를 업그레이드함</indent>\n• <indent=3%>보병을 상대로 매우 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>잿불 폭풍</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "a09b6253",
+   "트윈 워프플레임 분사기"
+  ]
+ }
+}

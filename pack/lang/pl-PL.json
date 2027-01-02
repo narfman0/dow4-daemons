@@ -1,0 +1,850 @@
+{
+ "_comment": "Translation into pl-PL, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Chaos Daemons": "Demony Chaosu",
+  "Bloodthirster": "Krwiopijca",
+  "Greater daemon of war.": "Większy demon wojny.",
+  "Herald of Slaanesh": "Herold Slaanesha",
+  "Leads the lesser daemons.": "Przewodzi pomniejszym demonom.",
+  "Lord of Change": "Władca Przemian",
+  "Greater daemon of sorcery.": "Większy demon magii.",
+  "Herald on Juggernaut": "Herold na Juggernaucie",
+  "Mounted herald.": "Herold w siodle.",
+  "Warp Favour": "Łaska Osnowy",
+  "The gods watch the slaughter: every death your host deals or suffers earns their favour.": "Bogowie patrzą na rzeź: każda śmierć zadana lub poniesiona przez twój zastęp zdobywa ich łaskę.",
+  "Splitting Flesh": "Rozszczepiające się Ciało",
+  "Lost members return one by one over time, at no cost.": "Utraceni członkowie powracają z czasem jeden po drugim, bez żadnych kosztów.",
+  "Hunger for Skulls": "Głód Czaszek",
+  "Deals more damage and cuts deeper into armour for a duration.": "Przez pewien czas zadaje większe obrażenia i lepiej przebija pancerz.",
+  "Bloodreaper": "Krwawy Żniwiarz",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Hunger for Skulls</b></indent>": "• <indent=3%>Dodaje do tej jednostki członka</indent>\n• <indent=3%>Zwiększa wszystkie zadawane obrażenia</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Głód Czaszek</b></indent>",
+  "Iridescent Horror": "Opalizujący Horror",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Brimstone Bomb</b></indent>": "• <indent=3%>Dodaje do tej jednostki członka</indent>\n• <indent=3%>Zwiększa wszystkie zadawane obrażenia</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Siarkowa Bomba</b></indent>",
+  "Creeping Rot": "Pełzające Gnicie",
+  "Enemies nearby keep losing HP and Armour. Several units with it count once.": "Pobliscy wrogowie stale tracą PZ i pancerz. Efekty kilku takich jednostek nie sumują się.",
+  "Fires of Spite": "Ognie Złośliwości",
+  "Increases attack speed for a duration.": "Przez pewien czas zwiększa szybkość ataku.",
+  "Pounce": "Doskok",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "Skocz do wybranej lokalizacji, ignorując przeszkody i zadając obrażenia przy lądowaniu.",
+  "Stupefying Musk": "Odurzające Piżmo",
+  "Enemies in range move slower and deal less damage for a duration.": "Przez pewien czas wrogowie w zasięgu poruszają się wolniej i zadają mniejsze obrażenia.",
+  "Grind Souls": "Mielenie Dusz",
+  "Crush target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "Zmiażdż wrogi cel, zabijając członka jednostki i odzyskując PZ, jeśli był żywy. Maszyny zamiast tego odnoszą obrażenia.",
+  "Corroding Fog": "Żrąca Mgła",
+  "Enemies in range lose Armour and take more damage for a duration.": "Przez pewien czas wrogowie w zasięgu tracą pancerz i odnoszą większe obrażenia.",
+  "Wards of Blood": "Osłony Krwi",
+  "Takes less damage for a duration.": "Przez pewien czas odnosi mniejsze obrażenia.",
+  "Call a pack of Flesh Hounds to the Commander's side.": "Przywołaj sforę Ogarów Khorne'a do boku Dowódcy.",
+  "Descent of Wrath": "Zstąpienie Gniewu",
+  "Dive onto target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "Zanurkuj na wybraną lokalizację, ignorując przeszkody i zadając obrażenia obszarowe przy lądowaniu. Najpierw odłącza jednostkę.",
+  "Blind Rage": "Ślepa Furia",
+  "Deals far more damage for a duration. At first the Commander fights on his own and takes no orders.": "Przez pewien czas zadaje znacznie większe obrażenia. Na początku Dowódca walczy samodzielnie i nie przyjmuje rozkazów.",
+  "Bolt of Change": "Pocisk Przemian",
+  "Hurl warp lightning at target location, dealing area damage.": "Ciśnij błyskawicę Osnowy w wybraną lokalizację, zadając obrażenia obszarowe.",
+  "Veil of Fate": "Zasłona Losu",
+  "Daemons nearby take less damage. Several of them count once.": "Pobliskie demony odnoszą mniejsze obrażenia. Efekty kilku takich jednostek nie sumują się.",
+  "Loose the Hounds": "Spuść Ogary",
+  "Loose a Screamer": "Wypuść Krzykacza",
+  "Send a Screamer at target enemy. It bursts on contact, dealing area damage.": "Poślij Krzykacza na wrogi cel. Wybucha przy kontakcie, zadając obrażenia obszarowe.",
+  "Cinder Storm": "Burza Żaru",
+  "Breathe a storm of cinders over target location, dealing area damage.": "Zionij burzą żaru na wybraną lokalizację, zadając obrażenia obszarowe.",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Warp Favour</indent>": "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Niska wytrzymałość</indent>\n• <indent=3%>Darmowe przy pełnej łasce Osnowy</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>Skuteczność w walce wręcz</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Oszałamia pobliskich wrogów</indent>",
+  "Explosive Daemons": "Wybuchowe Demony",
+  "Daemon Sorcerer": "Demoniczny Czarnoksiężnik",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Skuteczność na dystans</indent>\n• <indent=3%>Dobra skuteczność przeciwko wszystkim celom</indent>\n• <indent=3%>Posyła Krzykacza</indent>",
+  "Commander": "Dowódca",
+  "All-Purpose Daemon Engine": "Uniwersalna Machina Demonów",
+  "Anti-Armour Daemon Engine": "Przeciwpancerna Machina Demonów",
+  "Increases repair speed for Nurglings.": "Zwiększa szybkość napraw dokonywanych przez Nurglingi.",
+  "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Wytrzymały osiłek</indent>\n• <indent=3%>Skuteczność na wszystkich dystansach</indent>\n• <indent=3%>Nurkuje na wroga</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Skuteczność na dystans</indent>\n• <indent=3%>Dobra skuteczność przeciwko wszystkim celom</indent>\n• <indent=3%>Osłania pobliskie demony</indent>",
+  "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "Fortele demonów odblokowują się wraz ze wzrostem łaski Osnowy. Zapewnia ją każda śmierć zadana lub poniesiona przez twój zastęp, a także budowa Oczu Terroru.",
+  "Build Eyes of Terror. Every death in battle earns favour too": "Buduj Oczy Terroru. Łaskę zapewnia też każda śmierć w walce",
+  "Objective Available": "Cel dostępny",
+  "Blood Call": "Zew Krwi",
+  "Daemonic Hide": "Demoniczna Skóra",
+  "$speaker_ork_battlevoice$The gods take notice!": "$speaker_ork_battlevoice$Bogowie zwrócili na nas uwagę!",
+  "$speaker_ork_battlevoice$Our favour grows!": "$speaker_ork_battlevoice$Nasza łaska rośnie!",
+  "$speaker_ork_battlevoice$The gods are pleased!": "$speaker_ork_battlevoice$Bogowie są zadowoleni!",
+  "$speaker_beastboss$Nothing will stop us now!": "$speaker_beastboss$Nic nas teraz nie zatrzyma!",
+  "Super-Heavy Walker": "Superciężka Maszyna Krocząca",
+  "Utility Infantry": "Piechota Techniczna",
+  "Hellblade and Warpflame": "Piekielne Ostrze/Płomień Osnowy",
+  "Blood Feast": "Krwawa Uczta",
+  "Champions' Tithe": "Dziesięcina Czempionów",
+  "No Escape": "Bez Ucieczki",
+  "Brass Hide": "Mosiężna Skóra",
+  "Great Hellblade": "Wielkie Piekielne Ostrze",
+  "Reaping Hellblade": "Żniwne Piekielne Ostrze",
+  "Shed in His Name": "Przelana w Jego Imię",
+  "Daunting Roar": "Zastraszający Ryk",
+  "Grand Gate Tithe": "Wielka Dziesięcina Wrót",
+  "Hellblade": "Piekielne Ostrze",
+  "Rending Strike": "Rozdzierający Cios",
+  "Axe of Khorne": "Topór Khorne'a",
+  "Seething Brimstone": "Wrząca Siarka",
+  "Willing Thralls": "Ochoczy Niewolnicy",
+  "Call of the Warp": "Zew Osnowy",
+  "Summon Brimstone Horrors": "Przywołaj Siarkowe Horrory",
+  "Wide Swing": "Szeroki Zamach",
+  "Open Gate": "Otwarte Wrota",
+  "Locus of Excess": "Ognisko Rozpasania",
+  "Brass Armour": "Mosiężny Pancerz",
+  "Juggernaut Charge": "Szarża Juggernauta",
+  "Hurling Blow": "Odrzucający Cios",
+  "Beacon Anchors": "Kotwice Latarni",
+  "Hellfire Breath": "Dech Ognia Piekielnego",
+  "Hastened Summoning": "Przyspieszone Przywołanie",
+  "Swift Claim": "Szybkie Przejęcie",
+  "Gate Tithe": "Dziesięcina Wrót",
+  "Pit Tithe": "Dziesięcina Jamy",
+  "Molten Breath": "Dech Płynnego Ognia",
+  "Sweeping Claws": "Zamaszyste Szpony",
+  "Release Brimstones": "Uwolnij Siarkowe Horrory",
+  "Brass Trample": "Mosiężne Tratowanie",
+  "Grand Summoning": "Wielkie Przywołanie",
+  "Rage of Khorne": "Szał Khorne'a",
+  "Rite of the Scorpion": "Obrzęd Skorpiona",
+  "Blood Tithe": "Krwawa Dziesięcina",
+  "Great Axe of Khorne": "Wielki Topór Khorne'a",
+  "Claws and Warpflame": "Szpony/Płomień Osnowy",
+  "Engine Fury": "Furia Machiny",
+  "Gaze of Terror": "Spojrzenie Grozy",
+  "Greater Summoning": "Większe Przywołanie",
+  "Summoning Beacon": "Latarnia Przywołania",
+  "Beacon Wards": "Osłony Latarni",
+  "Lord of Slaughter": "Pan Rzezi",
+  "Cinder Breath": "Dech Żaru",
+  "Fiend Revel": "Hulanka Biesów",
+  "Greater Beacon": "Większa Latarnia",
+  "Grand Beacon": "Wielka Latarnia",
+  "Hardened Brimstone": "Utwardzona Siarka",
+  "Gift of Nurgle": "Dar Nurgle'a",
+  "Soul Mending": "Zespalanie Dusz",
+  "Warp Hide I": "Skóra Osnowy I",
+  "Warp Hide II": "Skóra Osnowy II",
+  "Bound Stone": "Spętany Kamień",
+  "Daemon Engine Plating I": "Opancerzenie Machin Demonów I",
+  "Daemon Engine Plating II": "Opancerzenie Machin Demonów II",
+  "Blooded Legions": "Legiony Zaprawione w Boju",
+  "Herald's Presence": "Obecność Herolda",
+  "Brimstone Bomb": "Siarkowa Bomba",
+  "Flesh Hound Hunt": "Łowy Ogarów Khorne'a",
+  "Warp Blaster": "Blaster Osnowy",
+  "Plague Breath": "Dech Plagi",
+  "Unerring Wrath": "Nieomylny Gniew",
+  "Chaos Cry": "Krzyk Chaosu",
+  "Swoop": "Pikowanie",
+  "Greater Warpflame": "Większy Płomień Osnowy",
+  "Great Skull Shot": "Wielki Strzał Czaszkami",
+  "Blight Launchers": "Wyrzutnie Zarazy",
+  "Daemonic Meteor": "Demoniczny Meteor",
+  "Gift of Khorne": "Dar Khorne'a",
+  "Hell-Forged Armour I": "Pancerz z Piekielnej Kuźni I",
+  "Hell-Forged Armour II": "Pancerz z Piekielnej Kuźni II",
+  "Soul Tithe I": "Dziesięcina Dusz I",
+  "Soul Tithe II": "Dziesięcina Dusz II",
+  "Soul Tithe III": "Dziesięcina Dusz III",
+  "Brimstone Tide": "Siarkowa Fala",
+  "Lesser Daemon Fury I": "Furia Pomniejszych Demonów I",
+  "Lesser Daemon Fury II": "Furia Pomniejszych Demonów II",
+  "Warding Flames I": "Płomienie Ochronne I",
+  "Warding Flames II": "Płomienie Ochronne II",
+  "Brass Skin": "Skóra z Mosiądzu",
+  "Self-Knitting Hulls": "Samozrastające się Kadłuby",
+  "Warp Bolt": "Pocisk Osnowy",
+  "Brimstone Spit": "Siarkowa Plwocina",
+  "Flame Torrent": "Potok Płomieni",
+  "Skull Bombard": "Bombarda Czaszek",
+  "Brass Fangs": "Mosiężne Kły",
+  "Nurgling Menders": "Naprawcze Nurglingi",
+  "Slaughterer Plating": "Opancerzenie Rzeźników",
+  "Fiercer Flames": "Zacieklejsze Płomienie",
+  "Rushing Legions": "Pędzące Legiony",
+  "Rain of Warpfire": "Deszcz Ognia Osnowy",
+  "Bile Mortar": "Moździerz Żółci",
+  "Hellfire Lance": "Lanca Ognia Piekielnego",
+  "Scorpion Charge": "Szarża Skorpiona",
+  "Bone Crusher": "Kruszyciel Kości",
+  "Unholy Vigour I": "Bezbożny Wigor I",
+  "Unholy Vigour II": "Bezbożny Wigor II",
+  "Obelisk Wrath I": "Gniew Obelisku I",
+  "Obelisk Wrath II": "Gniew Obelisku II",
+  "Alpha Flesh Hound": "Ogar Khorne'a Alfa",
+  "Warpfire Brand": "Piętno Ognia Osnowy",
+  "Iron Claws": "Żelazne Szpony",
+  "Warp Conduit I": "Przewodnik Osnowy I",
+  "Warp Conduit II": "Przewodnik Osnowy II",
+  "Warp Conduit III": "Przewodnik Osnowy III",
+  "Favour of the Gods": "Łaska Bogów",
+  "Warp Conduit": "Przewodnik Osnowy",
+  "Rending Claws I": "Rozdzierające Szpony I",
+  "Rending Claws II": "Rozdzierające Szpony II",
+  "Gathering Storm": "Nadciągająca Burza",
+  "Warp Tap I": "Czerpanie z Osnowy I",
+  "Warp Tap II": "Czerpanie z Osnowy II",
+  "Warp Tap III": "Czerpanie z Osnowy III",
+  "Warp Beacon": "Latarnia Osnowy",
+  "Fiends": "Biesy",
+  "Target Dummy": "Manekin Treningowy",
+  "Daemon Gate": "Wrota Demonów",
+  "Blood Pit": "Krwawa Jama",
+  "Warp Arch": "Łuk Osnowy",
+  "Garden Shrine": "Kapliczka Ogrodu",
+  "Screamer": "Krzykacz",
+  "Pink Horrors": "Różowe Horrory",
+  "Bloodletters": "Krwiopuszcze",
+  "Blue Horrors": "Błękitne Horrory",
+  "Brimstone Horrors": "Siarkowe Horrory",
+  "Soul Grinder": "Miażdżyciel Dusz",
+  "Blight Drones": "Drony Zarazy",
+  "Brass Scorpion": "Mosiężny Skorpion",
+  "Gift of Tzeentch": "Dar Tzeentcha",
+  "Claw Obelisk": "Obelisk Szponów",
+  "Nurglings": "Nurglingi",
+  "Furies": "Furie",
+  "Flesh Hounds": "Ogary Khorne'a",
+  "Blood Slaughterer": "Krwawy Rzeźnik",
+  "Power Node": "Węzeł Energetyczny",
+  "Star Gateway": "Gwiezdna Brama",
+  "Plaguebearers": "Nosiciele Plagi",
+  "Herald of Tzeentch": "Herold Tzeentcha",
+  "Obelisk Rows": "Rzędy Obelisków",
+  "Ritual Circle": "Krąg Rytualny",
+  "Lost Soul": "Zagubiona Dusza",
+  "Daemonette Champion": "Czempionka Demonetek",
+  "Eye of Terror": "Oko Terroru",
+  "Obelisk Wall": "Mur Obelisków",
+  "Brass Gate": "Mosiężne Wrota",
+  "Warp Rift": "Szczelina Osnowy",
+  "Daemons of Chaos Undivided": "Demony Niepodzielonego Chaosu",
+  "Beasts of Apocalypse": "Bestie Apokalipsy",
+  "Daemonic Scourge": "Demoniczny Bicz",
+  "Incursion of Shadows": "Wtargnięcie Cieni",
+  "Daemons of Khorne": "Demony Khorne'a",
+  "Daemons of Nurgle": "Demony Nurgle'a",
+  "Daemons of Slaanesh": "Demony Slaanesha",
+  "Daemons of Tzeentch": "Demony Tzeentcha",
+  "Nurgling": "Nurgling",
+  "Horror": "Horror",
+  "Iridescent": "Opalizujący Horror",
+  "Bloodletter": "Krwiopuszcz",
+  "Daemonette": "Demonetka",
+  "Fury": "Furia",
+  "Plaguebearer": "Nosiciel Plagi",
+  "Blue Horror": "Błękitny Horror",
+  "Flesh Hound": "Ogar Khorne'a",
+  "Fiend": "Bies",
+  "Brimstone": "Siarkowy Horror",
+  "Tzeentch Herald": "Herold Tzeentcha",
+  "Blight Drone": "Dron Zarazy",
+  "Slaughterer": "Rzeźnik",
+  "Herald": "Herold",
+  "Changer": "Władca Przemian",
+  "Juggernaut": "Juggernaut",
+  "Alpha Hound": "Ogar Alfa",
+  "Headquarters": "Kwatera Główna",
+  "Lesser Portal": "Mniejszy Portal",
+  "Doom Pit": "Jama Zagłady",
+  "Warpgate": "Wrota Osnowy",
+  "Circle": "Krąg",
+  "Gateway": "Brama",
+  "Icon": "Ikona",
+  "Listening Post": "Posterunek Nasłuchowy",
+  "Turret": "Wieża",
+  "Eye": "Oko",
+  "Obelisks": "Obeliski",
+  "Cover": "Osłona"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "a6eb4619",
+   "• <indent=3%>Zwiększa łaskę Osnowy po zbudowaniu</indent>\n• <indent=3%>Ma Miotacz Płomieni Osnowy</indent>\n• <indent=3%>Niska wytrzymałość</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "99dd2de4",
+   "Oko Terroru"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "82f7167e",
+   "Mur Obelisków"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "a8f79fea",
+   "Mosiężny Skorpion"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "a07fc1cf",
+   "Szczelina Osnowy"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "625e1830",
+   "• <indent=3%>Zapewnia rekwizycję</indent>\n• <indent=3%>Zapobiega przejęciu przez wroga</indent>\n• <indent=3%>Ma Miotacz Płomieni Osnowy</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "5765c7c8",
+   "Latarnia Osnowy I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "3ed20654",
+   "• <indent=3%>Zapewnia rekwizycję</indent>\n• <indent=3%>Zapobiega przejęciu przez wroga</indent>\n• <indent=3%>Ma Moździerz Żółci</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "d401b843",
+   "Latarnia Osnowy II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "93c156da",
+   "• <indent=3%>Zapewnia rekwizycję</indent>\n• <indent=3%>Zapobiega przejęciu przez wroga</indent>\n• <indent=3%>Ma Bombardę Czaszek</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "c607f37d",
+   "Latarnia Osnowy III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "be945acc",
+   "Obelisk Szponów"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "9443eda3",
+   "Przewodnik Osnowy"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "7d6609ab",
+   "• <indent=3%>Produkuje piechotę</indent>\n• <indent=3%>Zapewnia badania</indent>\n• <indent=3%>Ma Miotacz Płomieni Osnowy</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "0559543f",
+   "Wrota Demonów"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "1a16f1c7",
+   "• <indent=3%>Produkuje Ogary Khorne'a i Biesy</indent>\n• <indent=3%>Zapewnia badania</indent>\n• <indent=3%>Ma Miotacz Płomieni Osnowy</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b62ff09e",
+   "Krwawa Jama"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "27fc0d41",
+   "• <indent=3%>Produkuje pojazdy</indent>\n• <indent=3%>Zapewnia badania</indent>\n• <indent=3%>Ma Miotacze Płomieni Osnowy</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "a4c60a6a",
+   "Łuk Osnowy"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "aa851f11",
+   "• <indent=3%>Rozmieszcza Siarkowe Horrory</indent>\n• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n• <indent=3%>Długi czas odnowienia</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "f91d2cc8",
+   "Rzędy Obelisków"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "b7aeb18a",
+   "• <indent=3%>Zapewnia badania</indent>\n• <indent=3%>Ma Miotacze Płomieni Osnowy</indent>\n• <indent=3%>Ma Blaster Osnowy</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "23fb2e1c",
+   "Krąg Rytualny"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "098c49ca",
+   "Zdobywana łaska Osnowy"
+  ],
+  "graph_y_label_income_waaagh": [
+   "ed7ece38",
+   "Zdobyta łaska Osnowy"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "098c49ca",
+   "Zdobywana łaska Osnowy"
+  ],
+  "rec_ork_build_banner": [
+   "3b578dc0",
+   "Potrzeba więcej łaski Osnowy"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "7e23d666",
+   "Zbuduj więcej Wrót Demonów, aby produkować kilka jednostek jednocześnie"
+  ],
+  "rec_ork_build_more_production2": [
+   "ae9ff695",
+   "Przyspiesz produkcję Ogarów Khorne'a"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "87a512e5",
+   "Zbuduj więcej Krwawych Jam, aby produkować kilka jednostek jednocześnie"
+  ],
+  "rec_ork_build_production1": [
+   "ab94688c",
+   "Zbuduj Wrota Demonów"
+  ],
+  "rec_ork_build_production2": [
+   "37029879",
+   "Zbuduj Krwawą Jamę"
+  ],
+  "rec_ork_build_production2_plain": [
+   "90868561",
+   "Zbuduj, aby produkować Ogary Khorne'a i Biesy"
+  ],
+  "rec_ork_build_production3": [
+   "82a89bae",
+   "Zbuduj Łuk Osnowy"
+  ],
+  "rec_ork_build_workshop": [
+   "125ccd75",
+   "Zbuduj Krąg Rytualny"
+  ],
+  "rec_ork_research_production1": [
+   "bf4a8113",
+   "Dostępne badania: Wrota Demonów"
+  ],
+  "rec_ork_research_production2": [
+   "6092a2aa",
+   "Dostępne badania: Krwawa Jama"
+  ],
+  "rec_ork_research_production3": [
+   "bdaa1462",
+   "Dostępne badania: Łuk Osnowy"
+  ],
+  "rec_ork_research_workshop": [
+   "f41158ee",
+   "Dostępne badania: Krąg Rytualny"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "ff256e8a",
+   "Zwiększa penetrację pancerza następujących jednostek:\n• <indent=3%>Ogary Khorne'a</indent>\n• <indent=3%>Biesy</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "ba80993e",
+   "Zwiększa pancerz całej piechoty demonów.\n\nNie dotyczy następujących konstrukcji:\n• <indent=3%>Biesy</indent>\n• <indent=3%>Nosiciele Plagi</indent>\n• <indent=3%>Drony Zarazy</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "0795311c",
+   "Zwiększa łaskę Osnowy zdobywaną podczas zadawania obrażeń wrogom."
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "d946aff5",
+   "Większa Łaska Osnowy"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "3b4a148c",
+   "Zwiększa pancerz następujących jednostek:\n• <indent=3%>Krwiopuszcze</indent>\n• <indent=3%>Furie</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "5666ad4c",
+   "Zmniejsza koszt budowy wszystkich konstrukcji.\n\nNie dotyczy następujących konstrukcji:\n• <indent=3%>Mosiężny Skorpion</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "aeee916a",
+   "Skraca czas produkcji następujących jednostek:\n• <indent=3%>Krwiopuszcze</indent>\n• <indent=3%>Różowe Horrory</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "74acb62c",
+   "Zwiększa szybkość napraw dokonywanych przez następujące jednostki:\n• <indent=3%>Nurglingi</indent>\n• <indent=3%>Zagubione Dusze</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "d7726cc1",
+   "Zwiększa maksymalną liczbę PZ Krwawych Rzeźników."
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "0d697344",
+   "Zwiększa pancerz następujących jednostek:\n• <indent=3%>Drony Zarazy</indent>\n• <indent=3%>Miażdżyciel Dusz</indent>\n• <indent=3%>Krwawy Rzeźnik</indent>\n• <indent=3%>Mosiężny Skorpion</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "7eded930",
+   "Skraca czas produkcji jednostek z Wrót Demonów."
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "dda3fb7d",
+   "Zwiększa wszystkie obrażenia zadawane przez następujące jednostki:\n• <indent=3%>Różowe Horrory</indent>\n• <indent=3%>Błękitne Horrory</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "9dad7a6e",
+   "Zwiększa szybkość przejmowania przez Biesy."
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "52ae8239",
+   "Obniża koszty produkcji następujących jednostek:\n• <indent=3%>Błękitne Horrory</indent>\n• <indent=3%>Nosiciele Plagi</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "cc2c2ffd",
+   "Obniża koszty produkcji jednostek z Krwawych Jam."
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "447a8716",
+   "Następujące jednostki zaraz po wyprodukowaniu mają biegłość bojową na poziomie 1:\n• <indent=3%>Krwiopuszcze</indent>\n• <indent=3%>Różowe Horrory</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "Na pewien czas zwiększ obrażenia zadawane przez jednostki w zasięgu."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "fd478eca",
+   "Zmniejsza obrażenia od pojazdów odnoszone przez następujące jednostki:\n• <indent=3%>Ogary Khorne'a</indent>\n• <indent=3%>Biesy</indent>\n• <indent=3%>Siarkowe Horrory</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>Na pewien czas zmniejsz wszystkie obrażenia zadawane przez wrogów</indent>\n• <indent=3%>Działa na wrogów w zasięgu</indent>\n• <indent=3%>Zabijanie wrogów w zasięgu skraca czas odnowienia tej zdolności</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "Na pewien czas zwiększ obrażenia zadawane przez jednostki w zasięgu."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "3717bd8d",
+   "Rozmieść 2 stada Siarkowych Horrorów w pobliżu Dowódcy."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "67dfa3f9",
+   "Juggernaut tratuje wybraną jednostkę, zadając obrażenia i odzyskując PZ, jeśli cel był biologiczny."
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "Na pewien czas zwiększ obrażenia zadawane przez jednostki w zasięgu."
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "1c9815dd",
+   "Rozmieść stado Siarkowych Horrorów w pobliżu Dowódcy."
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "fd478eca",
+   "Zmniejsza obrażenia od pojazdów odnoszone przez następujące jednostki:\n• <indent=3%>Ogary Khorne'a</indent>\n• <indent=3%>Biesy</indent>\n• <indent=3%>Siarkowe Horrory</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "685aba18",
+   "Zamaszyste Szpony"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "Na pewien czas zwiększ obrażenia zadawane przez jednostki w zasięgu."
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "4438b845",
+   "Siarkowa Bomba"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "Zwiększa maksymalną liczbę PZ, liczbę zdobywanych PD i obrażenia zadawane przez dołączoną jednostkę."
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "Zwiększa maksymalną liczbę PZ, liczbę zdobywanych PD i obrażenia zadawane przez dołączoną jednostkę."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "913b4d00",
+   "Zaatakuj wybraną lokalizację, zadając obrażenia obszarowe."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "913b4d00",
+   "Zaatakuj wybraną lokalizację, zadając obrażenia obszarowe."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "cfb7a71f",
+   "Burza Żaru"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "cfb7a71f",
+   "Burza Żaru"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "baa5e60c",
+   "• <indent=3%>Zrzuć płonący meteor na wybraną lokalizację, zadając obrażenia obszarowe</indent>\n• <indent=3%>Może rozmieścić losowe jednostki demonów</indent>\n• <indent=3%>Rozmieszczone w ten sposób jednostki nie są przywracane po śmierci</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "12acd2a7",
+   "Niewystarczająca ilość łaski Osnowy"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "33781c6d",
+   "Fortele demonów"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "d7f418ae",
+   "Rozmieść wiele niekontrolowanych Siarkowych Horrorów w wybranej lokalizacji."
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "921e3bf8",
+   "Stado Siarkowych Horrorów"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "e1406664",
+   "Zrzuć płonący meteor na wybraną lokalizację, zadając obrażenia obszarowe i rozmieszczając losowe jednostki demonów."
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "418da47e",
+   "• <indent=3%>Na pewien czas zwiększ szybkość ataku i obrażenia zadawane przez wszystkie jednostki i konstrukcje</indent>\n• <indent=3%>Silniejszy efekt w pobliżu Oczu Terroru</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "ef54f4c4",
+   "Siła Łaski Osnowy"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "0f218e9f",
+   "Rozmieść jednostkę Ogarów Khorne'a w wybranej lokalizacji."
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "c71c12d3",
+   "Rozmieść jednostkę Biesów w wybranej lokalizacji."
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "30131ce7",
+   "Ogar Khorne'a Alfa"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "6ddce010",
+   "Herold na Juggernaucie"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "6ddce010",
+   "Herold na Juggernaucie"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "6ddce010",
+   "Herold na Juggernaucie"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "6ddce010",
+   "Herold na Juggernaucie"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "6ddce010",
+   "Herold na Juggernaucie"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "4ac077c2",
+   "Herold"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "64999b7c",
+   "Ogary Khorne'a"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "c88a5c7f",
+   "Siarkowe Horrory"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "eb73ed13",
+   "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Niska wytrzymałość</indent>\n• <indent=3%>Darmowe przy maksymalnej łasce Osnowy</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "706a619b",
+   "Krwiopuszcze"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "2fc1ad53",
+   "Miażdżyciel Dusz"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "2fc1ad53",
+   "Miażdżyciel Dusz"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "2fc1ad53",
+   "Miażdżyciel Dusz"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "2fc1ad53",
+   "Miażdżyciel Dusz"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "2fc1ad53",
+   "Miażdżyciel Dusz"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "dd8a0e68",
+   "Drony Zarazy"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "1f97bb40",
+   "Błękitne Horrory"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "a8f79fea",
+   "Mosiężny Skorpion"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "fc95772d",
+   "Nurglingi"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "fc95772d",
+   "Nurglingi"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "e1e9dd6a",
+   "Krwawy Rzeźnik"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "e1e9dd6a",
+   "Krwawy Rzeźnik"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "e1e9dd6a",
+   "Krwawy Rzeźnik"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "0d9bb412",
+   "Nosiciele Plagi"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "f1622b37",
+   "Zagubiona Dusza"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "eb73ed13",
+   "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Niska wytrzymałość</indent>\n• <indent=3%>Darmowe przy maksymalnej łasce Osnowy</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "5b6cad7d",
+   "Różowe Horrory"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "53cdc133",
+   "Biesy"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "b01ec3da",
+   "Furie"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "2e5f682e",
+   "Zwłoki Demona"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "0a37b32f",
+   "Krwiopijca"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "0a37b32f",
+   "Krwiopijca"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "0a37b32f",
+   "Krwiopijca"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "0a37b32f",
+   "Krwiopijca"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "1d7e0d2e",
+   "Herold Tzeentcha"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "75a1a632",
+   "Władca Przemian"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "Przez pewien czas zwiększa obrażenia zadawane przez jednostki w zasięgu."
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "3717bd8d",
+   "Rozmieść 2 stada Siarkowych Horrorów w pobliżu Dowódcy."
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "fd478eca",
+   "Zmniejsza obrażenia od pojazdów odnoszone przez następujące jednostki:\n• <indent=3%>Ogary Khorne'a</indent>\n• <indent=3%>Biesy</indent>\n• <indent=3%>Siarkowe Horrory</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>Na pewien czas zmniejsz wszystkie obrażenia zadawane przez wrogów</indent>\n• <indent=3%>Działa na wrogów w zasięgu</indent>\n• <indent=3%>Zabijanie wrogów w zasięgu skraca czas odnowienia tej zdolności</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "Przez pewien czas zwiększa obrażenia zadawane przez jednostki w zasięgu."
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "3717bd8d",
+   "Rozmieść 2 stada Siarkowych Horrorów w pobliżu Dowódcy."
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "67dfa3f9",
+   "Juggernaut tratuje wybraną jednostkę, zadając obrażenia i odzyskując PZ, jeśli cel był biologiczny."
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "1c9815dd",
+   "Rozmieść stado Siarkowych Horrorów w pobliżu Dowódcy."
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "fd478eca",
+   "Zmniejsza obrażenia od pojazdów odnoszone przez następujące jednostki:\n• <indent=3%>Ogary Khorne'a</indent>\n• <indent=3%>Biesy</indent>\n• <indent=3%>Siarkowe Horrory</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "Przez pewien czas zwiększa obrażenia zadawane przez jednostki w zasięgu."
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc713d7f",
+   "• <indent=3%>Ulepsza uzbrojenie domyślne</indent>\n• <indent=3%>Dobra skuteczność przeciwko większości celów</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Zamaszyste Szpony</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "8e23468b",
+   "• <indent=3%>Dodaje do tej jednostki członka</indent>\n• <indent=3%>Zwiększa wszystkie zadawane obrażenia</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Siarkowa Bomba</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "edf78766",
+   "Blastery Osnowy"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "8c02347b",
+   "Moździerze Żółci"
+  ],
+  "upg_ork_listeningpost_name": [
+   "5765c7c8",
+   "Latarnia Osnowy I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "d401b843",
+   "Latarnia Osnowy II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "c607f37d",
+   "Latarnia Osnowy III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "992e5510",
+   "Kombimoździerz Żółci"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "9443eda3",
+   "Przewodnik Osnowy"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "9443eda3",
+   "Przewodnik Osnowy"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "9443eda3",
+   "Przewodnik Osnowy"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "d6c6a7c6",
+   "Miotacz Płomieni Osnowy"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "Zwiększa maksymalną liczbę PZ, liczbę zdobywanych PD i obrażenia zadawane przez dołączoną jednostkę."
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "d6c6a7c6",
+   "Miotacz Płomieni Osnowy"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "0a1a5d2c",
+   "Blaster Osnowy"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "55e2e4ca",
+   "• <indent=3%>Ulepsza uzbrojenie domyślne</indent>\n• <indent=3%>Wyjątkowa skuteczność przeciwko piechocie</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Burza Żaru</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "a09b6253",
+   "Podwójny Miotacz Płomieni Osnowy"
+  ]
+ }
+}

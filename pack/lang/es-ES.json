@@ -1,0 +1,850 @@
+{
+ "_comment": "Translation into es-ES, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Chaos Daemons": "Demonios del Caos",
+  "Bloodthirster": "Devorador de Almas",
+  "Greater daemon of war.": "Gran Demonio de la guerra.",
+  "Herald of Slaanesh": "Heraldo de Slaanesh",
+  "Leads the lesser daemons.": "Lidera a los demonios menores.",
+  "Lord of Change": "Señor de la Transformación",
+  "Greater daemon of sorcery.": "Gran Demonio de la hechicería.",
+  "Herald on Juggernaut": "Heraldo en Juggernaut",
+  "Mounted herald.": "Heraldo montado.",
+  "Warp Favour": "Favor de la disformidad",
+  "The gods watch the slaughter: every death your host deals or suffers earns their favour.": "Los dioses contemplan la matanza: cada muerte que tu hueste causa o sufre se gana su favor.",
+  "Splitting Flesh": "Carne divisible",
+  "Lost members return one by one over time, at no cost.": "Los miembros perdidos regresan uno a uno de forma gradual y sin coste.",
+  "Hunger for Skulls": "Hambre de cráneos",
+  "Deals more damage and cuts deeper into armour for a duration.": "Inflige más daño y perfora más el blindaje durante un tiempo.",
+  "Bloodreaper": "Segador de sangre",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Hunger for Skulls</b></indent>": "• <indent=3%>Añade un miembro a esta unidad</indent>\n• <indent=3%>Aumenta todo el daño infligido</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Hambre de cráneos</b></indent>",
+  "Iridescent Horror": "Horror iridiscente",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Brimstone Bomb</b></indent>": "• <indent=3%>Añade un miembro a esta unidad</indent>\n• <indent=3%>Aumenta todo el daño infligido</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Bomba de azufre</b></indent>",
+  "Creeping Rot": "Podredumbre insidiosa",
+  "Enemies nearby keep losing HP and Armour. Several units with it count once.": "Los enemigos cercanos pierden salud y blindaje sin cesar. Varias unidades con esta habilidad cuentan como una.",
+  "Fires of Spite": "Fuegos del rencor",
+  "Increases attack speed for a duration.": "Aumenta la velocidad de ataque durante un tiempo.",
+  "Pounce": "Abalanzarse",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "Salta a la ubicación objetivo, ignora los obstáculos e inflige daño al aterrizar.",
+  "Stupefying Musk": "Almizcle aturdidor",
+  "Enemies in range move slower and deal less damage for a duration.": "Los enemigos dentro del alcance se mueven más despacio e infligen menos daño durante un tiempo.",
+  "Grind Souls": "Triturar almas",
+  "Crush target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "Tritura al enemigo objetivo, mata a un miembro y restaura salud si estaba vivo. A las máquinas les inflige daño.",
+  "Corroding Fog": "Niebla corrosiva",
+  "Enemies in range lose Armour and take more damage for a duration.": "Los enemigos dentro del alcance pierden blindaje y reciben más daño durante un tiempo.",
+  "Wards of Blood": "Salvaguardas de sangre",
+  "Takes less damage for a duration.": "Recibe menos daño durante un tiempo.",
+  "Call a pack of Flesh Hounds to the Commander's side.": "Llama a una manada de Mastines de Khorne al lado del comandante.",
+  "Descent of Wrath": "Descenso de la ira",
+  "Dive onto target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "Se lanza en picado sobre la ubicación objetivo, ignora los obstáculos e inflige daño en área al aterrizar. Antes separa la unidad.",
+  "Blind Rage": "Rabia ciega",
+  "Deals far more damage for a duration. At first the Commander fights on his own and takes no orders.": "Inflige mucho más daño durante un tiempo. Al principio, el comandante combate por su cuenta y no acepta órdenes.",
+  "Bolt of Change": "Rayo de transformación",
+  "Hurl warp lightning at target location, dealing area damage.": "Arroja un relámpago de disformidad a la ubicación objetivo e inflige daño en área.",
+  "Veil of Fate": "Velo del destino",
+  "Daemons nearby take less damage. Several of them count once.": "Los demonios cercanos reciben menos daño. Varios de ellos cuentan como uno.",
+  "Loose the Hounds": "Soltar a los mastines",
+  "Loose a Screamer": "Soltar un Aullador",
+  "Send a Screamer at target enemy. It bursts on contact, dealing area damage.": "Envía un Aullador contra el enemigo objetivo. Estalla al contacto e inflige daño en área.",
+  "Cinder Storm": "Tormenta de ascuas",
+  "Breathe a storm of cinders over target location, dealing area damage.": "Exhala una tormenta de ascuas sobre la ubicación objetivo e inflige daño en área.",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Warp Favour</indent>": "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Resistencia baja</indent>\n• <indent=3%>Gratis con el favor de la disformidad al máximo</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>Eficaz en combate cuerpo a cuerpo</indent>\n• <indent=3%>Movilidad alta</indent>\n• <indent=3%>Aturde a los enemigos cercanos</indent>",
+  "Explosive Daemons": "Demonios explosivos",
+  "Daemon Sorcerer": "Demonio hechicero",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Competente contra cualquier objetivo</indent>\n• <indent=3%>Envía un Aullador</indent>",
+  "Commander": "Comandante",
+  "All-Purpose Daemon Engine": "Ingenio demoníaco polivalente",
+  "Anti-Armour Daemon Engine": "Ingenio demoníaco antiblindaje",
+  "Increases repair speed for Nurglings.": "Aumenta la velocidad de reparación de los Nurgletes.",
+  "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Luchador de gran resistencia</indent>\n• <indent=3%>Eficaz a cualquier distancia</indent>\n• <indent=3%>Se lanza en picado al enemigo</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Competente contra cualquier objetivo</indent>\n• <indent=3%>Escuda a los demonios cercanos</indent>",
+  "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "Las estratagemas demoníacas se desbloquean a medida que crece el favor de la disformidad. Se obtiene con cada muerte que tu hueste causa o sufre y al construir Ojos del Terror.",
+  "Build Eyes of Terror. Every death in battle earns favour too": "Construye Ojos del Terror. Cada muerte en combate también otorga favor",
+  "Objective Available": "Objetivo disponible",
+  "Blood Call": "Llamada de sangre",
+  "Daemonic Hide": "Piel demoníaca",
+  "$speaker_ork_battlevoice$The gods take notice!": "$speaker_ork_battlevoice$¡Los dioses se fijan en nosotros!",
+  "$speaker_ork_battlevoice$Our favour grows!": "$speaker_ork_battlevoice$¡Nuestro favor crece!",
+  "$speaker_ork_battlevoice$The gods are pleased!": "$speaker_ork_battlevoice$¡Los dioses están complacidos!",
+  "$speaker_beastboss$Nothing will stop us now!": "$speaker_beastboss$¡Ya nada nos detendrá!",
+  "Super-Heavy Walker": "Bípode superpesado",
+  "Utility Infantry": "Infantería de apoyo",
+  "Hellblade and Warpflame": "Espada infernal y llama de disformidad",
+  "Blood Feast": "Festín de sangre",
+  "Champions' Tithe": "Diezmo de los Campeones",
+  "No Escape": "Sin escapatoria",
+  "Brass Hide": "Piel de bronce",
+  "Great Hellblade": "Gran espada infernal",
+  "Reaping Hellblade": "Espada infernal segadora",
+  "Shed in His Name": "Derramada en su nombre",
+  "Daunting Roar": "Rugido intimidante",
+  "Grand Gate Tithe": "Gran diezmo de la puerta",
+  "Hellblade": "Espada infernal",
+  "Rending Strike": "Golpe desgarrador",
+  "Axe of Khorne": "Hacha de Khorne",
+  "Seething Brimstone": "Azufre hirviente",
+  "Willing Thralls": "Siervos voluntarios",
+  "Call of the Warp": "Llamada de la disformidad",
+  "Summon Brimstone Horrors": "Invocar Horrores de Azufre",
+  "Wide Swing": "Tajo amplio",
+  "Open Gate": "Puerta abierta",
+  "Locus of Excess": "Locus del exceso",
+  "Brass Armour": "Armadura de bronce",
+  "Juggernaut Charge": "Carga del Juggernaut",
+  "Hurling Blow": "Golpe arrojadizo",
+  "Beacon Anchors": "Anclas de baliza",
+  "Hellfire Breath": "Aliento de fuego infernal",
+  "Hastened Summoning": "Invocación apresurada",
+  "Swift Claim": "Toma veloz",
+  "Gate Tithe": "Diezmo de la puerta",
+  "Pit Tithe": "Diezmo del foso",
+  "Molten Breath": "Aliento fundido",
+  "Sweeping Claws": "Barrido de garras",
+  "Release Brimstones": "Liberar Azufres",
+  "Brass Trample": "Arrollamiento de bronce",
+  "Grand Summoning": "Gran invocación",
+  "Rage of Khorne": "Rabia de Khorne",
+  "Rite of the Scorpion": "Rito del escorpión",
+  "Blood Tithe": "Diezmo de sangre",
+  "Great Axe of Khorne": "Gran hacha de Khorne",
+  "Claws and Warpflame": "Garras y llama de disformidad",
+  "Engine Fury": "Furia del ingenio",
+  "Gaze of Terror": "Mirada de terror",
+  "Greater Summoning": "Invocación mayor",
+  "Summoning Beacon": "Baliza de invocación",
+  "Beacon Wards": "Salvaguardas de baliza",
+  "Lord of Slaughter": "Señor de la matanza",
+  "Cinder Breath": "Aliento de ascuas",
+  "Fiend Revel": "Bacanal de Diablos",
+  "Greater Beacon": "Baliza mayor",
+  "Grand Beacon": "Gran baliza",
+  "Hardened Brimstone": "Azufre endurecido",
+  "Gift of Nurgle": "Don de Nurgle",
+  "Soul Mending": "Curación de almas",
+  "Warp Hide I": "Piel de disformidad I",
+  "Warp Hide II": "Piel de disformidad II",
+  "Bound Stone": "Piedra vinculada",
+  "Daemon Engine Plating I": "Blindaje de ingenio demoníaco I",
+  "Daemon Engine Plating II": "Blindaje de ingenio demoníaco II",
+  "Blooded Legions": "Legiones curtidas",
+  "Herald's Presence": "Presencia del Heraldo",
+  "Brimstone Bomb": "Bomba de azufre",
+  "Flesh Hound Hunt": "Cacería de Mastines de Khorne",
+  "Warp Blaster": "Bláster de disformidad",
+  "Plague Breath": "Aliento de plaga",
+  "Unerring Wrath": "Ira certera",
+  "Chaos Cry": "Grito del Caos",
+  "Swoop": "Vuelo rasante",
+  "Greater Warpflame": "Llama de disformidad mayor",
+  "Great Skull Shot": "Gran disparo de cráneo",
+  "Blight Launchers": "Lanzaplagas",
+  "Daemonic Meteor": "Meteoro demoníaco",
+  "Gift of Khorne": "Don de Khorne",
+  "Hell-Forged Armour I": "Blindaje de forja infernal I",
+  "Hell-Forged Armour II": "Blindaje de forja infernal II",
+  "Soul Tithe I": "Diezmo de almas I",
+  "Soul Tithe II": "Diezmo de almas II",
+  "Soul Tithe III": "Diezmo de almas III",
+  "Brimstone Tide": "Marea de azufre",
+  "Lesser Daemon Fury I": "Furia de los demonios menores I",
+  "Lesser Daemon Fury II": "Furia de los demonios menores II",
+  "Warding Flames I": "Llamas protectoras I",
+  "Warding Flames II": "Llamas protectoras II",
+  "Brass Skin": "Piel broncínea",
+  "Self-Knitting Hulls": "Cascos autorreparables",
+  "Warp Bolt": "Proyectil de disformidad",
+  "Brimstone Spit": "Escupitajo de azufre",
+  "Flame Torrent": "Torrente de llamas",
+  "Skull Bombard": "Bombarda de cráneos",
+  "Brass Fangs": "Colmillos de bronce",
+  "Nurgling Menders": "Nurgletes reparadores",
+  "Slaughterer Plating": "Blindaje de Matarife",
+  "Fiercer Flames": "Llamas más feroces",
+  "Rushing Legions": "Legiones apresuradas",
+  "Rain of Warpfire": "Lluvia de fuego de disformidad",
+  "Bile Mortar": "Mortero de bilis",
+  "Hellfire Lance": "Lanza de fuego infernal",
+  "Scorpion Charge": "Carga del escorpión",
+  "Bone Crusher": "Aplastahuesos",
+  "Unholy Vigour I": "Vigor impío I",
+  "Unholy Vigour II": "Vigor impío II",
+  "Obelisk Wrath I": "Ira del obelisco I",
+  "Obelisk Wrath II": "Ira del obelisco II",
+  "Alpha Flesh Hound": "Mastín de Khorne Alfa",
+  "Warpfire Brand": "Tizón de fuego de disformidad",
+  "Iron Claws": "Garras de hierro",
+  "Warp Conduit I": "Conducto de disformidad I",
+  "Warp Conduit II": "Conducto de disformidad II",
+  "Warp Conduit III": "Conducto de disformidad III",
+  "Favour of the Gods": "Favor de los dioses",
+  "Warp Conduit": "Conducto de disformidad",
+  "Rending Claws I": "Garras aceradas I",
+  "Rending Claws II": "Garras aceradas II",
+  "Gathering Storm": "Tormenta creciente",
+  "Warp Tap I": "Captación de la disformidad I",
+  "Warp Tap II": "Captación de la disformidad II",
+  "Warp Tap III": "Captación de la disformidad III",
+  "Warp Beacon": "Baliza de Disformidad",
+  "Fiends": "Diablos de Slaanesh",
+  "Target Dummy": "Muñeco de prácticas",
+  "Daemon Gate": "Puerta Demoníaca",
+  "Blood Pit": "Foso de Sangre",
+  "Warp Arch": "Arco de Disformidad",
+  "Garden Shrine": "Santuario del Jardín",
+  "Screamer": "Aullador",
+  "Pink Horrors": "Horrores Rosas",
+  "Bloodletters": "Desangradores",
+  "Blue Horrors": "Horrores Azules",
+  "Brimstone Horrors": "Horrores de Azufre",
+  "Soul Grinder": "Triturador de Almas",
+  "Blight Drones": "Drones de Plaga",
+  "Brass Scorpion": "Escorpión de Bronce",
+  "Gift of Tzeentch": "Don de Tzeentch",
+  "Claw Obelisk": "Obelisco de la Garra",
+  "Nurglings": "Nurgletes",
+  "Furies": "Furias",
+  "Flesh Hounds": "Mastines de Khorne",
+  "Blood Slaughterer": "Matarife Sangriento",
+  "Power Node": "Nodo de energía",
+  "Star Gateway": "Portal Estelar",
+  "Plaguebearers": "Portadores de Plaga",
+  "Herald of Tzeentch": "Heraldo de Tzeentch",
+  "Obelisk Rows": "Hileras de Obeliscos",
+  "Ritual Circle": "Círculo Ritual",
+  "Lost Soul": "Alma Perdida",
+  "Daemonette Champion": "Campeona Diablilla",
+  "Eye of Terror": "Ojo del Terror",
+  "Obelisk Wall": "Muro de Obeliscos",
+  "Brass Gate": "Puerta de Bronce",
+  "Warp Rift": "Grieta de disformidad",
+  "Daemons of Chaos Undivided": "Demonios del Caos Absoluto",
+  "Beasts of Apocalypse": "Bestias del Apocalipsis",
+  "Daemonic Scourge": "Azote Demoníaco",
+  "Incursion of Shadows": "Incursión de Sombras",
+  "Daemons of Khorne": "Demonios de Khorne",
+  "Daemons of Nurgle": "Demonios de Nurgle",
+  "Daemons of Slaanesh": "Demonios de Slaanesh",
+  "Daemons of Tzeentch": "Demonios de Tzeentch",
+  "Nurgling": "Nurglete",
+  "Horror": "Horror",
+  "Iridescent": "Iridiscente",
+  "Bloodletter": "Desangrador",
+  "Daemonette": "Diablilla",
+  "Fury": "Furia",
+  "Plaguebearer": "Portador de Plaga",
+  "Blue Horror": "Horror Azul",
+  "Flesh Hound": "Mastín de Khorne",
+  "Fiend": "Diablo de Slaanesh",
+  "Brimstone": "Azufre",
+  "Tzeentch Herald": "Heraldo de Tzeentch",
+  "Blight Drone": "Dron de Plaga",
+  "Slaughterer": "Matarife",
+  "Herald": "Heraldo",
+  "Changer": "Transformador",
+  "Juggernaut": "Juggernaut",
+  "Alpha Hound": "Mastín Alfa",
+  "Headquarters": "Cuartel general",
+  "Lesser Portal": "Portal menor",
+  "Doom Pit": "Foso de la condena",
+  "Warpgate": "Portal de Disformidad",
+  "Circle": "Círculo",
+  "Gateway": "Portal",
+  "Icon": "Icono",
+  "Listening Post": "Puesto de escucha",
+  "Turret": "Torreta",
+  "Eye": "Ojo",
+  "Obelisks": "Obeliscos",
+  "Cover": "Cobertura"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "a6eb4619",
+   "• <indent=3%>Aumenta el favor de la disformidad al construirse</indent>\n• <indent=3%>Tiene montado un escupellamas de disformidad</indent>\n• <indent=3%>Resistencia baja</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "99dd2de4",
+   "Ojo del Terror"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "82f7167e",
+   "Muro de Obeliscos"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "a8f79fea",
+   "Escorpión de Bronce"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "a07fc1cf",
+   "Grieta de disformidad"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "625e1830",
+   "• <indent=3%>Proporciona requisa</indent>\n• <indent=3%>Evita la captura enemiga</indent>\n• <indent=3%>Tiene montado un escupellamas de disformidad</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "5765c7c8",
+   "Baliza de Disformidad I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "3ed20654",
+   "• <indent=3%>Proporciona requisa</indent>\n• <indent=3%>Evita la captura enemiga</indent>\n• <indent=3%>Tiene montado un mortero de bilis</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "d401b843",
+   "Baliza de Disformidad II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "93c156da",
+   "• <indent=3%>Proporciona requisa</indent>\n• <indent=3%>Evita la captura enemiga</indent>\n• <indent=3%>Tiene montada una bombarda de cráneos</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "c607f37d",
+   "Baliza de Disformidad III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "be945acc",
+   "Obelisco de la Garra"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "9443eda3",
+   "Conducto de disformidad"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "7d6609ab",
+   "• <indent=3%>Produce infantería</indent>\n• <indent=3%>Proporciona investigación</indent>\n• <indent=3%>Tiene montado un escupellamas de disformidad</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "0559543f",
+   "Puerta Demoníaca"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "1a16f1c7",
+   "• <indent=3%>Produce Mastines de Khorne y Diablos de Slaanesh</indent>\n• <indent=3%>Proporciona investigación</indent>\n• <indent=3%>Tiene montado un escupellamas de disformidad</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b62ff09e",
+   "Foso de Sangre"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "27fc0d41",
+   "• <indent=3%>Produce vehículos</indent>\n• <indent=3%>Proporciona investigación</indent>\n• <indent=3%>Tiene montados escupellamas de disformidad</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "a4c60a6a",
+   "Arco de Disformidad"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "aa851f11",
+   "• <indent=3%>Despliega Horrores de Azufre</indent>\n• <indent=3%>Competente contra vehículos</indent>\n• <indent=3%>Tiempo de recarga largo</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "f91d2cc8",
+   "Hileras de Obeliscos"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "b7aeb18a",
+   "• <indent=3%>Proporciona investigación</indent>\n• <indent=3%>Tiene montados escupellamas de disformidad</indent>\n• <indent=3%>Tiene montado un bláster de disformidad</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "23fb2e1c",
+   "Círculo Ritual"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "098c49ca",
+   "Obtención de favor de la disformidad"
+  ],
+  "graph_y_label_income_waaagh": [
+   "ed7ece38",
+   "Favor de la disformidad obtenido"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "098c49ca",
+   "Obtención de favor de la disformidad"
+  ],
+  "rec_ork_build_banner": [
+   "3b578dc0",
+   "Favor de la disformidad insuficiente"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "7e23d666",
+   "Construye más Puertas Demoníacas para producir unidades en paralelo"
+  ],
+  "rec_ork_build_more_production2": [
+   "ae9ff695",
+   "Produce Mastines de Khorne más rápido"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "87a512e5",
+   "Construye más Fosos de Sangre para producir unidades en paralelo"
+  ],
+  "rec_ork_build_production1": [
+   "ab94688c",
+   "Construye una Puerta Demoníaca"
+  ],
+  "rec_ork_build_production2": [
+   "37029879",
+   "Construye un Foso de Sangre"
+  ],
+  "rec_ork_build_production2_plain": [
+   "90868561",
+   "Constrúyelo para producir Mastines de Khorne y Diablos de Slaanesh"
+  ],
+  "rec_ork_build_production3": [
+   "82a89bae",
+   "Construye un Arco de Disformidad"
+  ],
+  "rec_ork_build_workshop": [
+   "125ccd75",
+   "Construye un Círculo Ritual"
+  ],
+  "rec_ork_research_production1": [
+   "bf4a8113",
+   "Investigación disponible: Puerta Demoníaca"
+  ],
+  "rec_ork_research_production2": [
+   "6092a2aa",
+   "Investigación disponible: Foso de Sangre"
+  ],
+  "rec_ork_research_production3": [
+   "bdaa1462",
+   "Investigación disponible: Arco de Disformidad"
+  ],
+  "rec_ork_research_workshop": [
+   "f41158ee",
+   "Investigación disponible: Círculo Ritual"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "ff256e8a",
+   "Aumenta la perforación de blindaje de estas unidades:\n• <indent=3%>Mastines de Khorne</indent>\n• <indent=3%>Diablos de Slaanesh</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "ba80993e",
+   "Aumenta el blindaje de toda la infantería demoníaca.\n\nNo se aplica a:\n• <indent=3%>Diablos de Slaanesh</indent>\n• <indent=3%>Portadores de Plaga</indent>\n• <indent=3%>Drones de Plaga</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "0795311c",
+   "Aumenta la obtención de favor de la disformidad al infligir daño a los enemigos."
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "d946aff5",
+   "Mayor favor de la disformidad"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "3b4a148c",
+   "Aumenta el blindaje de estas unidades:\n• <indent=3%>Desangradores</indent>\n• <indent=3%>Furias</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "5666ad4c",
+   "Reduce los costes de producción de todas las estructuras.\n\nNo se aplica a:\n• <indent=3%>Escorpión de Bronce</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "aeee916a",
+   "Reduce el tiempo de producción de estas unidades:\n• <indent=3%>Desangradores</indent>\n• <indent=3%>Horrores Rosas</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "74acb62c",
+   "Aumenta la velocidad de reparación de estas unidades:\n• <indent=3%>Nurgletes</indent>\n• <indent=3%>Almas Perdidas</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "d7726cc1",
+   "Aumenta la salud máxima de los Matarifes Sangrientos."
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "0d697344",
+   "Aumenta el blindaje de estas unidades:\n• <indent=3%>Drones de Plaga</indent>\n• <indent=3%>Triturador de Almas</indent>\n• <indent=3%>Matarife Sangriento</indent>\n• <indent=3%>Escorpión de Bronce</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "7eded930",
+   "Reduce el tiempo de producción de las unidades de las Puertas Demoníacas."
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "dda3fb7d",
+   "Aumenta todo el daño que infligen estas unidades:\n• <indent=3%>Horrores Rosas</indent>\n• <indent=3%>Horrores Azules</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "9dad7a6e",
+   "Aumenta la velocidad de captura de los Diablos de Slaanesh."
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "52ae8239",
+   "Reduce los costes de producción de estas unidades:\n• <indent=3%>Horrores Azules</indent>\n• <indent=3%>Portadores de Plaga</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "cc2c2ffd",
+   "Reduce los costes de producción de las unidades de los Fosos de Sangre."
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "447a8716",
+   "Estas unidades empiezan con nivel de veteranía 1 al producirse:\n• <indent=3%>Desangradores</indent>\n• <indent=3%>Horrores Rosas</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "Aumenta el daño que infligen las unidades dentro del alcance durante un tiempo."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "fd478eca",
+   "Reduce el daño de vehículos que reciben estas unidades:\n• <indent=3%>Mastines de Khorne</indent>\n• <indent=3%>Diablos de Slaanesh</indent>\n• <indent=3%>Horrores de Azufre</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>Reduce todo el daño que infligen los enemigos durante un tiempo</indent>\n• <indent=3%>Afecta a los enemigos dentro del alcance</indent>\n• <indent=3%>Matar enemigos dentro del alcance reduce el tiempo de reutilización de esta habilidad</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "Aumenta el daño que infligen las unidades dentro del alcance durante un tiempo."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "3717bd8d",
+   "Despliega 2 manadas de Horrores de Azufre cerca del comandante."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "67dfa3f9",
+   "El Juggernaut arrolla a la unidad objetivo, inflige daño y restaura salud si el objetivo era biológico."
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "Aumenta el daño que infligen las unidades dentro del alcance durante un tiempo."
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "1c9815dd",
+   "Despliega una manada de Horrores de Azufre cerca del comandante."
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "fd478eca",
+   "Reduce el daño de vehículos que reciben estas unidades:\n• <indent=3%>Mastines de Khorne</indent>\n• <indent=3%>Diablos de Slaanesh</indent>\n• <indent=3%>Horrores de Azufre</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "685aba18",
+   "Barrido de garras"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "Aumenta el daño que infligen las unidades dentro del alcance durante un tiempo."
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "4438b845",
+   "Bomba de azufre"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "Aumenta la salud máxima, la obtención de EXP y el daño que inflige la unidad incorporada."
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "Aumenta la salud máxima, la obtención de EXP y el daño que inflige la unidad incorporada."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "913b4d00",
+   "Azota la ubicación objetivo e inflige daño en área."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "913b4d00",
+   "Azota la ubicación objetivo e inflige daño en área."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "cfb7a71f",
+   "Tormenta de ascuas"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "cfb7a71f",
+   "Tormenta de ascuas"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "baa5e60c",
+   "• <indent=3%>Lanza un meteoro ardiente sobre la ubicación objetivo e inflige daño en área</indent>\n• <indent=3%>Puede desplegar unidades demoníacas aleatorias</indent>\n• <indent=3%>Las unidades desplegadas así no se recuperan al morir</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "12acd2a7",
+   "No hay suficiente favor de la disformidad"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "33781c6d",
+   "Estratagemas demoníacas"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "d7f418ae",
+   "Despliega varios Horrores de Azufre incontrolables en la ubicación objetivo."
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "921e3bf8",
+   "Estampida de Horrores de Azufre"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "e1406664",
+   "Lanza un meteoro ardiente sobre la ubicación objetivo, inflige daño en área y despliega unidades demoníacas aleatorias."
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "418da47e",
+   "• <indent=3%>Aumenta la velocidad de ataque y el daño que infligen todas las unidades y estructuras durante un tiempo</indent>\n• <indent=3%>El efecto aumenta cerca de los Ojos del Terror</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "ef54f4c4",
+   "Desatar el favor de la disformidad"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "0f218e9f",
+   "Despliega una unidad de Mastines de Khorne en la ubicación objetivo."
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "c71c12d3",
+   "Despliega una unidad de Diablos de Slaanesh en la ubicación objetivo."
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "30131ce7",
+   "Mastín de Khorne Alfa"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "6ddce010",
+   "Heraldo en Juggernaut"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "6ddce010",
+   "Heraldo en Juggernaut"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "6ddce010",
+   "Heraldo en Juggernaut"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "6ddce010",
+   "Heraldo en Juggernaut"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "6ddce010",
+   "Heraldo en Juggernaut"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "4ac077c2",
+   "Heraldo"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "64999b7c",
+   "Mastines de Khorne"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "c88a5c7f",
+   "Horrores de Azufre"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "eb73ed13",
+   "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Resistencia baja</indent>\n• <indent=3%>Gratis con el favor de la disformidad al máximo</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "706a619b",
+   "Desangradores"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "2fc1ad53",
+   "Triturador de Almas"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "2fc1ad53",
+   "Triturador de Almas"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "2fc1ad53",
+   "Triturador de Almas"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "2fc1ad53",
+   "Triturador de Almas"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "2fc1ad53",
+   "Triturador de Almas"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "dd8a0e68",
+   "Drones de Plaga"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "1f97bb40",
+   "Horrores Azules"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "a8f79fea",
+   "Escorpión de Bronce"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "fc95772d",
+   "Nurgletes"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "fc95772d",
+   "Nurgletes"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "e1e9dd6a",
+   "Matarife Sangriento"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "e1e9dd6a",
+   "Matarife Sangriento"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "e1e9dd6a",
+   "Matarife Sangriento"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "0d9bb412",
+   "Portadores de Plaga"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "f1622b37",
+   "Alma Perdida"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "eb73ed13",
+   "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Resistencia baja</indent>\n• <indent=3%>Gratis con el favor de la disformidad al máximo</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "5b6cad7d",
+   "Horrores Rosas"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "53cdc133",
+   "Diablos de Slaanesh"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "b01ec3da",
+   "Furias"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "2e5f682e",
+   "Cadáver de demonio"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "0a37b32f",
+   "Devorador de Almas"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "0a37b32f",
+   "Devorador de Almas"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "0a37b32f",
+   "Devorador de Almas"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "0a37b32f",
+   "Devorador de Almas"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "1d7e0d2e",
+   "Heraldo de Tzeentch"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "75a1a632",
+   "Señor de la Transformación"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "Aumenta el daño que infligen las unidades dentro del alcance durante un tiempo."
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "3717bd8d",
+   "Despliega 2 manadas de Horrores de Azufre cerca del comandante."
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "fd478eca",
+   "Reduce el daño de vehículos que reciben estas unidades:\n• <indent=3%>Mastines de Khorne</indent>\n• <indent=3%>Diablos de Slaanesh</indent>\n• <indent=3%>Horrores de Azufre</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>Reduce todo el daño que infligen los enemigos durante un tiempo</indent>\n• <indent=3%>Afecta a los enemigos dentro del alcance</indent>\n• <indent=3%>Matar enemigos dentro del alcance reduce el tiempo de reutilización de esta habilidad</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "Aumenta el daño que infligen las unidades dentro del alcance durante un tiempo."
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "3717bd8d",
+   "Despliega 2 manadas de Horrores de Azufre cerca del comandante."
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "67dfa3f9",
+   "El Juggernaut arrolla a la unidad objetivo, inflige daño y restaura salud si el objetivo era biológico."
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "1c9815dd",
+   "Despliega una manada de Horrores de Azufre cerca del comandante."
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "fd478eca",
+   "Reduce el daño de vehículos que reciben estas unidades:\n• <indent=3%>Mastines de Khorne</indent>\n• <indent=3%>Diablos de Slaanesh</indent>\n• <indent=3%>Horrores de Azufre</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "Aumenta el daño que infligen las unidades dentro del alcance durante un tiempo."
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc713d7f",
+   "• <indent=3%>Mejora el arma predeterminada</indent>\n• <indent=3%>Competente contra la mayoría de los objetivos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Barrido de garras</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "8e23468b",
+   "• <indent=3%>Añade un miembro a esta unidad</indent>\n• <indent=3%>Aumenta todo el daño infligido</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Bomba de azufre</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "edf78766",
+   "Blásteres de disformidad"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "8c02347b",
+   "Morteros de bilis"
+  ],
+  "upg_ork_listeningpost_name": [
+   "5765c7c8",
+   "Baliza de Disformidad I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "d401b843",
+   "Baliza de Disformidad II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "c607f37d",
+   "Baliza de Disformidad III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "992e5510",
+   "Combimortero de bilis"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "9443eda3",
+   "Conducto de disformidad"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "9443eda3",
+   "Conducto de disformidad"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "9443eda3",
+   "Conducto de disformidad"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "d6c6a7c6",
+   "Escupellamas de disformidad"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "Aumenta la salud máxima, la obtención de EXP y el daño infligido de la unidad incorporada."
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "d6c6a7c6",
+   "Escupellamas de disformidad"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "0a1a5d2c",
+   "Bláster de disformidad"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "55e2e4ca",
+   "• <indent=3%>Mejora el arma predeterminada</indent>\n• <indent=3%>Demoledor contra infantería</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Tormenta de ascuas</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "a09b6253",
+   "Escupellamas de disformidad doble"
+  ]
+ }
+}

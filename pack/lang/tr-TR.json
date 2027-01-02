@@ -1,0 +1,850 @@
+{
+ "_comment": "Translation into tr-TR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Chaos Daemons": "Kaos İblisleri",
+  "Bloodthirster": "Kanasusayan",
+  "Greater daemon of war.": "Savaşın büyük iblisi.",
+  "Herald of Slaanesh": "Slaanesh Habercisi",
+  "Leads the lesser daemons.": "Küçük iblislere önderlik eder.",
+  "Lord of Change": "Değişimin Efendisi",
+  "Greater daemon of sorcery.": "Büyücülüğün büyük iblisi.",
+  "Herald on Juggernaut": "Juggernautlu Haberci",
+  "Mounted herald.": "Binekli haberci.",
+  "Warp Favour": "Warp Lütfu",
+  "The gods watch the slaughter: every death your host deals or suffers earns their favour.": "Tanrılar katliamı izliyor: Ordunun yol açtığı veya uğradığı her ölüm onların lütfunu kazandırır.",
+  "Splitting Flesh": "Bölünen Et",
+  "Lost members return one by one over time, at no cost.": "Kaybedilen üyeler zamanla birer birer, bedelsiz olarak geri döner.",
+  "Hunger for Skulls": "Kafatası Açlığı",
+  "Deals more damage and cuts deeper into armour for a duration.": "Bir süreliğine daha fazla hasar verir ve zırhı daha derin keser.",
+  "Bloodreaper": "Kan Biçici",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Hunger for Skulls</b></indent>": "• <indent=3%>Bu birime bir üye ekler</indent>\n• <indent=3%>Verilen hasarı artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kafatası Açlığı</b></indent>",
+  "Iridescent Horror": "Yanardöner Dehşet",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Brimstone Bomb</b></indent>": "• <indent=3%>Bu birime bir üye ekler</indent>\n• <indent=3%>Verilen hasarı artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kükürt Bombası</b></indent>",
+  "Creeping Rot": "Sinsi Çürüme",
+  "Enemies nearby keep losing HP and Armour. Several units with it count once.": "Yakındaki düşmanlar sürekli can ve zırh kaybeder. Bu kabiliyete sahip birden fazla birim bir kez sayılır.",
+  "Fires of Spite": "Garez Ateşleri",
+  "Increases attack speed for a duration.": "Bir süreliğine saldırı hızını artırır.",
+  "Pounce": "Atılış",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "Hedef konuma sıçrar, engelleri görmezden gelir ve indiğinde hasar verir.",
+  "Stupefying Musk": "Uyuşturan Misk",
+  "Enemies in range move slower and deal less damage for a duration.": "Menzildeki düşmanlar bir süreliğine daha yavaş hareket eder ve daha az hasar verir.",
+  "Grind Souls": "Ruhları Öğüt",
+  "Crush target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "Hedef düşmanı ezer, bir üyesini öldürür ve hedef canlıysa can yeniler. Makinelere ise hasar verir.",
+  "Corroding Fog": "Aşındıran Sis",
+  "Enemies in range lose Armour and take more damage for a duration.": "Menzildeki düşmanlar bir süreliğine zırh kaybeder ve daha fazla hasar alır.",
+  "Wards of Blood": "Kan Tılsımları",
+  "Takes less damage for a duration.": "Bir süreliğine daha az hasar alır.",
+  "Call a pack of Flesh Hounds to the Commander's side.": "Komutan'ın yanına bir Et Tazısı sürüsü çağırır.",
+  "Descent of Wrath": "Gazap İnişi",
+  "Dive onto target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "Hedef konuma dalar, engelleri görmezden gelir ve indiğinde alan hasarı verir. Önce birimden ayrılır.",
+  "Blind Rage": "Kör Öfke",
+  "Deals far more damage for a duration. At first the Commander fights on his own and takes no orders.": "Bir süreliğine çok daha fazla hasar verir. Komutan başlangıçta kendi başına savaşır ve emir almaz.",
+  "Bolt of Change": "Değişim Oku",
+  "Hurl warp lightning at target location, dealing area damage.": "Hedef konuma alan hasarı veren bir Warp yıldırımı savurur.",
+  "Veil of Fate": "Kader Peçesi",
+  "Daemons nearby take less damage. Several of them count once.": "Yakındaki İblisler daha az hasar alır. Birden fazlası bir kez sayılır.",
+  "Loose the Hounds": "Tazıları Sal",
+  "Loose a Screamer": "Çığlıkçı Sal",
+  "Send a Screamer at target enemy. It bursts on contact, dealing area damage.": "Hedef düşmana bir Çığlıkçı yollar. Çığlıkçı temas ettiğinde patlar ve alan hasarı verir.",
+  "Cinder Storm": "Köz Fırtınası",
+  "Breathe a storm of cinders over target location, dealing area damage.": "Hedef konuma alan hasarı veren bir köz fırtınası üfler.",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Warp Favour</indent>": "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>\n• <indent=3%>Warp Lütfu doluyken bedelsizdir</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>Yakın dövüşte kullanışlıdır</indent>\n• <indent=3%>Hareket becerisi yüksektir</indent>\n• <indent=3%>Yakındaki düşmanları sersemletir</indent>",
+  "Explosive Daemons": "Patlayan İblisler",
+  "Daemon Sorcerer": "İblis Büyücü",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Tüm hedeflere karşı etkilidir</indent>\n• <indent=3%>Çığlıkçı yollar</indent>",
+  "Commander": "Komutan",
+  "All-Purpose Daemon Engine": "Çok Amaçlı İblis Makinesi",
+  "Anti-Armour Daemon Engine": "Anti Zırh İblis Makinesi",
+  "Increases repair speed for Nurglings.": "Nurglinglerin onarım hızını artırır.",
+  "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Yüksek dayanıklılığa sahip bir dövüşçüdür</indent>\n• <indent=3%>Tüm mesafelerde kullanışlıdır</indent>\n• <indent=3%>Düşmanın üzerine dalar</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Tüm hedeflere karşı etkilidir</indent>\n• <indent=3%>Yakındaki İblisleri kalkanla korur</indent>",
+  "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "İblis Savaş Hileleri, Warp Lütfu arttıkça açılır. Ordunun yol açtığı veya uğradığı her ölüm ve inşa edilen her Dehşet Gözü lütuf kazandırır.",
+  "Build Eyes of Terror. Every death in battle earns favour too": "Dehşet Gözü inşa et. Savaştaki her ölüm de lütuf kazandırır",
+  "Objective Available": "Hedef Mevcut",
+  "Blood Call": "Kan Çağrısı",
+  "Daemonic Hide": "İblis Derisi",
+  "$speaker_ork_battlevoice$The gods take notice!": "$speaker_ork_battlevoice$Tanrıların dikkatini çektik!",
+  "$speaker_ork_battlevoice$Our favour grows!": "$speaker_ork_battlevoice$Tanrıların lütfu artıyor!",
+  "$speaker_ork_battlevoice$The gods are pleased!": "$speaker_ork_battlevoice$Tanrılar hoşnut!",
+  "$speaker_beastboss$Nothing will stop us now!": "$speaker_beastboss$Artık bizi hiçbir şey durduramaz!",
+  "Super-Heavy Walker": "Süper Ağır Yürüyücü",
+  "Utility Infantry": "Hizmet Piyadesi",
+  "Hellblade and Warpflame": "Cehennem Kılıcı ve Warp Alevi",
+  "Blood Feast": "Kan Ziyafeti",
+  "Champions' Tithe": "Şampiyonların Haracı",
+  "No Escape": "Kaçış Yok",
+  "Brass Hide": "Tunç Deri",
+  "Great Hellblade": "Büyük Cehennem Kılıcı",
+  "Reaping Hellblade": "Biçen Cehennem Kılıcı",
+  "Shed in His Name": "Onun Adına Akıtılan Kan",
+  "Daunting Roar": "Yıldıran Kükreyiş",
+  "Grand Gate Tithe": "Ulu Geçit Haracı",
+  "Hellblade": "Cehennem Kılıcı",
+  "Rending Strike": "Parçalayan Darbe",
+  "Axe of Khorne": "Khorne'un Baltası",
+  "Seething Brimstone": "Kaynayan Kükürt",
+  "Willing Thralls": "Gönüllü Köleler",
+  "Call of the Warp": "Warp'ın Çağrısı",
+  "Summon Brimstone Horrors": "Kükürt Dehşetleri Çağır",
+  "Wide Swing": "Geniş Savuruş",
+  "Open Gate": "Açık Geçit",
+  "Locus of Excess": "Aşırılık Odağı",
+  "Brass Armour": "Tunç Zırh",
+  "Juggernaut Charge": "Juggernaut Hücumu",
+  "Hurling Blow": "Savuran Darbe",
+  "Beacon Anchors": "Fener Çapaları",
+  "Hellfire Breath": "Cehennem Ateşi Nefesi",
+  "Hastened Summoning": "Hızlandırılmış Çağırma",
+  "Swift Claim": "Süratli Sahiplenme",
+  "Gate Tithe": "Geçit Haracı",
+  "Pit Tithe": "Çukur Haracı",
+  "Molten Breath": "Erimiş Nefes",
+  "Sweeping Claws": "Savrulan Pençeler",
+  "Release Brimstones": "Kükürtleri Salıver",
+  "Brass Trample": "Tunç Çiğneyiş",
+  "Grand Summoning": "Ulu Çağırma",
+  "Rage of Khorne": "Khorne'un Öfkesi",
+  "Rite of the Scorpion": "Akrep Ritüeli",
+  "Blood Tithe": "Kan Haracı",
+  "Great Axe of Khorne": "Khorne'un Büyük Baltası",
+  "Claws and Warpflame": "Pençeler ve Warp Alevi",
+  "Engine Fury": "Makine Öfkesi",
+  "Gaze of Terror": "Dehşet Bakışı",
+  "Greater Summoning": "Büyük Çağırma",
+  "Summoning Beacon": "Çağırma Feneri",
+  "Beacon Wards": "Fener Tılsımları",
+  "Lord of Slaughter": "Katliam Efendisi",
+  "Cinder Breath": "Köz Nefesi",
+  "Fiend Revel": "İfrit Cümbüşü",
+  "Greater Beacon": "Büyük Fener",
+  "Grand Beacon": "Ulu Fener",
+  "Hardened Brimstone": "Sertleştirilmiş Kükürt",
+  "Gift of Nurgle": "Nurgle'ın Armağanı",
+  "Soul Mending": "Ruh Onarımı",
+  "Warp Hide I": "Warp Derisi I",
+  "Warp Hide II": "Warp Derisi II",
+  "Bound Stone": "Bağlanmış Taş",
+  "Daemon Engine Plating I": "İblis Makinesi Kaplaması I",
+  "Daemon Engine Plating II": "İblis Makinesi Kaplaması II",
+  "Blooded Legions": "Kanla Sınanmış Lejyonlar",
+  "Herald's Presence": "Habercinin Varlığı",
+  "Brimstone Bomb": "Kükürt Bombası",
+  "Flesh Hound Hunt": "Et Tazısı Avı",
+  "Warp Blaster": "Warp Patlar Tüfeği",
+  "Plague Breath": "Veba Nefesi",
+  "Unerring Wrath": "Şaşmaz Gazap",
+  "Chaos Cry": "Kaos Haykırışı",
+  "Swoop": "Pike",
+  "Greater Warpflame": "Büyük Warp Alevi",
+  "Great Skull Shot": "Büyük Kafatası Atışı",
+  "Blight Launchers": "Küf Atarlar",
+  "Daemonic Meteor": "İblis Göktaşı",
+  "Gift of Khorne": "Khorne'un Armağanı",
+  "Hell-Forged Armour I": "Cehennemde Dövülmüş Zırh I",
+  "Hell-Forged Armour II": "Cehennemde Dövülmüş Zırh II",
+  "Soul Tithe I": "Ruh Haracı I",
+  "Soul Tithe II": "Ruh Haracı II",
+  "Soul Tithe III": "Ruh Haracı III",
+  "Brimstone Tide": "Kükürt Dalgası",
+  "Lesser Daemon Fury I": "Küçük İblis Öfkesi I",
+  "Lesser Daemon Fury II": "Küçük İblis Öfkesi II",
+  "Warding Flames I": "Koruyan Alevler I",
+  "Warding Flames II": "Koruyan Alevler II",
+  "Brass Skin": "Tunç Ten",
+  "Self-Knitting Hulls": "Kendini Ören Gövdeler",
+  "Warp Bolt": "Warp Oku",
+  "Brimstone Spit": "Kükürt Tükürüğü",
+  "Flame Torrent": "Alev Seli",
+  "Skull Bombard": "Kafatası Bombardı",
+  "Brass Fangs": "Tunç Dişler",
+  "Nurgling Menders": "Nurgling Onarıcılar",
+  "Slaughterer Plating": "Kıyıcı Kaplaması",
+  "Fiercer Flames": "Daha Azgın Alevler",
+  "Rushing Legions": "Hücum Eden Lejyonlar",
+  "Rain of Warpfire": "Warp Ateşi Yağmuru",
+  "Bile Mortar": "Safra Havanı",
+  "Hellfire Lance": "Cehennem Ateşi Mızrağı",
+  "Scorpion Charge": "Akrep Hücumu",
+  "Bone Crusher": "Kemik Kıran",
+  "Unholy Vigour I": "Lanetli Dinçlik I",
+  "Unholy Vigour II": "Lanetli Dinçlik II",
+  "Obelisk Wrath I": "Dikilitaş Gazabı I",
+  "Obelisk Wrath II": "Dikilitaş Gazabı II",
+  "Alpha Flesh Hound": "Alfa Et Tazısı",
+  "Warpfire Brand": "Warp Ateşi Damgası",
+  "Iron Claws": "Demir Pençeler",
+  "Warp Conduit I": "Warp Kanalı I",
+  "Warp Conduit II": "Warp Kanalı II",
+  "Warp Conduit III": "Warp Kanalı III",
+  "Favour of the Gods": "Tanrıların Lütfu",
+  "Warp Conduit": "Warp Kanalı",
+  "Rending Claws I": "Parçalayan Pençeler I",
+  "Rending Claws II": "Parçalayan Pençeler II",
+  "Gathering Storm": "Toplanan Fırtına",
+  "Warp Tap I": "Warp Sondajı I",
+  "Warp Tap II": "Warp Sondajı II",
+  "Warp Tap III": "Warp Sondajı III",
+  "Warp Beacon": "Warp Feneri",
+  "Fiends": "İfritler",
+  "Target Dummy": "Hedef Mankeni",
+  "Daemon Gate": "İblis Geçidi",
+  "Blood Pit": "Kan Çukuru",
+  "Warp Arch": "Warp Kemeri",
+  "Garden Shrine": "Bahçe Mabedi",
+  "Screamer": "Çığlıkçı",
+  "Pink Horrors": "Pembe Dehşetler",
+  "Bloodletters": "Kandökenler",
+  "Blue Horrors": "Mavi Dehşetler",
+  "Brimstone Horrors": "Kükürt Dehşetler",
+  "Soul Grinder": "Ruh Öğüten",
+  "Blight Drones": "Küf Dronları",
+  "Brass Scorpion": "Tunç Akrep",
+  "Gift of Tzeentch": "Tzeentch'in Armağanı",
+  "Claw Obelisk": "Pençeli Dikilitaş",
+  "Nurglings": "Nurglingler",
+  "Furies": "Furialar",
+  "Flesh Hounds": "Et Tazıları",
+  "Blood Slaughterer": "Kan Kıyıcısı",
+  "Power Node": "Güç Nodu",
+  "Star Gateway": "Yıldız Kapısı",
+  "Plaguebearers": "Veba Taşıyanlar",
+  "Herald of Tzeentch": "Tzeentch Habercisi",
+  "Obelisk Rows": "Dikilitaş Sıraları",
+  "Ritual Circle": "Ritüel Çemberi",
+  "Lost Soul": "Kayıp Ruh",
+  "Daemonette Champion": "Dişi İblis Şampiyonu",
+  "Eye of Terror": "Dehşet Gözü",
+  "Obelisk Wall": "Dikilitaş Duvarı",
+  "Brass Gate": "Tunç Geçit",
+  "Warp Rift": "Warp Yarığı",
+  "Daemons of Chaos Undivided": "Bölünmemiş Kaos İblisleri",
+  "Beasts of Apocalypse": "Kıyamet Yaratıkları",
+  "Daemonic Scourge": "İblis Musibeti",
+  "Incursion of Shadows": "Gölgelerin Baskını",
+  "Daemons of Khorne": "Khorne İblisleri",
+  "Daemons of Nurgle": "Nurgle İblisleri",
+  "Daemons of Slaanesh": "Slaanesh İblisleri",
+  "Daemons of Tzeentch": "Tzeentch İblisleri",
+  "Nurgling": "Nurgling",
+  "Horror": "Dehşet",
+  "Iridescent": "Yanardöner",
+  "Bloodletter": "Kandöken",
+  "Daemonette": "Dişi İblis",
+  "Fury": "Furia",
+  "Plaguebearer": "Veba Taşıyan",
+  "Blue Horror": "Mavi Dehşet",
+  "Flesh Hound": "Et Tazısı",
+  "Fiend": "İfrit",
+  "Brimstone": "Kükürt",
+  "Tzeentch Herald": "Tzeentch Habercisi",
+  "Blight Drone": "Küf Dronu",
+  "Slaughterer": "Kıyıcı",
+  "Herald": "Haberci",
+  "Changer": "Değiştiren",
+  "Juggernaut": "Juggernaut",
+  "Alpha Hound": "Alfa Tazı",
+  "Headquarters": "Karargâh",
+  "Lesser Portal": "Küçük Portal",
+  "Doom Pit": "Kıyamet Çukuru",
+  "Warpgate": "Warp Geçidi",
+  "Circle": "Çember",
+  "Gateway": "Yıldız Kapısı",
+  "Icon": "İkon",
+  "Listening Post": "Dinleme Karakolu",
+  "Turret": "Taret",
+  "Eye": "Göz",
+  "Obelisks": "Dikilitaşlar",
+  "Cover": "Siper"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "a6eb4619",
+   "• <indent=3%>İnşa edilince Warp Lütfunu artırır</indent>\n• <indent=3%>Warp Alevi Püskürtücü kullanır</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "99dd2de4",
+   "Dehşet Gözü"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "82f7167e",
+   "Dikilitaş Duvarı"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "a8f79fea",
+   "Tunç Akrep"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "a07fc1cf",
+   "Warp Yarığı"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "625e1830",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>Warp Alevi Püskürtücü kullanır</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "5765c7c8",
+   "Warp Feneri I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "3ed20654",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>Safra Havanı kullanır</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "d401b843",
+   "Warp Feneri II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "93c156da",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>Kafatası Bombardı kullanır</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "c607f37d",
+   "Warp Feneri III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "be945acc",
+   "Pençeli Dikilitaş"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "9443eda3",
+   "Warp Kanalı"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "7d6609ab",
+   "• <indent=3%>Piyadeleri üretir</indent>\n• <indent=3%>Araştırma sağlar</indent>\n• <indent=3%>Warp Alevi Püskürtücü kullanır</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "0559543f",
+   "İblis Geçidi"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "1a16f1c7",
+   "• <indent=3%>Et Tazıları ve İfritler üretir</indent>\n• <indent=3%>Araştırma sağlar</indent>\n• <indent=3%>Warp Alevi Püskürtücü kullanır</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b62ff09e",
+   "Kan Çukuru"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "27fc0d41",
+   "• <indent=3%>Araçları üretir</indent>\n• <indent=3%>Araştırma sağlar</indent>\n• <indent=3%>Warp Alevi Püskürtücü kullanır</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "a4c60a6a",
+   "Warp Kemeri"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "aa851f11",
+   "• <indent=3%>Kükürt Dehşetler konuşlandırır</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n• <indent=3%>Uzun dolum süresine sahiptir</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "f91d2cc8",
+   "Dikilitaş Sıraları"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "b7aeb18a",
+   "• <indent=3%>Araştırma sağlar</indent>\n• <indent=3%>Warp Alevi Püskürtücü kullanır</indent>\n• <indent=3%>Warp Patlar Tüfeği kullanır</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "23fb2e1c",
+   "Ritüel Çemberi"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "098c49ca",
+   "Warp Lütfu Kazancı"
+  ],
+  "graph_y_label_income_waaagh": [
+   "ed7ece38",
+   "Warp Lütfu Kazanıldı"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "098c49ca",
+   "Warp Lütfu Kazancı"
+  ],
+  "rec_ork_build_banner": [
+   "3b578dc0",
+   "Warp Lütfu Yetersiz"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "7e23d666",
+   "Aynı anda daha çok birim üretmek için daha fazla İblis Geçidi inşa et"
+  ],
+  "rec_ork_build_more_production2": [
+   "ae9ff695",
+   "Et Tazılarını Daha Hızlı Üret"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "87a512e5",
+   "Aynı anda daha çok birim üretmek için daha fazla Kan Çukuru inşa et"
+  ],
+  "rec_ork_build_production1": [
+   "ab94688c",
+   "İblis Geçidi İnşa Et"
+  ],
+  "rec_ork_build_production2": [
+   "37029879",
+   "Kan Çukuru İnşa Et"
+  ],
+  "rec_ork_build_production2_plain": [
+   "90868561",
+   "Et Tazıları ve İfritler üretmek için inşa et"
+  ],
+  "rec_ork_build_production3": [
+   "82a89bae",
+   "Warp Kemeri İnşa Et"
+  ],
+  "rec_ork_build_workshop": [
+   "125ccd75",
+   "Ritüel Çemberi İnşa Et"
+  ],
+  "rec_ork_research_production1": [
+   "bf4a8113",
+   "Araştırma Mevcut: İblis Geçidi"
+  ],
+  "rec_ork_research_production2": [
+   "6092a2aa",
+   "Araştırma Mevcut: Kan Çukuru"
+  ],
+  "rec_ork_research_production3": [
+   "bdaa1462",
+   "Araştırma Mevcut: Warp Kemeri"
+  ],
+  "rec_ork_research_workshop": [
+   "f41158ee",
+   "Araştırma Mevcut: Ritüel Çemberi"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "ff256e8a",
+   "Şu birimlerin Zırh Delmesini artırır:\n• <indent=3%>Et Tazıları</indent>\n• <indent=3%>İfritler</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "ba80993e",
+   "Tüm İblis piyadelerinin Zırhını artırır.\n\nAşağıdakiler için geçersizdir:\n• <indent=3%>İfritler</indent>\n• <indent=3%>Veba Taşıyanlar</indent>\n• <indent=3%>Küf Dronları</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "0795311c",
+   "Düşmanlara hasar verirken Warp Lütfu kazancını artırır."
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "d946aff5",
+   "Daha Büyük Warp Lütfu"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "3b4a148c",
+   "Şu birimlerin zırhını artırır:\n• <indent=3%>Kandökenler</indent>\n• <indent=3%>Furialar</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "5666ad4c",
+   "Tüm yapıların üretim maliyetleri azalır.\n\nAşağıdakiler için geçersizdir:\n• <indent=3%>Tunç Akrep</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "aeee916a",
+   "Şu birimlerin üretim süresini azaltır:\n• <indent=3%>Kandökenler</indent>\n• <indent=3%>Pembe Dehşetler</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "74acb62c",
+   "Şu birimlerin onarım hızını artırır:\n• <indent=3%>Nurglingler</indent>\n• <indent=3%>Kayıp Ruhlar</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "d7726cc1",
+   "Kan Kıyıcılarının maksimum canını artırır."
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "0d697344",
+   "Şu birimlerin zırhını artırır:\n• <indent=3%>Küf Dronları</indent>\n• <indent=3%>Ruh Öğüten</indent>\n• <indent=3%>Kan Kıyıcısı</indent>\n• <indent=3%>Tunç Akrep</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "7eded930",
+   "İblis Geçitlerinde üretilen birimlerin üretim süresini kısaltır."
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "dda3fb7d",
+   "Şu birimlerin verdiği tüm hasarı artırır:\n• <indent=3%>Pembe Dehşetler</indent>\n• <indent=3%>Mavi Dehşetler</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "9dad7a6e",
+   "İfritlerin ele geçirme hızını artırır."
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "52ae8239",
+   "Şu birimlerin üretim maliyetlerini azaltır:\n• <indent=3%>Mavi Dehşetler</indent>\n• <indent=3%>Veba Taşıyanlar</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "cc2c2ffd",
+   "Kan Çukurlarında üretilen birimlerin üretim maliyetlerini azaltır."
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "447a8716",
+   "Şu birimler üretildiğinde 1. seviye Kıdemle başlar:\n• <indent=3%>Kandökenler</indent>\n• <indent=3%>Pembe Dehşetler</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "fd478eca",
+   "Şu birimlerin araçlardan aldığı hasarı azaltır:\n• <indent=3%>Et Tazıları</indent>\n• <indent=3%>İfritler</indent>\n• <indent=3%>Kükürt Dehşetler</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>Düşmanların verdiği tüm hasarı bir süreliğine azaltır</indent>\n• <indent=3%>Menzildeki düşmanlarda işe yarar</indent>\n• <indent=3%>Menzildeki düşmanları öldürmek, bu kabiliyetin bekleme süresini azaltır</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "3717bd8d",
+   "Komutan'ın yakınına 2 Kükürt Dehşet sürüsü konuşlandırır."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "67dfa3f9",
+   "Juggernaut hedef birimi çiğner, hasar verir ve hedef biyolojikse can yeniler."
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır."
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "1c9815dd",
+   "Komutan'ın yakınına bir Kükürt Dehşet sürüsü konuşlandırır."
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "fd478eca",
+   "Şu birimlerin araçlardan aldığı hasarı azaltır:\n• <indent=3%>Et Tazıları</indent>\n• <indent=3%>İfritler</indent>\n• <indent=3%>Kükürt Dehşetler</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "685aba18",
+   "Savrulan Pençeler"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır."
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "4438b845",
+   "Kükürt Bombası"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "Bağlı birimin maksimum canını, tecrübe kazancını ve verdiği hasarı artırır."
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "Bağlı birimin maksimum canını, tecrübe kazancını ve verdiği hasarı artırır."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "913b4d00",
+   "Hedef konuma savurduğu darbeyle alan hasarı verir."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "913b4d00",
+   "Hedef konuma savurduğu darbeyle alan hasarı verir."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "cfb7a71f",
+   "Köz Fırtınası"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "cfb7a71f",
+   "Köz Fırtınası"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "baa5e60c",
+   "• <indent=3%>Hedef konuma alan hasarı veren yanan bir göktaşı düşürür</indent>\n• <indent=3%>Rastgele İblis birimleri konuşlandırma olasılığı vardır</indent>\n• <indent=3%>Bu şekilde konuşlandırılan birimler öldürüldüğünde geri kazandırılmaz</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "12acd2a7",
+   "Warp Lütfu yetersiz"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "33781c6d",
+   "İblis Savaş Hileleri"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "d7f418ae",
+   "Hedef konuma kontrol edilemeyen çok sayıda Kükürt Dehşet konuşlandır."
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "921e3bf8",
+   "Kükürt Dehşet Hücumu"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "e1406664",
+   "Hedef konuma alan hasarı veren yanan bir göktaşı düşür ve rastgele İblis birimleri konuşlandır."
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "418da47e",
+   "• <indent=3%>Tüm birimlerin ve yapıların saldırı hızını ve verdiği hasarı bir süreliğine artırır</indent>\n• <indent=3%>Dehşet Gözleri yakınındayken bu etki daha da artar</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "ef54f4c4",
+   "Warp Lütfunu Serbest Bırak"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "0f218e9f",
+   "Hedef konuma bir Et Tazısı birimi konuşlandır."
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "c71c12d3",
+   "Hedef konuma bir İfrit birimi konuşlandır."
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "30131ce7",
+   "Alfa Et Tazısı"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "6ddce010",
+   "Juggernautlu Haberci"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "6ddce010",
+   "Juggernautlu Haberci"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "6ddce010",
+   "Juggernautlu Haberci"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "6ddce010",
+   "Juggernautlu Haberci"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "6ddce010",
+   "Juggernautlu Haberci"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "4ac077c2",
+   "Haberci"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "64999b7c",
+   "Et Tazıları"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "c88a5c7f",
+   "Kükürt Dehşetler"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "eb73ed13",
+   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>\n• <indent=3%>Warp Lütfu maksimumdayken bedelsizdir</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "706a619b",
+   "Kandökenler"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "2fc1ad53",
+   "Ruh Öğüten"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "2fc1ad53",
+   "Ruh Öğüten"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "2fc1ad53",
+   "Ruh Öğüten"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "2fc1ad53",
+   "Ruh Öğüten"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "2fc1ad53",
+   "Ruh Öğüten"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "dd8a0e68",
+   "Küf Dronları"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "1f97bb40",
+   "Mavi Dehşetler"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "a8f79fea",
+   "Tunç Akrep"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "fc95772d",
+   "Nurglingler"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "fc95772d",
+   "Nurglingler"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "e1e9dd6a",
+   "Kan Kıyıcısı"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "e1e9dd6a",
+   "Kan Kıyıcısı"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "e1e9dd6a",
+   "Kan Kıyıcısı"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "0d9bb412",
+   "Veba Taşıyanlar"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "f1622b37",
+   "Kayıp Ruh"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "eb73ed13",
+   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>\n• <indent=3%>Warp Lütfu maksimumdayken bedelsizdir</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "5b6cad7d",
+   "Pembe Dehşetler"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "53cdc133",
+   "İfritler"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "b01ec3da",
+   "Furialar"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "2e5f682e",
+   "İblis Cesedi"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "0a37b32f",
+   "Kanasusayan"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "0a37b32f",
+   "Kanasusayan"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "0a37b32f",
+   "Kanasusayan"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "0a37b32f",
+   "Kanasusayan"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "1d7e0d2e",
+   "Tzeentch Habercisi"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "75a1a632",
+   "Değişimin Efendisi"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır."
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "3717bd8d",
+   "Komutan'ın yakınına 2 Kükürt Dehşet sürüsü konuşlandırır."
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "fd478eca",
+   "Şu birimlerin araçlardan aldığı hasarı azaltır:\n• <indent=3%>Et Tazıları</indent>\n• <indent=3%>İfritler</indent>\n• <indent=3%>Kükürt Dehşetler</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>Düşmanların verdiği tüm hasarı bir süreliğine azaltır</indent>\n• <indent=3%>Menzildeki düşmanlarda işe yarar</indent>\n• <indent=3%>Menzildeki düşmanları öldürmek, bu kabiliyetin bekleme süresini azaltır</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır."
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "3717bd8d",
+   "Komutan'ın yakınına 2 Kükürt Dehşet sürüsü konuşlandırır."
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "67dfa3f9",
+   "Juggernaut hedef birimi çiğner, hasar verir ve hedef biyolojikse can yeniler."
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "1c9815dd",
+   "Komutan'ın yakınına bir Kükürt Dehşet sürüsü konuşlandırır."
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "fd478eca",
+   "Şu birimlerin araçlardan aldığı hasarı azaltır:\n• <indent=3%>Et Tazıları</indent>\n• <indent=3%>İfritler</indent>\n• <indent=3%>Kükürt Dehşetler</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır."
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc713d7f",
+   "• <indent=3%>Varsayılan silahı güçlendirir</indent>\n• <indent=3%>Çoğu hedefe karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Savrulan Pençeler</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "8e23468b",
+   "• <indent=3%>Bu birime bir üye ekler</indent>\n• <indent=3%>Verilen hasarı artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kükürt Bombası</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "edf78766",
+   "Warp Patlar Tüfekleri"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "8c02347b",
+   "Safra Havanları"
+  ],
+  "upg_ork_listeningpost_name": [
+   "5765c7c8",
+   "Warp Feneri I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "d401b843",
+   "Warp Feneri II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "c607f37d",
+   "Warp Feneri III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "992e5510",
+   "Kombi Safra Havanı"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "9443eda3",
+   "Warp Kanalı"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "9443eda3",
+   "Warp Kanalı"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "9443eda3",
+   "Warp Kanalı"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "d6c6a7c6",
+   "Warp Alevi Püskürtücü"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "Bağlı birimin maksimum canını, tecrübe kazancını ve verdiği hasarı artırır."
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "d6c6a7c6",
+   "Warp Alevi Püskürtücü"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "0a1a5d2c",
+   "Warp Patlar Tüfeği"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "55e2e4ca",
+   "• <indent=3%>Varsayılan silahı güçlendirir</indent>\n• <indent=3%>Piyadelere karşı son derece etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Köz Fırtınası</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "a09b6253",
+   "İkiz Warp Alevi Püskürtücü"
+  ]
+ }
+}

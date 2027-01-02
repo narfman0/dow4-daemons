@@ -1,0 +1,850 @@
+{
+ "_comment": "Translation into zh-TW, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Chaos Daemons": "混沌惡魔",
+  "Bloodthirster": "嗜血狂魔",
+  "Greater daemon of war.": "戰爭的大惡魔。",
+  "Herald of Slaanesh": "色孽使者",
+  "Leads the lesser daemons.": "率領次級惡魔。",
+  "Lord of Change": "萬變魔君",
+  "Greater daemon of sorcery.": "巫術的大惡魔。",
+  "Herald on Juggernaut": "鮮血巨獸使者",
+  "Mounted herald.": "騎乘巨獸的使者。",
+  "Warp Favour": "亞空間恩寵",
+  "The gods watch the slaughter: every death your host deals or suffers earns their favour.": "諸神注視著這場屠殺：你的大軍造成或承受的每次死亡，都能贏得祂們的恩寵。",
+  "Splitting Flesh": "分裂之軀",
+  "Lost members return one by one over time, at no cost.": "失去的成員會隨時間逐一回歸，無需費用。",
+  "Hunger for Skulls": "渴求顱骨",
+  "Deals more damage and cuts deeper into armour for a duration.": "一段時間內提升造成的傷害與穿甲。",
+  "Bloodreaper": "鮮血收割者",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Hunger for Skulls</b></indent>": "• <indent=3%>在此單位中再增加一個成員</indent>\n• <indent=3%>提升所有造成的傷害</indent>\n\n賦予能力：\n• <indent=3%><b>渴求顱骨</b></indent>",
+  "Iridescent Horror": "虹彩懼妖",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Brimstone Bomb</b></indent>": "• <indent=3%>在此單位中再增加一個成員</indent>\n• <indent=3%>提升所有造成的傷害</indent>\n\n賦予能力：\n• <indent=3%><b>硫磺炸彈</b></indent>",
+  "Creeping Rot": "蔓延腐朽",
+  "Enemies nearby keep losing HP and Armour. Several units with it count once.": "附近的敵人會持續失去生命值與護甲。多個單位擁有此效果時僅計算一次。",
+  "Fires of Spite": "怨恨之火",
+  "Increases attack speed for a duration.": "一段時間內提升攻擊速度。",
+  "Pounce": "猛撲",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "躍向目標位置，無視障礙物，並在落地時造成傷害。",
+  "Stupefying Musk": "迷醉麝香",
+  "Enemies in range move slower and deal less damage for a duration.": "一段時間內，範圍內的敵人移動速度減慢，造成的傷害降低。",
+  "Grind Souls": "碾磨靈魂",
+  "Crush target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "碾壓目標敵人，擊殺一個成員，若目標為活物則補充生命值。對機械則改為造成傷害。",
+  "Corroding Fog": "腐蝕迷霧",
+  "Enemies in range lose Armour and take more damage for a duration.": "一段時間內，範圍內的敵人會失去護甲，且受到的傷害提升。",
+  "Wards of Blood": "鮮血結界",
+  "Takes less damage for a duration.": "一段時間內降低受到的傷害。",
+  "Call a pack of Flesh Hounds to the Commander's side.": "召喚一群血肉獵犬至指揮官身旁。",
+  "Descent of Wrath": "憤怒降臨",
+  "Dive onto target location, ignoring obstacles and dealing area damage on landing. Detaches unit first.": "俯衝至目標位置，無視障礙物，並在落地時造成範圍傷害。會先與單位分離。",
+  "Blind Rage": "盲目狂怒",
+  "Deals far more damage for a duration. At first the Commander fights on his own and takes no orders.": "一段時間內大幅提升造成的傷害。起初指揮官會自行戰鬥，不聽從命令。",
+  "Bolt of Change": "變化魔彈",
+  "Hurl warp lightning at target location, dealing area damage.": "朝目標位置投射亞空間閃電，造成範圍傷害。",
+  "Veil of Fate": "命運面紗",
+  "Daemons nearby take less damage. Several of them count once.": "降低附近惡魔受到的傷害。多個單位僅計算一次。",
+  "Loose the Hounds": "放出獵犬",
+  "Loose a Screamer": "放出尖嘯者",
+  "Send a Screamer at target enemy. It bursts on contact, dealing area damage.": "派出尖嘯者攻擊目標敵人。接觸時會爆炸，造成範圍傷害。",
+  "Cinder Storm": "餘燼風暴",
+  "Breathe a storm of cinders over target location, dealing area damage.": "朝目標位置噴吐餘燼風暴，造成範圍傷害。",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Warp Favour</indent>": "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>耐力低</indent>\n• <indent=3%>亞空間恩寵爆滿時免費</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>近戰效果佳</indent>\n• <indent=3%>機動性高</indent>\n• <indent=3%>使附近敵人暈眩</indent>",
+  "Explosive Daemons": "爆炸惡魔",
+  "Daemon Sorcerer": "惡魔巫師",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>遠程效果佳</indent>\n• <indent=3%>對所有目標效果佳</indent>\n• <indent=3%>可派出尖嘯者</indent>",
+  "Commander": "指揮官",
+  "All-Purpose Daemon Engine": "多功能惡魔引擎",
+  "Anti-Armour Daemon Engine": "對裝甲惡魔引擎",
+  "Increases repair speed for Nurglings.": "提升納垢靈的維修速度。",
+  "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>高耐力肉搏者</indent>\n• <indent=3%>遠近程效果皆佳</indent>\n• <indent=3%>可俯衝攻擊敵人</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>遠程效果佳</indent>\n• <indent=3%>對所有目標效果佳</indent>\n• <indent=3%>為附近惡魔提供護盾</indent>",
+  "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "惡魔策略會隨亞空間恩寵增加而解鎖。你的大軍造成或承受的每次死亡都能獲得恩寵，建造恐懼之眼亦然。",
+  "Build Eyes of Terror. Every death in battle earns favour too": "建造恐懼之眼。戰鬥中的每次死亡也能獲得恩寵",
+  "Objective Available": "目標出現",
+  "Blood Call": "鮮血召喚",
+  "Daemonic Hide": "惡魔外皮",
+  "$speaker_ork_battlevoice$The gods take notice!": "$speaker_ork_battlevoice$諸神正在注視！",
+  "$speaker_ork_battlevoice$Our favour grows!": "$speaker_ork_battlevoice$我們的恩寵日益增長！",
+  "$speaker_ork_battlevoice$The gods are pleased!": "$speaker_ork_battlevoice$諸神深感欣悅！",
+  "$speaker_beastboss$Nothing will stop us now!": "$speaker_beastboss$現在誰也擋不住我們！",
+  "Super-Heavy Walker": "超重型行者",
+  "Utility Infantry": "輔助步兵",
+  "Hellblade and Warpflame": "地獄之刃與亞空間烈焰",
+  "Blood Feast": "鮮血盛宴",
+  "Champions' Tithe": "冠軍貢賦",
+  "No Escape": "無處可逃",
+  "Brass Hide": "黃銅外皮",
+  "Great Hellblade": "地獄巨刃",
+  "Reaping Hellblade": "收割地獄之刃",
+  "Shed in His Name": "以祂之名濺血",
+  "Daunting Roar": "懾人咆哮",
+  "Grand Gate Tithe": "宏偉之門貢賦",
+  "Hellblade": "地獄之刃",
+  "Rending Strike": "撕裂打擊",
+  "Axe of Khorne": "恐虐之斧",
+  "Seething Brimstone": "沸騰硫磺",
+  "Willing Thralls": "自願奴僕",
+  "Call of the Warp": "亞空間召喚",
+  "Summon Brimstone Horrors": "召喚硫磺懼妖",
+  "Wide Swing": "大幅揮擊",
+  "Open Gate": "敞開之門",
+  "Locus of Excess": "放縱樞紐",
+  "Brass Armour": "黃銅護甲",
+  "Juggernaut Charge": "鮮血巨獸衝鋒",
+  "Hurling Blow": "震飛重擊",
+  "Beacon Anchors": "信標之錨",
+  "Hellfire Breath": "地獄火吐息",
+  "Hastened Summoning": "加速召喚",
+  "Swift Claim": "迅捷佔據",
+  "Gate Tithe": "惡魔之門貢賦",
+  "Pit Tithe": "鮮血坑貢賦",
+  "Molten Breath": "熔岩吐息",
+  "Sweeping Claws": "橫掃之爪",
+  "Release Brimstones": "釋放硫磺懼妖",
+  "Brass Trample": "黃銅踐踏",
+  "Grand Summoning": "宏偉召喚",
+  "Rage of Khorne": "恐虐之怒",
+  "Rite of the Scorpion": "巨蠍儀式",
+  "Blood Tithe": "鮮血貢賦",
+  "Great Axe of Khorne": "恐虐巨斧",
+  "Claws and Warpflame": "利爪與亞空間烈焰",
+  "Engine Fury": "引擎之怒",
+  "Gaze of Terror": "恐懼凝視",
+  "Greater Summoning": "強化召喚",
+  "Summoning Beacon": "召喚信標",
+  "Beacon Wards": "信標結界",
+  "Lord of Slaughter": "屠殺領主",
+  "Cinder Breath": "餘燼吐息",
+  "Fiend Revel": "邪獸狂歡",
+  "Greater Beacon": "大型信標",
+  "Grand Beacon": "宏偉信標",
+  "Hardened Brimstone": "強化硫磺懼妖",
+  "Gift of Nurgle": "納垢之賜",
+  "Soul Mending": "靈魂癒合",
+  "Warp Hide I": "亞空間外皮 I",
+  "Warp Hide II": "亞空間外皮 II",
+  "Bound Stone": "束縛之石",
+  "Daemon Engine Plating I": "惡魔引擎裝甲 I",
+  "Daemon Engine Plating II": "惡魔引擎裝甲 II",
+  "Blooded Legions": "染血軍團",
+  "Herald's Presence": "使者威儀",
+  "Brimstone Bomb": "硫磺炸彈",
+  "Flesh Hound Hunt": "血肉獵犬狩獵",
+  "Warp Blaster": "亞空間爆槍",
+  "Plague Breath": "瘟疫吐息",
+  "Unerring Wrath": "必中之怒",
+  "Chaos Cry": "混沌呼號",
+  "Swoop": "飛撲",
+  "Greater Warpflame": "強化亞空間烈焰",
+  "Great Skull Shot": "巨型顱骨彈",
+  "Blight Launchers": "疫病發射器",
+  "Daemonic Meteor": "惡魔隕石",
+  "Gift of Khorne": "恐虐之賜",
+  "Hell-Forged Armour I": "地獄鍛造護甲 I",
+  "Hell-Forged Armour II": "地獄鍛造護甲 II",
+  "Soul Tithe I": "靈魂貢賦 I",
+  "Soul Tithe II": "靈魂貢賦 II",
+  "Soul Tithe III": "靈魂貢賦 III",
+  "Brimstone Tide": "硫磺懼妖狂潮",
+  "Lesser Daemon Fury I": "次級惡魔之怒 I",
+  "Lesser Daemon Fury II": "次級惡魔之怒 II",
+  "Warding Flames I": "守護之焰 I",
+  "Warding Flames II": "守護之焰 II",
+  "Brass Skin": "黃銅肌膚",
+  "Self-Knitting Hulls": "自癒車體",
+  "Warp Bolt": "亞空間魔彈",
+  "Brimstone Spit": "硫磺噴吐",
+  "Flame Torrent": "烈焰洪流",
+  "Skull Bombard": "顱骨臼砲",
+  "Brass Fangs": "黃銅利牙",
+  "Nurgling Menders": "納垢靈修補匠",
+  "Slaughterer Plating": "屠殺者裝甲",
+  "Fiercer Flames": "猛烈火焰",
+  "Rushing Legions": "疾行軍團",
+  "Rain of Warpfire": "亞空間火焰之雨",
+  "Bile Mortar": "膽汁迫擊砲",
+  "Hellfire Lance": "地獄火光矛",
+  "Scorpion Charge": "巨蠍衝鋒",
+  "Bone Crusher": "碎骨者",
+  "Unholy Vigour I": "邪惡活力 I",
+  "Unholy Vigour II": "邪惡活力 II",
+  "Obelisk Wrath I": "方尖碑之怒 I",
+  "Obelisk Wrath II": "方尖碑之怒 II",
+  "Alpha Flesh Hound": "血肉獵犬首領",
+  "Warpfire Brand": "亞空間火焰烙印",
+  "Iron Claws": "鋼鐵之爪",
+  "Warp Conduit I": "亞空間導管 I",
+  "Warp Conduit II": "亞空間導管 II",
+  "Warp Conduit III": "亞空間導管 III",
+  "Favour of the Gods": "諸神恩寵",
+  "Warp Conduit": "亞空間導管",
+  "Rending Claws I": "撕裂之爪 I",
+  "Rending Claws II": "撕裂之爪 II",
+  "Gathering Storm": "風暴匯聚",
+  "Warp Tap I": "亞空間汲取 I",
+  "Warp Tap II": "亞空間汲取 II",
+  "Warp Tap III": "亞空間汲取 III",
+  "Warp Beacon": "亞空間信標",
+  "Fiends": "邪獸",
+  "Target Dummy": "目標假人",
+  "Daemon Gate": "惡魔之門",
+  "Blood Pit": "鮮血坑",
+  "Warp Arch": "亞空間拱門",
+  "Garden Shrine": "花園神龕",
+  "Screamer": "尖嘯者",
+  "Pink Horrors": "粉紅懼妖",
+  "Bloodletters": "放血鬼",
+  "Blue Horrors": "藍色懼妖",
+  "Brimstone Horrors": "硫磺懼妖",
+  "Soul Grinder": "碾魂者",
+  "Blight Drones": "疫病無人機",
+  "Brass Scorpion": "黃銅巨蠍",
+  "Gift of Tzeentch": "奸奇之賜",
+  "Claw Obelisk": "利爪方尖碑",
+  "Nurglings": "納垢靈",
+  "Furies": "怒妖",
+  "Flesh Hounds": "血肉獵犬",
+  "Blood Slaughterer": "鮮血屠殺者",
+  "Power Node": "電力節點",
+  "Star Gateway": "群星門戶",
+  "Plaguebearers": "攜疫者",
+  "Herald of Tzeentch": "奸奇使者",
+  "Obelisk Rows": "方尖碑列",
+  "Ritual Circle": "儀式法陣",
+  "Lost Soul": "迷失靈魂",
+  "Daemonette Champion": "色孽魔女冠軍",
+  "Eye of Terror": "恐懼之眼",
+  "Obelisk Wall": "方尖碑牆",
+  "Brass Gate": "黃銅大門",
+  "Warp Rift": "亞空間裂隙",
+  "Daemons of Chaos Undivided": "無分混沌惡魔",
+  "Beasts of Apocalypse": "天啟之獸",
+  "Daemonic Scourge": "惡魔天災",
+  "Incursion of Shadows": "暗影入侵",
+  "Daemons of Khorne": "恐虐惡魔",
+  "Daemons of Nurgle": "納垢惡魔",
+  "Daemons of Slaanesh": "色孽惡魔",
+  "Daemons of Tzeentch": "奸奇惡魔",
+  "Nurgling": "納垢靈",
+  "Horror": "懼妖",
+  "Iridescent": "虹彩懼妖",
+  "Bloodletter": "放血鬼",
+  "Daemonette": "色孽魔女",
+  "Fury": "怒妖",
+  "Plaguebearer": "攜疫者",
+  "Blue Horror": "藍色懼妖",
+  "Flesh Hound": "血肉獵犬",
+  "Fiend": "邪獸",
+  "Brimstone": "硫磺懼妖",
+  "Tzeentch Herald": "奸奇使者",
+  "Blight Drone": "疫病無人機",
+  "Slaughterer": "鮮血屠殺者",
+  "Herald": "使者",
+  "Changer": "萬變魔君",
+  "Juggernaut": "鮮血巨獸",
+  "Alpha Hound": "獵犬首領",
+  "Headquarters": "總部",
+  "Lesser Portal": "小型傳送門",
+  "Doom Pit": "末日坑",
+  "Warpgate": "亞空間之門",
+  "Circle": "法陣",
+  "Gateway": "門戶",
+  "Icon": "聖像",
+  "Listening Post": "監聽站",
+  "Turret": "砲塔",
+  "Eye": "恐懼之眼",
+  "Obelisks": "方尖碑",
+  "Cover": "掩體"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "a6eb4619",
+   "• <indent=3%>建造完畢時增加亞空間恩寵</indent>\n• <indent=3%>裝備亞空間烈焰噴射器</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "99dd2de4",
+   "恐懼之眼"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "82f7167e",
+   "方尖碑牆"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "a8f79fea",
+   "黃銅巨蠍"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "a07fc1cf",
+   "亞空間裂隙"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "625e1830",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>裝備亞空間烈焰噴射器</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "5765c7c8",
+   "亞空間信標 I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "3ed20654",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>裝備膽汁迫擊砲</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "d401b843",
+   "亞空間信標 II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "93c156da",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>裝備顱骨臼砲</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "c607f37d",
+   "亞空間信標 III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "be945acc",
+   "利爪方尖碑"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "9443eda3",
+   "亞空間導管"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "7d6609ab",
+   "• <indent=3%>生產步兵</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>裝備亞空間烈焰噴射器</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "0559543f",
+   "惡魔之門"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "1a16f1c7",
+   "• <indent=3%>生產血肉獵犬與邪獸</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>裝備亞空間烈焰噴射器</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b62ff09e",
+   "鮮血坑"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "27fc0d41",
+   "• <indent=3%>生產載具</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>裝備亞空間烈焰噴射器</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "a4c60a6a",
+   "亞空間拱門"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "aa851f11",
+   "• <indent=3%>部署硫磺懼妖</indent>\n• <indent=3%>對載具效果佳</indent>\n• <indent=3%>充能時間長</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "f91d2cc8",
+   "方尖碑列"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "b7aeb18a",
+   "• <indent=3%>提供研究</indent>\n• <indent=3%>裝備亞空間烈焰噴射器</indent>\n• <indent=3%>裝備亞空間爆槍</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "23fb2e1c",
+   "儀式法陣"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "098c49ca",
+   "亞空間恩寵獲得量"
+  ],
+  "graph_y_label_income_waaagh": [
+   "ed7ece38",
+   "已獲得亞空間恩寵"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "098c49ca",
+   "亞空間恩寵獲得量"
+  ],
+  "rec_ork_build_banner": [
+   "3b578dc0",
+   "亞空間恩寵不足"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "7e23d666",
+   "建造更多惡魔之門，可同時生產多個單位"
+  ],
+  "rec_ork_build_more_production2": [
+   "ae9ff695",
+   "血肉獵犬生產速度加快"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "87a512e5",
+   "建造更多鮮血坑，可同時生產多個單位"
+  ],
+  "rec_ork_build_production1": [
+   "ab94688c",
+   "建造惡魔之門"
+  ],
+  "rec_ork_build_production2": [
+   "37029879",
+   "建造鮮血坑"
+  ],
+  "rec_ork_build_production2_plain": [
+   "90868561",
+   "建造以生產血肉獵犬與邪獸"
+  ],
+  "rec_ork_build_production3": [
+   "82a89bae",
+   "建造亞空間拱門"
+  ],
+  "rec_ork_build_workshop": [
+   "125ccd75",
+   "建造儀式法陣"
+  ],
+  "rec_ork_research_production1": [
+   "bf4a8113",
+   "可進行研究：惡魔之門"
+  ],
+  "rec_ork_research_production2": [
+   "6092a2aa",
+   "可進行研究：鮮血坑"
+  ],
+  "rec_ork_research_production3": [
+   "bdaa1462",
+   "可進行研究：亞空間拱門"
+  ],
+  "rec_ork_research_workshop": [
+   "f41158ee",
+   "可進行研究：儀式法陣"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "ff256e8a",
+   "提升下列單位的穿甲：\n• <indent=3%>血肉獵犬</indent>\n• <indent=3%>邪獸</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "ba80993e",
+   "提升所有惡魔步兵的護甲。\n\n不適用於：\n• <indent=3%>邪獸</indent>\n• <indent=3%>攜疫者</indent>\n• <indent=3%>疫病無人機</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "0795311c",
+   "增加對敵人造成傷害時的亞空間恩寵獲得量。"
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "d946aff5",
+   "更多亞空間恩寵"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "3b4a148c",
+   "提升下列單位的護甲：\n• <indent=3%>放血鬼</indent>\n• <indent=3%>怒妖</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "5666ad4c",
+   "降低所有建築的建造費用。\n\n不適用於：\n• <indent=3%>黃銅巨蠍</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "aeee916a",
+   "縮短下列單位的生產時間：\n• <indent=3%>放血鬼</indent>\n• <indent=3%>粉紅懼妖</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "74acb62c",
+   "提升下列單位的維修速度：\n• <indent=3%>納垢靈</indent>\n• <indent=3%>迷失靈魂</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "d7726cc1",
+   "增加鮮血屠殺者的最大生命值。"
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "0d697344",
+   "提升下列單位的護甲：\n• <indent=3%>疫病無人機</indent>\n• <indent=3%>碾魂者</indent>\n• <indent=3%>鮮血屠殺者</indent>\n• <indent=3%>黃銅巨蠍</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "7eded930",
+   "縮短惡魔之門單位的生產時間。"
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "dda3fb7d",
+   "提升下列單位造成的所有傷害：\n• <indent=3%>粉紅懼妖</indent>\n• <indent=3%>藍色懼妖</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "9dad7a6e",
+   "提升邪獸的佔領速度。"
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "52ae8239",
+   "降低下列單位的生產成本：\n• <indent=3%>藍色懼妖</indent>\n• <indent=3%>攜疫者</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "cc2c2ffd",
+   "降低鮮血坑單位的生產成本。"
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "447a8716",
+   "下列單位生產時初始即為老兵等級 1：\n• <indent=3%>放血鬼</indent>\n• <indent=3%>粉紅懼妖</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "一段時間內提升範圍內單位造成的傷害。"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "fd478eca",
+   "降低下列單位受到的載具傷害：\n• <indent=3%>血肉獵犬</indent>\n• <indent=3%>邪獸</indent>\n• <indent=3%>硫磺懼妖</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>一段時間內降低敵人造成的所有傷害</indent>\n• <indent=3%>對範圍內的敵人生效</indent>\n• <indent=3%>擊殺範圍內的敵人可縮短此能力的冷卻時間</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "一段時間內提升範圍內單位造成的傷害。"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "3717bd8d",
+   "在指揮官附近部署 2 群硫磺懼妖。"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "67dfa3f9",
+   "鮮血巨獸踐踏目標單位，造成傷害，若目標為生物則補充生命值。"
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "一段時間內提升範圍內單位造成的傷害。"
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "1c9815dd",
+   "在指揮官附近部署一群硫磺懼妖。"
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "fd478eca",
+   "降低下列單位受到的載具傷害：\n• <indent=3%>血肉獵犬</indent>\n• <indent=3%>邪獸</indent>\n• <indent=3%>硫磺懼妖</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "685aba18",
+   "橫掃之爪"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "一段時間內提升範圍內單位造成的傷害。"
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "4438b845",
+   "硫磺炸彈"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "提升附編單位的最大生命值、經驗值獲得量和造成的傷害。"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "提升附編單位的最大生命值、經驗值獲得量和造成的傷害。"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "913b4d00",
+   "猛擊目標位置，造成範圍傷害。"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "913b4d00",
+   "猛擊目標位置，造成範圍傷害。"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "cfb7a71f",
+   "餘燼風暴"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "cfb7a71f",
+   "餘燼風暴"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "baa5e60c",
+   "• <indent=3%>朝目標位置投下燃燒隕石，造成範圍傷害</indent>\n• <indent=3%>有機率部署隨機惡魔單位</indent>\n• <indent=3%>以此方式部署的單位陣亡後無法補充</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "12acd2a7",
+   "亞空間恩寵不足"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "33781c6d",
+   "惡魔策略"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "d7f418ae",
+   "在目標位置部署多個無法控制的硫磺懼妖。"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "921e3bf8",
+   "硫磺懼妖狂奔"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "e1406664",
+   "朝目標位置投下燃燒隕石，造成範圍傷害並部署隨機惡魔單位。"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "418da47e",
+   "• <indent=3%>一段時間內提升所有單位與建築的攻擊速度和造成的傷害</indent>\n• <indent=3%>在恐懼之眼附近效果更高</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "ef54f4c4",
+   "釋放亞空間恩寵"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "0f218e9f",
+   "將一個血肉獵犬單位部署至目標位置。"
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "c71c12d3",
+   "將一個邪獸單位部署至目標位置。"
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "30131ce7",
+   "血肉獵犬首領"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "6ddce010",
+   "鮮血巨獸使者"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "6ddce010",
+   "鮮血巨獸使者"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "6ddce010",
+   "鮮血巨獸使者"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "6ddce010",
+   "鮮血巨獸使者"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "6ddce010",
+   "鮮血巨獸使者"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "4ac077c2",
+   "使者"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "64999b7c",
+   "血肉獵犬"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "c88a5c7f",
+   "硫磺懼妖"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "eb73ed13",
+   "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>耐力低</indent>\n• <indent=3%>亞空間恩寵爆滿時免費</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "706a619b",
+   "放血鬼"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "2fc1ad53",
+   "碾魂者"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "2fc1ad53",
+   "碾魂者"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "2fc1ad53",
+   "碾魂者"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "2fc1ad53",
+   "碾魂者"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "2fc1ad53",
+   "碾魂者"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "dd8a0e68",
+   "疫病無人機"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "1f97bb40",
+   "藍色懼妖"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "a8f79fea",
+   "黃銅巨蠍"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "fc95772d",
+   "納垢靈"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "fc95772d",
+   "納垢靈"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "e1e9dd6a",
+   "鮮血屠殺者"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "e1e9dd6a",
+   "鮮血屠殺者"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "e1e9dd6a",
+   "鮮血屠殺者"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "0d9bb412",
+   "攜疫者"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "f1622b37",
+   "迷失靈魂"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "eb73ed13",
+   "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>耐力低</indent>\n• <indent=3%>亞空間恩寵爆滿時免費</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "5b6cad7d",
+   "粉紅懼妖"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "53cdc133",
+   "邪獸"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "b01ec3da",
+   "怒妖"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "2e5f682e",
+   "惡魔屍體"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "0a37b32f",
+   "嗜血狂魔"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "0a37b32f",
+   "嗜血狂魔"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "0a37b32f",
+   "嗜血狂魔"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "0a37b32f",
+   "嗜血狂魔"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "1d7e0d2e",
+   "奸奇使者"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "75a1a632",
+   "萬變魔君"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "一段時間內提升範圍內單位造成的傷害。"
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "3717bd8d",
+   "在指揮官附近部署 2 群硫磺懼妖。"
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "fd478eca",
+   "降低下列單位受到的載具傷害：\n• <indent=3%>血肉獵犬</indent>\n• <indent=3%>邪獸</indent>\n• <indent=3%>硫磺懼妖</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>一段時間內降低敵人造成的所有傷害</indent>\n• <indent=3%>對範圍內的敵人生效</indent>\n• <indent=3%>擊殺範圍內的敵人可縮短此能力的冷卻時間</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "一段時間內提升範圍內單位造成的傷害。"
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "3717bd8d",
+   "在指揮官附近部署 2 群硫磺懼妖。"
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "67dfa3f9",
+   "鮮血巨獸踐踏目標單位，造成傷害，若目標為生物則補充生命值。"
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "1c9815dd",
+   "在指揮官附近部署一群硫磺懼妖。"
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "fd478eca",
+   "降低下列單位受到的載具傷害：\n• <indent=3%>血肉獵犬</indent>\n• <indent=3%>邪獸</indent>\n• <indent=3%>硫磺懼妖</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "一段時間內提升範圍內單位造成的傷害。"
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc713d7f",
+   "• <indent=3%>升級預設武器</indent>\n• <indent=3%>對大多數目標效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>橫掃之爪</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "8e23468b",
+   "• <indent=3%>在此單位中再增加一個成員</indent>\n• <indent=3%>提升所有造成的傷害</indent>\n\n賦予能力：\n• <indent=3%><b>硫磺炸彈</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "edf78766",
+   "亞空間爆槍"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "8c02347b",
+   "膽汁迫擊砲"
+  ],
+  "upg_ork_listeningpost_name": [
+   "5765c7c8",
+   "亞空間信標 I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "d401b843",
+   "亞空間信標 II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "c607f37d",
+   "亞空間信標 III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "992e5510",
+   "組合膽汁迫擊砲"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "9443eda3",
+   "亞空間導管"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "9443eda3",
+   "亞空間導管"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "9443eda3",
+   "亞空間導管"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "d6c6a7c6",
+   "亞空間烈焰噴射器"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "提升附編單位的最大生命值、經驗值獲得量和造成的傷害。"
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "d6c6a7c6",
+   "亞空間烈焰噴射器"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "0a1a5d2c",
+   "亞空間爆槍"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "55e2e4ca",
+   "• <indent=3%>升級預設武器</indent>\n• <indent=3%>對步兵效果極佳</indent>\n\n賦予能力：\n• <indent=3%><b>餘燼風暴</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "a09b6253",
+   "雙聯亞空間烈焰噴射器"
+  ]
+ }
+}
