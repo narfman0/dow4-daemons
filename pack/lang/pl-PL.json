@@ -52,13 +52,21 @@
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Oszałamia wrogów</indent>",
   "Explosive Daemons": "Wybuchowe Demony",
   "Daemon Sorcerer": "Demoniczny Czarownik",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Posyła Krzykacza</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Posyła Krzykacza</indent>",
   "Commander": "Dowódca",
   "All-Purpose Daemon Engine": "Machina Demonów",
   "Anti-Armour Daemon Engine": "Machina na pancerz",
   "Increases repair speed for Nurglings.": "Zwiększa szybkość napraw dokonywanych przez Nurglingi.",
   "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Wytrzymały osiłek</indent>\n• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Nurkuje na wroga</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Osłania pobliskie demony</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Osłania pobliskie demony</indent>",
+  "• <indent=3%>Effective up close</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Dobre na krótki zasięg</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Średnia trwałość</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Świetne w zwarciu</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Średnia trwałość</indent>",
+  "• <indent=3%>Effective up close</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Dobre na krótki zasięg</indent>\n• <indent=3%>Świetne na piechotę</indent>\n• <indent=3%>Średnia trwałość</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Duża wytrzymałość</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Duża wytrzymałość</indent>",
+  "• <indent=3%>Can repair rapidly</indent>\n• <indent=3%>Effective up close</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Szybko naprawia</indent>\n• <indent=3%>Dobre na krótki zasięg</indent>\n• <indent=3%>Średnia trwałość</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Jumps over obstacles</indent>": "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Pokonuje przeszkody</indent>",
   "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "Fortele demonów odblokowują się wraz ze wzrostem łaski Osnowy. Zapewnia ją każda śmierć zadana lub poniesiona przez twój zastęp, a także budowa Oczu Terroru.",
   "Build Eyes of Terror. Every death in battle earns favour too": "Buduj Oczy Terroru. Łaskę zapewnia też każda śmierć w walce",
   "Objective Available": "Cel dostępny",
@@ -678,10 +686,6 @@
    "838bc293",
    "Maszyna Krocząca"
   ],
-  "unit_ork_deffdread_megablasta_description": [
-   "3354d921",
-   "• <indent=3%>Dobre na krótki zasięg</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Średnia trwałość</indent>"
-  ],
   "unit_ork_deffdread_megablasta_name": [
    "2fc1ad53",
    "Miażdżyciel Dusz"
@@ -689,10 +693,6 @@
   "unit_ork_deffdread_megablasta_role": [
    "838bc293",
    "Maszyna Krocząca"
-  ],
-  "unit_ork_deffdread_melee_description": [
-   "03157475",
-   "• <indent=3%>Świetne w zwarciu</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Średnia trwałość</indent>"
   ],
   "unit_ork_deffdread_melee_name": [
    "2fc1ad53",
@@ -713,10 +713,6 @@
   "unit_ork_deffdread_rokkit_role": [
    "3f96fde6",
    "Kroczący na pancerz"
-  ],
-  "unit_ork_deffdread_skorcha_description": [
-   "df5ba6ba",
-   "• <indent=3%>Dobre na krótki zasięg</indent>\n• <indent=3%>Świetne na piechotę</indent>\n• <indent=3%>Średnia trwałość</indent>"
   ],
   "unit_ork_deffdread_skorcha_name": [
    "2fc1ad53",
@@ -745,10 +741,6 @@
   "unit_ork_flashgitz_snazzgun_default_role": [
    "f7c288c1",
    "Piechota na pancerz"
-  ],
-  "unit_ork_gorkanaut_megashoota_default_description": [
-   "1de2fc21",
-   "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>"
   ],
   "unit_ork_gorkanaut_megashoota_default_name": [
    "a8f79fea",
@@ -782,10 +774,6 @@
    "f1da28f5",
    "Technicy"
   ],
-  "unit_ork_gunwagon_kannon_default_description": [
-   "d908c689",
-   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
-  ],
   "unit_ork_gunwagon_kannon_default_name": [
    "e1e9dd6a",
    "Krwawy Rzeźnik"
@@ -806,17 +794,9 @@
    "e1e9dd6a",
    "Krwawy Rzeźnik"
   ],
-  "unit_ork_meganob_kustomshoota_default_description": [
-   "0de5c1ba",
-   "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
-  ],
   "unit_ork_meganob_kustomshoota_default_name": [
    "0d9bb412",
    "Nosiciele Plagi"
-  ],
-  "unit_ork_mekboy_standard_default_description": [
-   "0060dce3",
-   "• <indent=3%>Szybko naprawia</indent>\n• <indent=3%>Dobre na krótki zasięg</indent>\n• <indent=3%>Średnia trwałość</indent>"
   ],
   "unit_ork_mekboy_standard_default_name": [
    "f1622b37",
@@ -841,10 +821,6 @@
   "unit_ork_squighogboy_standard_default_role": [
    "f7486c99",
    "Piechota do zwarcia"
-  ],
-  "unit_ork_stormboy_choppa_default_description": [
-   "497dbcdd",
-   "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Pokonuje przeszkody</indent>"
   ],
   "unit_ork_stormboy_choppa_default_name": [
    "b01ec3da",

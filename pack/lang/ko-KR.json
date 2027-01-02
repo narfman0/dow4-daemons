@@ -52,13 +52,21 @@
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>높은 기동성</indent>\n• <indent=3%>주변의 적을 혼미하게 만듦</indent>",
   "Explosive Daemons": "폭발성 데몬",
   "Daemon Sorcerer": "데몬 소서러",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>스크리머를 내보냄</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>스크리머를 내보냄</indent>",
   "Commander": "지휘관",
   "All-Purpose Daemon Engine": "만능형 데몬 엔진",
   "Anti-Armour Daemon Engine": "대장갑 데몬 엔진",
   "Increases repair speed for Nurglings.": "너글링의 수리 속도가 빨라집니다.",
   "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>튼튼한 싸움꾼</indent>\n• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>적에게 급강하함</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>주변의 데몬을 보호함</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>주변의 데몬을 보호함</indent>",
+  "• <indent=3%>Effective up close</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>근거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 보통</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 보통</indent>",
+  "• <indent=3%>Effective up close</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>근거리에서 효과적임</indent>\n• <indent=3%>보병에 매우 강함</indent>\n• <indent=3%>내구도 보통</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 높음</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 높음</indent>",
+  "• <indent=3%>Can repair rapidly</indent>\n• <indent=3%>Effective up close</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>빠른 수리 가능</indent>\n• <indent=3%>근거리에서 효과적임</indent>\n• <indent=3%>내구도 보통</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Jumps over obstacles</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>장애물 도약 가능</indent>",
   "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "데몬 스트라타젬은 워프의 총애가 쌓이면 잠금 해제됩니다. 아군이 적을 죽이거나 병력을 잃을 때마다 총애를 얻으며, 공포의 눈을 건설해도 얻습니다.",
   "Build Eyes of Terror. Every death in battle earns favour too": "공포의 눈을 건설하십시오. 전투에서 일어나는 모든 죽음도 총애를 부릅니다",
   "Objective Available": "목표 준비됨",
@@ -654,17 +662,9 @@
    "2fc1ad53",
    "소울 그라인더"
   ],
-  "unit_ork_deffdread_megablasta_description": [
-   "3354d921",
-   "• <indent=3%>근거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 보통</indent>"
-  ],
   "unit_ork_deffdread_megablasta_name": [
    "2fc1ad53",
    "소울 그라인더"
-  ],
-  "unit_ork_deffdread_melee_description": [
-   "03157475",
-   "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 보통</indent>"
   ],
   "unit_ork_deffdread_melee_name": [
    "2fc1ad53",
@@ -673,10 +673,6 @@
   "unit_ork_deffdread_rokkit_name": [
    "2fc1ad53",
    "소울 그라인더"
-  ],
-  "unit_ork_deffdread_skorcha_description": [
-   "df5ba6ba",
-   "• <indent=3%>근거리에서 효과적임</indent>\n• <indent=3%>보병에 매우 강함</indent>\n• <indent=3%>내구도 보통</indent>"
   ],
   "unit_ork_deffdread_skorcha_name": [
    "2fc1ad53",
@@ -698,10 +694,6 @@
    "1f97bb40",
    "블루 호러"
   ],
-  "unit_ork_gorkanaut_megashoota_default_description": [
-   "1de2fc21",
-   "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>"
-  ],
   "unit_ork_gorkanaut_megashoota_default_name": [
    "a8f79fea",
    "브라스 스콜피온"
@@ -713,10 +705,6 @@
   "unit_ork_gretchin_knife_default_name": [
    "fc95772d",
    "너글링"
-  ],
-  "unit_ork_gunwagon_kannon_default_description": [
-   "d908c689",
-   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 높음</indent>"
   ],
   "unit_ork_gunwagon_kannon_default_name": [
    "e1e9dd6a",
@@ -738,17 +726,9 @@
    "e1e9dd6a",
    "블러드 슬로터러"
   ],
-  "unit_ork_meganob_kustomshoota_default_description": [
-   "0de5c1ba",
-   "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 높음</indent>"
-  ],
   "unit_ork_meganob_kustomshoota_default_name": [
    "0d9bb412",
    "플레이그베어러"
-  ],
-  "unit_ork_mekboy_standard_default_description": [
-   "0060dce3",
-   "• <indent=3%>빠른 수리 가능</indent>\n• <indent=3%>근거리에서 효과적임</indent>\n• <indent=3%>내구도 보통</indent>"
   ],
   "unit_ork_mekboy_standard_default_name": [
    "f1622b37",
@@ -765,10 +745,6 @@
   "unit_ork_squighogboy_standard_default_name": [
    "53cdc133",
    "핀드"
-  ],
-  "unit_ork_stormboy_choppa_default_description": [
-   "497dbcdd",
-   "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>장애물 도약 가능</indent>"
   ],
   "unit_ork_stormboy_choppa_default_name": [
    "b01ec3da",

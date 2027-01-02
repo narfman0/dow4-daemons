@@ -52,13 +52,21 @@
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>Eficaz de cerca</indent>\n• <indent=3%>Movilidad alta</indent>\n• <indent=3%>Aturde a los enemigos</indent>",
   "Explosive Daemons": "Demonios explosivos",
   "Daemon Sorcerer": "Demonio hechicero",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Envía un Aullador</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Envía un Aullador</indent>",
   "Commander": "Comandante",
   "All-Purpose Daemon Engine": "Ingenio polivalente",
   "Anti-Armour Daemon Engine": "Ingenio antiblindaje",
   "Increases repair speed for Nurglings.": "Aumenta la velocidad de reparación de los Nurgletes.",
   "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Luchador muy resistente</indent>\n• <indent=3%>Eficaz a todo alcance</indent>\n• <indent=3%>Se lanza en picado</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Escuda a los demonios</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Escuda a los demonios</indent>",
+  "• <indent=3%>Effective up close</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Eficaz a corta distancia</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Resistencia moderada</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Demoledor de cerca</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Resistencia moderada</indent>",
+  "• <indent=3%>Effective up close</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Eficaz a corta distancia</indent>\n• <indent=3%>Demoledor: infantería</indent>\n• <indent=3%>Resistencia moderada</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Eficaz a todo alcance</indent>\n• <indent=3%>Demoledor con todo</indent>\n• <indent=3%>Resistencia muy alta</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Resistencia alta</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>Eficaz a todo alcance</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Resistencia alta</indent>",
+  "• <indent=3%>Can repair rapidly</indent>\n• <indent=3%>Effective up close</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Repara con rapidez</indent>\n• <indent=3%>Eficaz a corta distancia</indent>\n• <indent=3%>Resistencia moderada</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Jumps over obstacles</indent>": "• <indent=3%>Eficaz de cerca</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Salta obstáculos</indent>",
   "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "Las estratagemas demoníacas se desbloquean a medida que crece el favor de la disformidad. Se obtiene con cada muerte que tu hueste causa o sufre y al construir Ojos del Terror.",
   "Build Eyes of Terror. Every death in battle earns favour too": "Construye Ojos del Terror. Cada muerte en combate también otorga favor",
   "Objective Available": "Objetivo disponible",
@@ -674,17 +682,9 @@
    "2fc1ad53",
    "Triturador de Almas"
   ],
-  "unit_ork_deffdread_megablasta_description": [
-   "3354d921",
-   "• <indent=3%>Eficaz a corta distancia</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Resistencia moderada</indent>"
-  ],
   "unit_ork_deffdread_megablasta_name": [
    "2fc1ad53",
    "Triturador de Almas"
-  ],
-  "unit_ork_deffdread_melee_description": [
-   "03157475",
-   "• <indent=3%>Demoledor de cerca</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Resistencia moderada</indent>"
   ],
   "unit_ork_deffdread_melee_name": [
    "2fc1ad53",
@@ -697,10 +697,6 @@
   "unit_ork_deffdread_rokkit_name": [
    "2fc1ad53",
    "Triturador de Almas"
-  ],
-  "unit_ork_deffdread_skorcha_description": [
-   "df5ba6ba",
-   "• <indent=3%>Eficaz a corta distancia</indent>\n• <indent=3%>Demoledor: infantería</indent>\n• <indent=3%>Resistencia moderada</indent>"
   ],
   "unit_ork_deffdread_skorcha_name": [
    "2fc1ad53",
@@ -726,10 +722,6 @@
    "f7c288c1",
    "Tropa antitanque"
   ],
-  "unit_ork_gorkanaut_megashoota_default_description": [
-   "1de2fc21",
-   "• <indent=3%>Eficaz a todo alcance</indent>\n• <indent=3%>Demoledor con todo</indent>\n• <indent=3%>Resistencia muy alta</indent>"
-  ],
   "unit_ork_gorkanaut_megashoota_default_name": [
    "a8f79fea",
    "Escorpión de Bronce"
@@ -749,10 +741,6 @@
   "unit_ork_gretchin_knife_default_name": [
    "fc95772d",
    "Nurgletes"
-  ],
-  "unit_ork_gunwagon_kannon_default_description": [
-   "d908c689",
-   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Resistencia alta</indent>"
   ],
   "unit_ork_gunwagon_kannon_default_name": [
    "e1e9dd6a",
@@ -774,17 +762,9 @@
    "e1e9dd6a",
    "Matarife Sangriento"
   ],
-  "unit_ork_meganob_kustomshoota_default_description": [
-   "0de5c1ba",
-   "• <indent=3%>Eficaz a todo alcance</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Resistencia alta</indent>"
-  ],
   "unit_ork_meganob_kustomshoota_default_name": [
    "0d9bb412",
    "Portadores de Plaga"
-  ],
-  "unit_ork_mekboy_standard_default_description": [
-   "0060dce3",
-   "• <indent=3%>Repara con rapidez</indent>\n• <indent=3%>Eficaz a corta distancia</indent>\n• <indent=3%>Resistencia moderada</indent>"
   ],
   "unit_ork_mekboy_standard_default_name": [
    "f1622b37",
@@ -805,10 +785,6 @@
   "unit_ork_squighogboy_standard_default_role": [
    "f7486c99",
    "Tropa de choque"
-  ],
-  "unit_ork_stormboy_choppa_default_description": [
-   "497dbcdd",
-   "• <indent=3%>Eficaz de cerca</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Salta obstáculos</indent>"
   ],
   "unit_ork_stormboy_choppa_default_name": [
    "b01ec3da",

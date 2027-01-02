@@ -52,13 +52,21 @@
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>機動力が高い</indent>\n• <indent=3%>周囲の敵を朦朧とさせる</indent>",
   "Explosive Daemons": "爆発するディーモン",
   "Daemon Sorcerer": "ディーモンの妖術師",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>スクリーマーを放つ</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>スクリーマーを放つ</indent>",
   "Commander": "司令官",
   "All-Purpose Daemon Engine": "万能ディーモンエンジン",
   "Anti-Armour Daemon Engine": "対アーマーディーモンエンジン",
   "Increases repair speed for Nurglings.": "ナーグリングの修理速度が上がる",
   "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>頑丈な近接ユニット</indent>\n• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>敵めがけて急降下する</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>周囲のディーモンを防護する</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>周囲のディーモンを防護する</indent>",
+  "• <indent=3%>Effective up close</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>近距離を得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>中程度の耐久力</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>近接攻撃が大の得意</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>中程度の耐久力</indent>",
+  "• <indent=3%>Effective up close</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>近距離を得意とする</indent>\n• <indent=3%>歩兵にきわめて有効</indent>\n• <indent=3%>中程度の耐久力</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>耐久力が高い</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>耐久力が高い</indent>",
+  "• <indent=3%>Can repair rapidly</indent>\n• <indent=3%>Effective up close</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>高速修理を行える</indent>\n• <indent=3%>近距離を得意とする</indent>\n• <indent=3%>中程度の耐久力</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Jumps over obstacles</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>障害物を飛び越えられる</indent>",
   "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "ディーモンの策略は、歪みの恩寵が高まるにつれて解除される。自軍が与えた死と被った死、そして恐怖の眼の建設によって増加する",
   "Build Eyes of Terror. Every death in battle earns favour too": "恐怖の眼を建設する。戦場のあらゆる死も恩寵となる",
   "Objective Available": "目標が確保可能",
@@ -666,10 +674,6 @@
    "2fc1ad53",
    "ソウルグラインダー"
   ],
-  "unit_ork_deffdread_melee_description": [
-   "03157475",
-   "• <indent=3%>近接攻撃が大の得意</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>中程度の耐久力</indent>"
-  ],
   "unit_ork_deffdread_melee_name": [
    "2fc1ad53",
    "ソウルグラインダー"
@@ -698,10 +702,6 @@
    "1f97bb40",
    "ブルーホラー"
   ],
-  "unit_ork_gorkanaut_megashoota_default_description": [
-   "1de2fc21",
-   "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
-  ],
   "unit_ork_gorkanaut_megashoota_default_name": [
    "a8f79fea",
    "ブラス・スコーピオン"
@@ -729,10 +729,6 @@
   "unit_ork_gunwagon_zzapgun_name": [
    "e1e9dd6a",
    "ブラッド・スローターラー"
-  ],
-  "unit_ork_meganob_kustomshoota_default_description": [
-   "0de5c1ba",
-   "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>耐久力が高い</indent>"
   ],
   "unit_ork_meganob_kustomshoota_default_name": [
    "0d9bb412",

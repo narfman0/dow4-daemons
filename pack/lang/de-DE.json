@@ -52,13 +52,21 @@
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>Effektiv im Nahkampf</indent>\n• <indent=3%>Hohe Mobilität</indent>\n• <indent=3%>Betäubt nahe Feinde</indent>",
   "Explosive Daemons": "Explosive Dämonen",
   "Daemon Sorcerer": "Dämonenhexer",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Sendet Kreischer aus</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Sendet Kreischer aus</indent>",
   "Commander": "Kommandant",
   "All-Purpose Daemon Engine": "Allzweck-Dämonenmaschine",
   "Anti-Armour Daemon Engine": "Maschine gegen Panzer",
   "Increases repair speed for Nurglings.": "Erhöht die Reparaturgeschwindigkeit für Nurglings.",
   "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Zäher Nahkämpfer</indent>\n• <indent=3%>Auf jede Distanz gut</indent>\n• <indent=3%>Stürzt sich auf den Feind</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Schirmt Dämonen ab</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Schirmt Dämonen ab</indent>",
+  "• <indent=3%>Effective up close</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Auf kurze Distanz gut</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Hält einiges aus</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Stark im Nahkampf</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Hält einiges aus</indent>",
+  "• <indent=3%>Effective up close</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Auf kurze Distanz gut</indent>\n• <indent=3%>Stark gegen Truppen</indent>\n• <indent=3%>Hält einiges aus</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Auf jede Distanz gut</indent>\n• <indent=3%>Stark gegen alle Ziele</indent>\n• <indent=3%>Hält sehr viel aus</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Hält viel aus</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>Auf jede Distanz gut</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Hält viel aus</indent>",
+  "• <indent=3%>Can repair rapidly</indent>\n• <indent=3%>Effective up close</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Repariert schnell</indent>\n• <indent=3%>Auf kurze Distanz gut</indent>\n• <indent=3%>Hält einiges aus</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Jumps over obstacles</indent>": "• <indent=3%>Effektiv im Nahkampf</indent>\n• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Überspringt Hürden</indent>",
   "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "Dämonen-Gefechtsoptionen werden mit wachsender Warpgunst freigeschaltet. Jeder Tod, den dein Heer bringt oder erleidet, bringt Gunst, ebenso der Bau von Augen des Schreckens.",
   "Build Eyes of Terror. Every death in battle earns favour too": "Baue Augen des Schreckens. Auch jeder Tod in der Schlacht bringt Gunst.",
   "Objective Available": "Ziel verfügbar",
@@ -674,17 +682,9 @@
    "2fc1ad53",
    "Seelenzermalmer"
   ],
-  "unit_ork_deffdread_megablasta_description": [
-   "3354d921",
-   "• <indent=3%>Auf kurze Distanz gut</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Hält einiges aus</indent>"
-  ],
   "unit_ork_deffdread_megablasta_name": [
    "2fc1ad53",
    "Seelenzermalmer"
-  ],
-  "unit_ork_deffdread_melee_description": [
-   "03157475",
-   "• <indent=3%>Stark im Nahkampf</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Hält einiges aus</indent>"
   ],
   "unit_ork_deffdread_melee_name": [
    "2fc1ad53",
@@ -701,10 +701,6 @@
   "unit_ork_deffdread_rokkit_role": [
    "3f96fde6",
    "Anti-Panzer-Läufer"
-  ],
-  "unit_ork_deffdread_skorcha_description": [
-   "df5ba6ba",
-   "• <indent=3%>Auf kurze Distanz gut</indent>\n• <indent=3%>Stark gegen Truppen</indent>\n• <indent=3%>Hält einiges aus</indent>"
   ],
   "unit_ork_deffdread_skorcha_name": [
    "2fc1ad53",
@@ -734,10 +730,6 @@
    "f7c288c1",
    "Panzerabwehr"
   ],
-  "unit_ork_gorkanaut_megashoota_default_description": [
-   "1de2fc21",
-   "• <indent=3%>Auf jede Distanz gut</indent>\n• <indent=3%>Stark gegen alle Ziele</indent>\n• <indent=3%>Hält sehr viel aus</indent>"
-  ],
   "unit_ork_gorkanaut_megashoota_default_name": [
    "a8f79fea",
    "Messingskorpion"
@@ -757,10 +749,6 @@
   "unit_ork_gretchin_knife_default_name": [
    "fc95772d",
    "Nurglings"
-  ],
-  "unit_ork_gunwagon_kannon_default_description": [
-   "d908c689",
-   "• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Hält viel aus</indent>"
   ],
   "unit_ork_gunwagon_kannon_default_name": [
    "e1e9dd6a",
@@ -782,17 +770,9 @@
    "e1e9dd6a",
    "Blutschlächter"
   ],
-  "unit_ork_meganob_kustomshoota_default_description": [
-   "0de5c1ba",
-   "• <indent=3%>Auf jede Distanz gut</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Hält viel aus</indent>"
-  ],
   "unit_ork_meganob_kustomshoota_default_name": [
    "0d9bb412",
    "Seuchenhüter"
-  ],
-  "unit_ork_mekboy_standard_default_description": [
-   "0060dce3",
-   "• <indent=3%>Repariert schnell</indent>\n• <indent=3%>Auf kurze Distanz gut</indent>\n• <indent=3%>Hält einiges aus</indent>"
   ],
   "unit_ork_mekboy_standard_default_name": [
    "f1622b37",
@@ -813,10 +793,6 @@
   "unit_ork_squighogboy_standard_default_role": [
    "f7486c99",
    "Nahkämpfer"
-  ],
-  "unit_ork_stormboy_choppa_default_description": [
-   "497dbcdd",
-   "• <indent=3%>Effektiv im Nahkampf</indent>\n• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Überspringt Hürden</indent>"
   ],
   "unit_ork_stormboy_choppa_default_name": [
    "b01ec3da",

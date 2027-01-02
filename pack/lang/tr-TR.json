@@ -52,13 +52,21 @@
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>\n• <indent=3%>Düşmanları sersemletir</indent>",
   "Explosive Daemons": "Patlayan İblisler",
   "Daemon Sorcerer": "İblis Büyücü",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Çığlıkçı yollar</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Çığlıkçı yollar</indent>",
   "Commander": "Komutan",
   "All-Purpose Daemon Engine": "Çok Amaçlı İblis Makinesi",
   "Anti-Armour Daemon Engine": "Anti Zırh İblis Makinesi",
   "Increases repair speed for Nurglings.": "Nurglinglerin onarım hızını artırır.",
   "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Dayanıklı dövüşçü</indent>\n• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Düşmanın üzerine dalar</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>İblislere kalkan olur</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>İblislere kalkan olur</indent>",
+  "• <indent=3%>Effective up close</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Kısa mesafede etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Yakın dövüşte çok iyi</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>",
+  "• <indent=3%>Effective up close</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Kısa mesafede etkili</indent>\n• <indent=3%>Piyadeye çok etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>",
+  "• <indent=3%>Can repair rapidly</indent>\n• <indent=3%>Effective up close</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Hızlı onarım yapabilir</indent>\n• <indent=3%>Kısa mesafede etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Jumps over obstacles</indent>": "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Engellerden atlar</indent>",
   "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "İblis Savaş Hileleri, Warp Lütfu arttıkça açılır. Ordunun yol açtığı veya uğradığı her ölüm ve inşa edilen her Dehşet Gözü lütuf kazandırır.",
   "Build Eyes of Terror. Every death in battle earns favour too": "Dehşet Gözü inşa et. Savaştaki her ölüm de lütuf kazandırır",
   "Objective Available": "Hedef Mevcut",
@@ -674,17 +682,9 @@
    "2fc1ad53",
    "Ruh Öğüten"
   ],
-  "unit_ork_deffdread_megablasta_description": [
-   "3354d921",
-   "• <indent=3%>Kısa mesafede etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>"
-  ],
   "unit_ork_deffdread_megablasta_name": [
    "2fc1ad53",
    "Ruh Öğüten"
-  ],
-  "unit_ork_deffdread_melee_description": [
-   "03157475",
-   "• <indent=3%>Yakın dövüşte çok iyi</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>"
   ],
   "unit_ork_deffdread_melee_name": [
    "2fc1ad53",
@@ -697,10 +697,6 @@
   "unit_ork_deffdread_rokkit_name": [
    "2fc1ad53",
    "Ruh Öğüten"
-  ],
-  "unit_ork_deffdread_skorcha_description": [
-   "df5ba6ba",
-   "• <indent=3%>Kısa mesafede etkili</indent>\n• <indent=3%>Piyadeye çok etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>"
   ],
   "unit_ork_deffdread_skorcha_name": [
    "2fc1ad53",
@@ -726,10 +722,6 @@
    "1f97bb40",
    "Mavi Dehşetler"
   ],
-  "unit_ork_gorkanaut_megashoota_default_description": [
-   "1de2fc21",
-   "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>"
-  ],
   "unit_ork_gorkanaut_megashoota_default_name": [
    "a8f79fea",
    "Tunç Akrep"
@@ -749,10 +741,6 @@
   "unit_ork_gretchin_knife_default_name": [
    "fc95772d",
    "Nurglingler"
-  ],
-  "unit_ork_gunwagon_kannon_default_description": [
-   "d908c689",
-   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
   ],
   "unit_ork_gunwagon_kannon_default_name": [
    "e1e9dd6a",
@@ -774,17 +762,9 @@
    "e1e9dd6a",
    "Kan Kıyıcısı"
   ],
-  "unit_ork_meganob_kustomshoota_default_description": [
-   "0de5c1ba",
-   "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
-  ],
   "unit_ork_meganob_kustomshoota_default_name": [
    "0d9bb412",
    "Veba Taşıyanlar"
-  ],
-  "unit_ork_mekboy_standard_default_description": [
-   "0060dce3",
-   "• <indent=3%>Hızlı onarım yapabilir</indent>\n• <indent=3%>Kısa mesafede etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>"
   ],
   "unit_ork_mekboy_standard_default_name": [
    "f1622b37",
@@ -805,10 +785,6 @@
   "unit_ork_squighogboy_standard_default_role": [
    "f7486c99",
    "Yakın Dövüşçüler"
-  ],
-  "unit_ork_stormboy_choppa_default_description": [
-   "497dbcdd",
-   "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Engellerden atlar</indent>"
   ],
   "unit_ork_stormboy_choppa_default_name": [
    "b01ec3da",
