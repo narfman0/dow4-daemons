@@ -48,17 +48,17 @@
   "Send a Screamer at target enemy. It bursts on contact, dealing area damage.": "적 대상에게 스크리머를 보냅니다. 접촉 시 폭발하여 광역 피해를 줍니다.",
   "Cinder Storm": "잿불 폭풍",
   "Breathe a storm of cinders over target location, dealing area damage.": "대상 지점에 잿불 폭풍을 내뿜어 광역 피해를 줍니다.",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Warp Favour</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>내구도 낮음</indent>\n• <indent=3%>워프의 총애가 최대치일 때 무료</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Warp Favour</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>내구도 낮음</indent>\n• <indent=3%>워프 총애 최대 시 무료</indent>",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>높은 기동성</indent>\n• <indent=3%>주변의 적을 혼미하게 만듦</indent>",
   "Explosive Daemons": "폭발성 데몬",
   "Daemon Sorcerer": "데몬 소서러",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상을 상대로 좋음</indent>\n• <indent=3%>스크리머를 내보냄</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>스크리머를 내보냄</indent>",
   "Commander": "지휘관",
   "All-Purpose Daemon Engine": "만능형 데몬 엔진",
   "Anti-Armour Daemon Engine": "대장갑 데몬 엔진",
   "Increases repair speed for Nurglings.": "너글링의 수리 속도가 빨라집니다.",
-  "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>튼튼한 싸움꾼</indent>\n• <indent=3%>모든 거리에서 효과적임</indent>\n• <indent=3%>적에게 급강하함</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상을 상대로 좋음</indent>\n• <indent=3%>주변의 데몬을 보호함</indent>",
+  "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>튼튼한 싸움꾼</indent>\n• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>적에게 급강하함</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>주변의 데몬을 보호함</indent>",
   "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "데몬 스트라타젬은 워프의 총애가 쌓이면 잠금 해제됩니다. 아군이 적을 죽이거나 병력을 잃을 때마다 총애를 얻으며, 공포의 눈을 건설해도 얻습니다.",
   "Build Eyes of Terror. Every death in battle earns favour too": "공포의 눈을 건설하십시오. 전투에서 일어나는 모든 죽음도 총애를 부릅니다",
   "Objective Available": "목표 준비됨",
@@ -594,9 +594,17 @@
    "30131ce7",
    "알파 플레시 하운드"
   ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>기동력 좋은 척후병</indent>\n• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>동맹 유닛을 강화함</indent>"
+  ],
   "unit_ork_bbosssquiguniq_bigthumpgun_name": [
    "6ddce010",
    "저거너트를 탄 헤럴드"
+  ],
+  "unit_ork_bbosssquiguniq_default_description": [
+   "2600f9d6",
+   "• <indent=3%>기동력 좋은 척후병</indent>\n• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>동맹 유닛을 강화함</indent>"
   ],
   "unit_ork_bbosssquiguniq_default_name": [
    "6ddce010",
@@ -609,6 +617,10 @@
   "unit_ork_bbosssquiguniq_kustomshoota_name": [
    "6ddce010",
    "저거너트를 탄 헤럴드"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>기동력 좋은 척후병</indent>\n• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>동맹 유닛을 강화함</indent>"
   ],
   "unit_ork_bbosssquiguniq_thumpgun_name": [
    "6ddce010",
@@ -634,13 +646,25 @@
    "706a619b",
    "블러드레터"
   ],
+  "unit_ork_deffdread_bigshoota_default_description": [
+   "5a1164ee",
+   "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>내구도 보통</indent>"
+  ],
   "unit_ork_deffdread_bigshoota_default_name": [
    "2fc1ad53",
    "소울 그라인더"
   ],
+  "unit_ork_deffdread_megablasta_description": [
+   "3354d921",
+   "• <indent=3%>근거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 보통</indent>"
+  ],
   "unit_ork_deffdread_megablasta_name": [
    "2fc1ad53",
    "소울 그라인더"
+  ],
+  "unit_ork_deffdread_melee_description": [
+   "03157475",
+   "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 보통</indent>"
   ],
   "unit_ork_deffdread_melee_name": [
    "2fc1ad53",
@@ -650,17 +674,33 @@
    "2fc1ad53",
    "소울 그라인더"
   ],
+  "unit_ork_deffdread_skorcha_description": [
+   "df5ba6ba",
+   "• <indent=3%>근거리에서 효과적임</indent>\n• <indent=3%>보병에 매우 강함</indent>\n• <indent=3%>내구도 보통</indent>"
+  ],
   "unit_ork_deffdread_skorcha_name": [
    "2fc1ad53",
    "소울 그라인더"
+  ],
+  "unit_ork_deffkopta_rokkit_default_description": [
+   "f5589e10",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>장애물 대부분 무시</indent>"
   ],
   "unit_ork_deffkopta_rokkit_default_name": [
    "dd8a0e68",
    "블라이트 드론"
   ],
+  "unit_ork_flashgitz_snazzgun_default_description": [
+   "2f340d1d",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>차량에 매우 강함</indent>\n• <indent=3%>근접전에 비효율적</indent>"
+  ],
   "unit_ork_flashgitz_snazzgun_default_name": [
    "1f97bb40",
    "블루 호러"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_description": [
+   "1de2fc21",
+   "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>"
   ],
   "unit_ork_gorkanaut_megashoota_default_name": [
    "a8f79fea",
@@ -674,21 +714,41 @@
    "fc95772d",
    "너글링"
   ],
+  "unit_ork_gunwagon_kannon_default_description": [
+   "d908c689",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 높음</indent>"
+  ],
   "unit_ork_gunwagon_kannon_default_name": [
    "e1e9dd6a",
    "블러드 슬로터러"
+  ],
+  "unit_ork_gunwagon_killkannon_description": [
+   "8bca0371",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>보병에 매우 강함</indent>\n• <indent=3%>내구도 높음</indent>"
   ],
   "unit_ork_gunwagon_killkannon_name": [
    "e1e9dd6a",
    "블러드 슬로터러"
   ],
+  "unit_ork_gunwagon_zzapgun_description": [
+   "4f4f1058",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>차량에 매우 강함</indent>\n• <indent=3%>내구도 높음</indent>"
+  ],
   "unit_ork_gunwagon_zzapgun_name": [
    "e1e9dd6a",
    "블러드 슬로터러"
   ],
+  "unit_ork_meganob_kustomshoota_default_description": [
+   "0de5c1ba",
+   "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 높음</indent>"
+  ],
   "unit_ork_meganob_kustomshoota_default_name": [
    "0d9bb412",
    "플레이그베어러"
+  ],
+  "unit_ork_mekboy_standard_default_description": [
+   "0060dce3",
+   "• <indent=3%>빠른 수리 가능</indent>\n• <indent=3%>근거리에서 효과적임</indent>\n• <indent=3%>내구도 보통</indent>"
   ],
   "unit_ork_mekboy_standard_default_name": [
    "f1622b37",
@@ -705,6 +765,10 @@
   "unit_ork_squighogboy_standard_default_name": [
    "53cdc133",
    "핀드"
+  ],
+  "unit_ork_stormboy_choppa_default_description": [
+   "497dbcdd",
+   "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>장애물 도약 가능</indent>"
   ],
   "unit_ork_stormboy_choppa_default_name": [
    "b01ec3da",
@@ -840,7 +904,7 @@
   ],
   "upg_ork_warbossuniq_weapon_twin_description": [
    "55e2e4ca",
-   "• <indent=3%>기본 장비를 업그레이드함</indent>\n• <indent=3%>보병을 상대로 매우 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>잿불 폭풍</b></indent>"
+   "• <indent=3%>기본 장비를 업그레이드함</indent>\n• <indent=3%>보병에 매우 강함</indent>\n\n능력 부여:\n• <indent=3%><b>잿불 폭풍</b></indent>"
   ],
   "upg_ork_warbossuniq_weapon_twin_name": [
    "a09b6253",

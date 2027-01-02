@@ -48,17 +48,17 @@
   "Send a Screamer at target enemy. It bursts on contact, dealing area damage.": "Envia um Gritador contra o inimigo designado. Ele explode ao contato, causando dano em área.",
   "Cinder Storm": "Tempestade de Brasas",
   "Breathe a storm of cinders over target location, dealing area damage.": "Sopra uma tempestade de brasas sobre o local designado, causando dano em área.",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Warp Favour</indent>": "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>\n• <indent=3%>Grátis com Favor do Warp completo</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>Eficaz em combate corpo a corpo</indent>\n• <indent=3%>Alta mobilidade</indent>\n• <indent=3%>Atordoa inimigos próximos</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Warp Favour</indent>": "• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>\n• <indent=3%>Grátis: Favor cheio</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>Eficaz de perto</indent>\n• <indent=3%>Alta mobilidade</indent>\n• <indent=3%>Atordoa inimigos</indent>",
   "Explosive Daemons": "Demônios Explosivos",
   "Daemon Sorcerer": "Demônio Feiticeiro",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Eficaz contra todos os alvos</indent>\n• <indent=3%>Envia um Gritador</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Bom contra tudo</indent>\n• <indent=3%>Envia um Gritador</indent>",
   "Commander": "Comandante",
-  "All-Purpose Daemon Engine": "Máquina Demoníaca Polivalente",
-  "Anti-Armour Daemon Engine": "Máquina Demoníaca Antiarmadura",
+  "All-Purpose Daemon Engine": "Máquina Polivalente",
+  "Anti-Armour Daemon Engine": "Máquina Antiarmadura",
   "Increases repair speed for Nurglings.": "Aumenta a velocidade de reparo dos Nurglings.",
-  "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Combatente corpo a corpo de alta durabilidade</indent>\n• <indent=3%>Eficaz a qualquer distância</indent>\n• <indent=3%>Mergulha sobre o inimigo</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Eficaz contra todos os alvos</indent>\n• <indent=3%>Protege Demônios próximos com escudo</indent>",
+  "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Lutador muito resistente</indent>\n• <indent=3%>Eficaz a toda faixa</indent>\n• <indent=3%>Mergulha no inimigo</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Bom contra tudo</indent>\n• <indent=3%>Escuda os Demônios</indent>",
   "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "Os Estratagemas dos Demônios são desbloqueados conforme o Favor do Warp cresce. Cada morte que sua hoste causa ou sofre o aumenta, assim como construir Olhos do Terror.",
   "Build Eyes of Terror. Every death in battle earns favour too": "Construa Olhos do Terror. Cada morte em batalha também atrai favor",
   "Objective Available": "Objetivo disponível",
@@ -590,13 +590,25 @@
    "c71c12d3",
    "Mobiliza uma unidade de Malignos no local designado."
   ],
+  "unit_ork_alphasquiguniq_default_description": [
+   "5e64b9ec",
+   "• <indent=3%>Eficaz de perto</indent>\n• <indent=3%>Alta mobilidade</indent>\n• <indent=3%>Durabilidade máxima</indent>"
+  ],
   "unit_ork_alphasquiguniq_default_name": [
    "30131ce7",
    "Mastim Carniceiro Alfa"
   ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>Escaramuçador móvel</indent>\n• <indent=3%>Eficaz a toda faixa</indent>\n• <indent=3%>Fortalece aliados</indent>"
+  ],
   "unit_ork_bbosssquiguniq_bigthumpgun_name": [
    "6ddce010",
    "Arauto em Juggernaut"
+  ],
+  "unit_ork_bbosssquiguniq_default_description": [
+   "2600f9d6",
+   "• <indent=3%>Escaramuçador móvel</indent>\n• <indent=3%>Eficaz a toda faixa</indent>\n• <indent=3%>Fortalece aliados</indent>"
   ],
   "unit_ork_bbosssquiguniq_default_name": [
    "6ddce010",
@@ -610,17 +622,37 @@
    "6ddce010",
    "Arauto em Juggernaut"
   ],
+  "unit_ork_bbosssquiguniq_thumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>Escaramuçador móvel</indent>\n• <indent=3%>Eficaz a toda faixa</indent>\n• <indent=3%>Fortalece aliados</indent>"
+  ],
   "unit_ork_bbosssquiguniq_thumpgun_name": [
    "6ddce010",
    "Arauto em Juggernaut"
+  ],
+  "unit_ork_bbossuniq_default_description": [
+   "99a9c7db",
+   "• <indent=3%>Brutal e completo</indent>\n• <indent=3%>Eficaz de perto</indent>\n• <indent=3%>Fortalece aliados</indent>"
   ],
   "unit_ork_bbossuniq_default_name": [
    "4ac077c2",
    "Arauto"
   ],
+  "unit_ork_beastboy_choppa_default_description": [
+   "986d0364",
+   "• <indent=3%>Eficaz de perto</indent>\n• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Durabilidade média</indent>"
+  ],
   "unit_ork_beastboy_choppa_default_name": [
    "64999b7c",
    "Mastins Carniceiros"
+  ],
+  "unit_ork_beastboy_choppa_default_role": [
+   "19e0a977",
+   "Linha de Frente"
+  ],
+  "unit_ork_bombsquig_standard_default_description": [
+   "a66e77da",
+   "• <indent=3%>Explode ao contato</indent>\n• <indent=3%>Causa dano em área</indent>\n• <indent=3%>Alta mobilidade</indent>"
   ],
   "unit_ork_bombsquig_standard_default_name": [
    "c88a5c7f",
@@ -628,39 +660,95 @@
   ],
   "unit_ork_choppaboy_choppa_default_description": [
    "eb73ed13",
-   "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>\n• <indent=3%>Grátis com Favor do Warp no máximo</indent>"
+   "• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>\n• <indent=3%>Grátis com Favor do Warp no máximo</indent>"
   ],
   "unit_ork_choppaboy_choppa_default_name": [
    "706a619b",
    "Sangradores"
   ],
+  "unit_ork_choppaboy_choppa_default_role": [
+   "f7486c99",
+   "Tropa de Choque"
+  ],
+  "unit_ork_deffdread_bigshoota_default_description": [
+   "5a1164ee",
+   "• <indent=3%>Eficaz a toda faixa</indent>\n• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Durabilidade média</indent>"
+  ],
   "unit_ork_deffdread_bigshoota_default_name": [
    "2fc1ad53",
    "Triturador de Almas"
+  ],
+  "unit_ork_deffdread_bigshoota_default_role": [
+   "838bc293",
+   "Andador Polivalente"
+  ],
+  "unit_ork_deffdread_megablasta_description": [
+   "3354d921",
+   "• <indent=3%>Eficaz à curta distância</indent>\n• <indent=3%>Bom contra tudo</indent>\n• <indent=3%>Durabilidade média</indent>"
   ],
   "unit_ork_deffdread_megablasta_name": [
    "2fc1ad53",
    "Triturador de Almas"
   ],
+  "unit_ork_deffdread_megablasta_role": [
+   "838bc293",
+   "Andador Polivalente"
+  ],
+  "unit_ork_deffdread_melee_description": [
+   "03157475",
+   "• <indent=3%>Excelente de perto</indent>\n• <indent=3%>Bom contra tudo</indent>\n• <indent=3%>Durabilidade média</indent>"
+  ],
   "unit_ork_deffdread_melee_name": [
    "2fc1ad53",
    "Triturador de Almas"
+  ],
+  "unit_ork_deffdread_rokkit_description": [
+   "4eaa1be8",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n• <indent=3%>Durabilidade média</indent>"
   ],
   "unit_ork_deffdread_rokkit_name": [
    "2fc1ad53",
    "Triturador de Almas"
   ],
+  "unit_ork_deffdread_rokkit_role": [
+   "3f96fde6",
+   "Antiarmadura"
+  ],
+  "unit_ork_deffdread_skorcha_description": [
+   "df5ba6ba",
+   "• <indent=3%>Eficaz à curta distância</indent>\n• <indent=3%>Ótimo contra tropas</indent>\n• <indent=3%>Durabilidade média</indent>"
+  ],
   "unit_ork_deffdread_skorcha_name": [
    "2fc1ad53",
    "Triturador de Almas"
+  ],
+  "unit_ork_deffdread_skorcha_role": [
+   "b41da2c0",
+   "Anti-infantaria"
+  ],
+  "unit_ork_deffkopta_rokkit_default_description": [
+   "f5589e10",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n• <indent=3%>Ignora muitos obstáculos</indent>"
   ],
   "unit_ork_deffkopta_rokkit_default_name": [
    "dd8a0e68",
    "Drones da Pestilência"
   ],
+  "unit_ork_flashgitz_snazzgun_default_description": [
+   "2f340d1d",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Ótimo contra veículos</indent>\n• <indent=3%>Fraco de perto</indent>"
+  ],
   "unit_ork_flashgitz_snazzgun_default_name": [
    "1f97bb40",
    "Horrores Azuis"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_role": [
+   "f7c288c1",
+   "Tropa Antiarmadura"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_description": [
+   "1de2fc21",
+   "• <indent=3%>Eficaz a toda faixa</indent>\n• <indent=3%>Ótimo contra tudo</indent>\n• <indent=3%>Durabilidade máxima</indent>"
   ],
   "unit_ork_gorkanaut_megashoota_default_name": [
    "a8f79fea",
@@ -674,21 +762,41 @@
    "fc95772d",
    "Nurglings"
   ],
+  "unit_ork_gunwagon_kannon_default_description": [
+   "d908c689",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Bom contra tudo</indent>\n• <indent=3%>Alta durabilidade</indent>"
+  ],
   "unit_ork_gunwagon_kannon_default_name": [
    "e1e9dd6a",
    "Chacinador de Sangue"
+  ],
+  "unit_ork_gunwagon_killkannon_description": [
+   "8bca0371",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Ótimo contra tropas</indent>\n• <indent=3%>Alta durabilidade</indent>"
   ],
   "unit_ork_gunwagon_killkannon_name": [
    "e1e9dd6a",
    "Chacinador de Sangue"
   ],
+  "unit_ork_gunwagon_zzapgun_description": [
+   "4f4f1058",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Ótimo contra veículos</indent>\n• <indent=3%>Alta durabilidade</indent>"
+  ],
   "unit_ork_gunwagon_zzapgun_name": [
    "e1e9dd6a",
    "Chacinador de Sangue"
   ],
+  "unit_ork_meganob_kustomshoota_default_description": [
+   "0de5c1ba",
+   "• <indent=3%>Eficaz a toda faixa</indent>\n• <indent=3%>Bom contra tudo</indent>\n• <indent=3%>Alta durabilidade</indent>"
+  ],
   "unit_ork_meganob_kustomshoota_default_name": [
    "0d9bb412",
    "Portadores da Praga"
+  ],
+  "unit_ork_mekboy_standard_default_description": [
+   "0060dce3",
+   "• <indent=3%>Repara rápido</indent>\n• <indent=3%>Eficaz à curta distância</indent>\n• <indent=3%>Durabilidade média</indent>"
   ],
   "unit_ork_mekboy_standard_default_name": [
    "f1622b37",
@@ -696,7 +804,7 @@
   ],
   "unit_ork_shootaboy_shoota_default_description": [
    "eb73ed13",
-   "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>\n• <indent=3%>Grátis com Favor do Warp no máximo</indent>"
+   "• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>\n• <indent=3%>Grátis com Favor do Warp no máximo</indent>"
   ],
   "unit_ork_shootaboy_shoota_default_name": [
    "5b6cad7d",
@@ -705,6 +813,14 @@
   "unit_ork_squighogboy_standard_default_name": [
    "53cdc133",
    "Malignos"
+  ],
+  "unit_ork_squighogboy_standard_default_role": [
+   "f7486c99",
+   "Tropa de Choque"
+  ],
+  "unit_ork_stormboy_choppa_default_description": [
+   "497dbcdd",
+   "• <indent=3%>Eficaz de perto</indent>\n• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Salta obstáculos</indent>"
   ],
   "unit_ork_stormboy_choppa_default_name": [
    "b01ec3da",
@@ -840,7 +956,7 @@
   ],
   "upg_ork_warbossuniq_weapon_twin_description": [
    "55e2e4ca",
-   "• <indent=3%>Melhora a arma padrão</indent>\n• <indent=3%>Muito eficaz contra infantaria</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tempestade de Brasas</b></indent>"
+   "• <indent=3%>Melhora a arma padrão</indent>\n• <indent=3%>Ótimo contra tropas</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tempestade de Brasas</b></indent>"
   ],
   "upg_ork_warbossuniq_weapon_twin_name": [
    "a09b6253",

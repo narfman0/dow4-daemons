@@ -48,17 +48,17 @@
   "Send a Screamer at target enemy. It bursts on contact, dealing area damage.": "Poślij Krzykacza na wrogi cel. Wybucha przy kontakcie, zadając obrażenia obszarowe.",
   "Cinder Storm": "Burza Żaru",
   "Breathe a storm of cinders over target location, dealing area damage.": "Zionij burzą żaru na wybraną lokalizację, zadając obrażenia obszarowe.",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Warp Favour</indent>": "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Niska wytrzymałość</indent>\n• <indent=3%>Darmowe przy pełnej łasce Osnowy</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>Skuteczność w walce wręcz</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Oszałamia pobliskich wrogów</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Warp Favour</indent>": "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Niska wytrzymałość</indent>\n• <indent=3%>Darmowe: pełna łaska</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Oszałamia wrogów</indent>",
   "Explosive Daemons": "Wybuchowe Demony",
-  "Daemon Sorcerer": "Demoniczny Czarnoksiężnik",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Skuteczność na dystans</indent>\n• <indent=3%>Dobra skuteczność przeciwko wszystkim celom</indent>\n• <indent=3%>Posyła Krzykacza</indent>",
+  "Daemon Sorcerer": "Demoniczny Czarownik",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Posyła Krzykacza</indent>",
   "Commander": "Dowódca",
-  "All-Purpose Daemon Engine": "Uniwersalna Machina Demonów",
-  "Anti-Armour Daemon Engine": "Przeciwpancerna Machina Demonów",
+  "All-Purpose Daemon Engine": "Machina Demonów",
+  "Anti-Armour Daemon Engine": "Machina na pancerz",
   "Increases repair speed for Nurglings.": "Zwiększa szybkość napraw dokonywanych przez Nurglingi.",
-  "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Wytrzymały osiłek</indent>\n• <indent=3%>Skuteczność na wszystkich dystansach</indent>\n• <indent=3%>Nurkuje na wroga</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Skuteczność na dystans</indent>\n• <indent=3%>Dobra skuteczność przeciwko wszystkim celom</indent>\n• <indent=3%>Osłania pobliskie demony</indent>",
+  "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Wytrzymały osiłek</indent>\n• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Nurkuje na wroga</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Osłania pobliskie demony</indent>",
   "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "Fortele demonów odblokowują się wraz ze wzrostem łaski Osnowy. Zapewnia ją każda śmierć zadana lub poniesiona przez twój zastęp, a także budowa Oczu Terroru.",
   "Build Eyes of Terror. Every death in battle earns favour too": "Buduj Oczy Terroru. Łaskę zapewnia też każda śmierć w walce",
   "Objective Available": "Cel dostępny",
@@ -68,8 +68,8 @@
   "$speaker_ork_battlevoice$Our favour grows!": "$speaker_ork_battlevoice$Nasza łaska rośnie!",
   "$speaker_ork_battlevoice$The gods are pleased!": "$speaker_ork_battlevoice$Bogowie są zadowoleni!",
   "$speaker_beastboss$Nothing will stop us now!": "$speaker_beastboss$Nic nas teraz nie zatrzyma!",
-  "Super-Heavy Walker": "Superciężka Maszyna Krocząca",
-  "Utility Infantry": "Piechota Techniczna",
+  "Super-Heavy Walker": "Superciężki Kroczący",
+  "Utility Infantry": "Technicy",
   "Hellblade and Warpflame": "Piekielne Ostrze/Płomień Osnowy",
   "Blood Feast": "Krwawa Uczta",
   "Champions' Tithe": "Dziesięcina Czempionów",
@@ -336,7 +336,7 @@
   ],
   "bdg_ork_squighut_s1_description": [
    "aa851f11",
-   "• <indent=3%>Rozmieszcza Siarkowe Horrory</indent>\n• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n• <indent=3%>Długi czas odnowienia</indent>"
+   "• <indent=3%>Rozmieszcza Siarkowe Horrory</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Długi czas odnowienia</indent>"
   ],
   "bdg_ork_squighut_s1_name": [
    "f91d2cc8",
@@ -590,13 +590,25 @@
    "c71c12d3",
    "Rozmieść jednostkę Biesów w wybranej lokalizacji."
   ],
+  "unit_ork_alphasquiguniq_default_description": [
+   "5e64b9ec",
+   "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Wielka wytrzymałość</indent>"
+  ],
   "unit_ork_alphasquiguniq_default_name": [
    "30131ce7",
    "Ogar Khorne'a Alfa"
   ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>Mobilny harcownik</indent>\n• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Wzmacnia swoich</indent>"
+  ],
   "unit_ork_bbosssquiguniq_bigthumpgun_name": [
    "6ddce010",
    "Herold na Juggernaucie"
+  ],
+  "unit_ork_bbosssquiguniq_default_description": [
+   "2600f9d6",
+   "• <indent=3%>Mobilny harcownik</indent>\n• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Wzmacnia swoich</indent>"
   ],
   "unit_ork_bbosssquiguniq_default_name": [
    "6ddce010",
@@ -610,17 +622,33 @@
    "6ddce010",
    "Herold na Juggernaucie"
   ],
+  "unit_ork_bbosssquiguniq_thumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>Mobilny harcownik</indent>\n• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Wzmacnia swoich</indent>"
+  ],
   "unit_ork_bbosssquiguniq_thumpgun_name": [
    "6ddce010",
    "Herold na Juggernaucie"
+  ],
+  "unit_ork_bbossuniq_default_description": [
+   "99a9c7db",
+   "• <indent=3%>Brutalne i uniwersalne</indent>\n• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Wzmacnia swoich</indent>"
   ],
   "unit_ork_bbossuniq_default_name": [
    "4ac077c2",
    "Herold"
   ],
+  "unit_ork_beastboy_choppa_default_description": [
+   "986d0364",
+   "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Średnia trwałość</indent>"
+  ],
   "unit_ork_beastboy_choppa_default_name": [
    "64999b7c",
    "Ogary Khorne'a"
+  ],
+  "unit_ork_bombsquig_standard_default_description": [
+   "a66e77da",
+   "• <indent=3%>Wybucha przy dotyku</indent>\n• <indent=3%>Obrażenia obszarowe</indent>\n• <indent=3%>Wysoka mobilność</indent>"
   ],
   "unit_ork_bombsquig_standard_default_name": [
    "c88a5c7f",
@@ -628,75 +656,179 @@
   ],
   "unit_ork_choppaboy_choppa_default_description": [
    "eb73ed13",
-   "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Niska wytrzymałość</indent>\n• <indent=3%>Darmowe przy maksymalnej łasce Osnowy</indent>"
+   "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Niska wytrzymałość</indent>\n• <indent=3%>Darmowe przy maksymalnej łasce Osnowy</indent>"
   ],
   "unit_ork_choppaboy_choppa_default_name": [
    "706a619b",
    "Krwiopuszcze"
   ],
+  "unit_ork_choppaboy_choppa_default_role": [
+   "f7486c99",
+   "Piechota do zwarcia"
+  ],
+  "unit_ork_deffdread_bigshoota_default_description": [
+   "5a1164ee",
+   "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Średnia trwałość</indent>"
+  ],
   "unit_ork_deffdread_bigshoota_default_name": [
    "2fc1ad53",
    "Miażdżyciel Dusz"
+  ],
+  "unit_ork_deffdread_bigshoota_default_role": [
+   "838bc293",
+   "Maszyna Krocząca"
+  ],
+  "unit_ork_deffdread_megablasta_description": [
+   "3354d921",
+   "• <indent=3%>Dobre na krótki zasięg</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Średnia trwałość</indent>"
   ],
   "unit_ork_deffdread_megablasta_name": [
    "2fc1ad53",
    "Miażdżyciel Dusz"
   ],
+  "unit_ork_deffdread_megablasta_role": [
+   "838bc293",
+   "Maszyna Krocząca"
+  ],
+  "unit_ork_deffdread_melee_description": [
+   "03157475",
+   "• <indent=3%>Świetne w zwarciu</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Średnia trwałość</indent>"
+  ],
   "unit_ork_deffdread_melee_name": [
    "2fc1ad53",
    "Miażdżyciel Dusz"
+  ],
+  "unit_ork_deffdread_melee_role": [
+   "a128725d",
+   "Kroczący do zwarcia"
+  ],
+  "unit_ork_deffdread_rokkit_description": [
+   "4eaa1be8",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Średnia trwałość</indent>"
   ],
   "unit_ork_deffdread_rokkit_name": [
    "2fc1ad53",
    "Miażdżyciel Dusz"
   ],
+  "unit_ork_deffdread_rokkit_role": [
+   "3f96fde6",
+   "Kroczący na pancerz"
+  ],
+  "unit_ork_deffdread_skorcha_description": [
+   "df5ba6ba",
+   "• <indent=3%>Dobre na krótki zasięg</indent>\n• <indent=3%>Świetne na piechotę</indent>\n• <indent=3%>Średnia trwałość</indent>"
+  ],
   "unit_ork_deffdread_skorcha_name": [
    "2fc1ad53",
    "Miażdżyciel Dusz"
+  ],
+  "unit_ork_deffdread_skorcha_role": [
+   "b41da2c0",
+   "Kroczący na piechotę"
+  ],
+  "unit_ork_deffkopta_rokkit_default_description": [
+   "f5589e10",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Ignoruje wiele przeszkód</indent>"
   ],
   "unit_ork_deffkopta_rokkit_default_name": [
    "dd8a0e68",
    "Drony Zarazy"
   ],
+  "unit_ork_flashgitz_snazzgun_default_description": [
+   "2f340d1d",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Świetne na pojazdy</indent>\n• <indent=3%>Słabe w zwarciu</indent>"
+  ],
   "unit_ork_flashgitz_snazzgun_default_name": [
    "1f97bb40",
    "Błękitne Horrory"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_role": [
+   "f7c288c1",
+   "Piechota na pancerz"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_description": [
+   "1de2fc21",
+   "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>"
   ],
   "unit_ork_gorkanaut_megashoota_default_name": [
    "a8f79fea",
    "Mosiężny Skorpion"
   ],
+  "unit_ork_gorkanaut_megashoota_default_role": [
+   "91c2aa60",
+   "Superciężki Kroczący"
+  ],
+  "unit_ork_gretchin_blasta_default_description": [
+   "38f170e1",
+   "• <indent=3%>Może naprawiać</indent>\n• <indent=3%>Nieskuteczność w walce</indent>\n• <indent=3%>Znikoma wytrzymałość</indent>"
+  ],
   "unit_ork_gretchin_blasta_default_name": [
    "fc95772d",
    "Nurglingi"
+  ],
+  "unit_ork_gretchin_blasta_default_role": [
+   "f1da28f5",
+   "Technicy"
+  ],
+  "unit_ork_gretchin_knife_default_description": [
+   "38f170e1",
+   "• <indent=3%>Może naprawiać</indent>\n• <indent=3%>Nieskuteczność w walce</indent>\n• <indent=3%>Znikoma wytrzymałość</indent>"
   ],
   "unit_ork_gretchin_knife_default_name": [
    "fc95772d",
    "Nurglingi"
   ],
+  "unit_ork_gretchin_knife_role": [
+   "f1da28f5",
+   "Technicy"
+  ],
+  "unit_ork_gunwagon_kannon_default_description": [
+   "d908c689",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
+  ],
   "unit_ork_gunwagon_kannon_default_name": [
    "e1e9dd6a",
    "Krwawy Rzeźnik"
+  ],
+  "unit_ork_gunwagon_killkannon_description": [
+   "8bca0371",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Świetne na piechotę</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
   ],
   "unit_ork_gunwagon_killkannon_name": [
    "e1e9dd6a",
    "Krwawy Rzeźnik"
   ],
+  "unit_ork_gunwagon_zzapgun_description": [
+   "4f4f1058",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Świetne na pojazdy</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
+  ],
   "unit_ork_gunwagon_zzapgun_name": [
    "e1e9dd6a",
    "Krwawy Rzeźnik"
+  ],
+  "unit_ork_meganob_kustomshoota_default_description": [
+   "0de5c1ba",
+   "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
   ],
   "unit_ork_meganob_kustomshoota_default_name": [
    "0d9bb412",
    "Nosiciele Plagi"
   ],
+  "unit_ork_mekboy_standard_default_description": [
+   "0060dce3",
+   "• <indent=3%>Szybko naprawia</indent>\n• <indent=3%>Dobre na krótki zasięg</indent>\n• <indent=3%>Średnia trwałość</indent>"
+  ],
   "unit_ork_mekboy_standard_default_name": [
    "f1622b37",
    "Zagubiona Dusza"
   ],
+  "unit_ork_mekboy_standard_default_role": [
+   "f1da28f5",
+   "Technicy"
+  ],
   "unit_ork_shootaboy_shoota_default_description": [
    "eb73ed13",
-   "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Niska wytrzymałość</indent>\n• <indent=3%>Darmowe przy maksymalnej łasce Osnowy</indent>"
+   "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Niska wytrzymałość</indent>\n• <indent=3%>Darmowe przy maksymalnej łasce Osnowy</indent>"
   ],
   "unit_ork_shootaboy_shoota_default_name": [
    "5b6cad7d",
@@ -705,6 +837,14 @@
   "unit_ork_squighogboy_standard_default_name": [
    "53cdc133",
    "Biesy"
+  ],
+  "unit_ork_squighogboy_standard_default_role": [
+   "f7486c99",
+   "Piechota do zwarcia"
+  ],
+  "unit_ork_stormboy_choppa_default_description": [
+   "497dbcdd",
+   "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Pokonuje przeszkody</indent>"
   ],
   "unit_ork_stormboy_choppa_default_name": [
    "b01ec3da",
@@ -840,7 +980,7 @@
   ],
   "upg_ork_warbossuniq_weapon_twin_description": [
    "55e2e4ca",
-   "• <indent=3%>Ulepsza uzbrojenie domyślne</indent>\n• <indent=3%>Wyjątkowa skuteczność przeciwko piechocie</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Burza Żaru</b></indent>"
+   "• <indent=3%>Ulepsza uzbrojenie domyślne</indent>\n• <indent=3%>Świetne na piechotę</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Burza Żaru</b></indent>"
   ],
   "upg_ork_warbossuniq_weapon_twin_name": [
    "a09b6253",

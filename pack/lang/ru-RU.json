@@ -8,7 +8,7 @@
   "Leads the lesser daemons.": "Ведет за собой младших демонов.",
   "Lord of Change": "Повелитель Перемен",
   "Greater daemon of sorcery.": "Великий демон колдовства.",
-  "Herald on Juggernaut": "Герольд на джаггернауте",
+  "Herald on Juggernaut": "Конный герольд",
   "Mounted herald.": "Конный герольд.",
   "Warp Favour": "Благосклонность варпа",
   "The gods watch the slaughter: every death your host deals or suffers earns their favour.": "Боги следят за резней: каждая смерть, будь то враг или ваш воин, приносит их благосклонность.",
@@ -48,17 +48,17 @@
   "Send a Screamer at target enemy. It bursts on contact, dealing area damage.": "Посылает крикуна в указанного врага. При контакте тот взрывается, нанося урон по области.",
   "Cinder Storm": "Пепельная буря",
   "Breathe a storm of cinders over target location, dealing area damage.": "Выдыхает пепельную бурю на указанное место, нанося урон по области.",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Warp Favour</indent>": "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>\n• <indent=3%>Бесплатны при полной благосклонности варпа.</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>Хорошо показывает себя в ближнем бою.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Ошеломляет врагов поблизости.</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Warp Favour</indent>": "• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>\n• <indent=3%>Даром: полная милость.</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>Ближний бой.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Ошеломляет врагов.</indent>",
   "Explosive Daemons": "Взрывные демоны",
   "Daemon Sorcerer": "Демон-колдун",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Хорошо показывает себя в дальнем бою.</indent>\n• <indent=3%>Эффективен против всех целей.</indent>\n• <indent=3%>Выпускает крикуна.</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Выпускает крикуна.</indent>",
   "Commander": "Командир",
-  "All-Purpose Daemon Engine": "Универсальная демон-машина",
-  "Anti-Armour Daemon Engine": "Противотанковая демон-машина",
+  "All-Purpose Daemon Engine": "Демон-машина",
+  "Anti-Armour Daemon Engine": "Машина против техники",
   "Increases repair speed for Nurglings.": "Увеличивает скорость ремонта, проводимого нурглингами.",
-  "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Боец с большим запасом здоровья.</indent>\n• <indent=3%>Хорошо показывает себя на любой дальности.</indent>\n• <indent=3%>Пикирует на врага.</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Хорошо показывает себя в дальнем бою.</indent>\n• <indent=3%>Эффективен против всех целей.</indent>\n• <indent=3%>Прикрывает демонов поблизости.</indent>",
+  "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Крепкий боец.</indent>\n• <indent=3%>Любая дистанция.</indent>\n• <indent=3%>Пикирует на врага.</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Прикрывает демонов.</indent>",
   "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "Стратагемы демонов открываются по мере роста благосклонности варпа. Ее приносит каждая смерть врага или вашего воина, а также постройка Очей Ужаса.",
   "Build Eyes of Terror. Every death in battle earns favour too": "Стройте Очи Ужаса. Каждая смерть в бою тоже приносит благосклонность",
   "Objective Available": "Доступна цель",
@@ -69,7 +69,7 @@
   "$speaker_ork_battlevoice$The gods are pleased!": "$speaker_ork_battlevoice$Боги довольны!",
   "$speaker_beastboss$Nothing will stop us now!": "$speaker_beastboss$Теперь нас ничто не остановит!",
   "Super-Heavy Walker": "Сверхтяжелый шагоход",
-  "Utility Infantry": "Вспомогательная пехота",
+  "Utility Infantry": "Инженерная пехота",
   "Hellblade and Warpflame": "Адский клинок и варп-пламя",
   "Blood Feast": "Кровавый пир",
   "Champions' Tithe": "Десятина чемпионов",
@@ -336,7 +336,7 @@
   ],
   "bdg_ork_squighut_s1_description": [
    "aa851f11",
-   "• <indent=3%>Разворачивает серных ужасов.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n• <indent=3%>Долгая перезарядка.</indent>"
+   "• <indent=3%>Разворачивает серных ужасов.</indent>\n• <indent=3%>Против техники.</indent>\n• <indent=3%>Долгая перезарядка.</indent>"
   ],
   "bdg_ork_squighut_s1_name": [
    "f91d2cc8",
@@ -590,37 +590,69 @@
    "c71c12d3",
    "Разворачивает в указанном месте боевую единицу извергов."
   ],
+  "unit_ork_alphasquiguniq_default_description": [
+   "5e64b9ec",
+   "• <indent=3%>Ближний бой.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Огромная прочность.</indent>"
+  ],
   "unit_ork_alphasquiguniq_default_name": [
    "30131ce7",
    "Гончая плоти — вожак"
   ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>Мобильный стрелок.</indent>\n• <indent=3%>Любая дистанция.</indent>\n• <indent=3%>Усиливает союзников.</indent>"
+  ],
   "unit_ork_bbosssquiguniq_bigthumpgun_name": [
    "6ddce010",
-   "Герольд на джаггернауте"
+   "Конный герольд"
+  ],
+  "unit_ork_bbosssquiguniq_default_description": [
+   "2600f9d6",
+   "• <indent=3%>Мобильный стрелок.</indent>\n• <indent=3%>Любая дистанция.</indent>\n• <indent=3%>Усиливает союзников.</indent>"
   ],
   "unit_ork_bbosssquiguniq_default_name": [
    "6ddce010",
-   "Герольд на джаггернауте"
+   "Конный герольд"
   ],
   "unit_ork_bbosssquiguniq_kustomshoota_description": [
    "6ddce010",
-   "Герольд на джаггернауте"
+   "Конный герольд"
   ],
   "unit_ork_bbosssquiguniq_kustomshoota_name": [
    "6ddce010",
-   "Герольд на джаггернауте"
+   "Конный герольд"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>Мобильный стрелок.</indent>\n• <indent=3%>Любая дистанция.</indent>\n• <indent=3%>Усиливает союзников.</indent>"
   ],
   "unit_ork_bbosssquiguniq_thumpgun_name": [
    "6ddce010",
-   "Герольд на джаггернауте"
+   "Конный герольд"
+  ],
+  "unit_ork_bbossuniq_default_description": [
+   "99a9c7db",
+   "• <indent=3%>Жестокий универсал.</indent>\n• <indent=3%>Ближний бой.</indent>\n• <indent=3%>Усиливает союзников.</indent>"
   ],
   "unit_ork_bbossuniq_default_name": [
    "4ac077c2",
    "Герольд"
   ],
+  "unit_ork_beastboy_choppa_default_description": [
+   "986d0364",
+   "• <indent=3%>Ближний бой.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Средняя прочность.</indent>"
+  ],
   "unit_ork_beastboy_choppa_default_name": [
    "64999b7c",
    "Гончие плоти"
+  ],
+  "unit_ork_beastboy_choppa_default_role": [
+   "19e0a977",
+   "Линейная пехота"
+  ],
+  "unit_ork_bombsquig_standard_default_description": [
+   "a66e77da",
+   "• <indent=3%>Взрыв при контакте.</indent>\n• <indent=3%>Урон по области.</indent>\n• <indent=3%>Высокая мобильность.</indent>"
   ],
   "unit_ork_bombsquig_standard_default_name": [
    "c88a5c7f",
@@ -628,75 +660,171 @@
   ],
   "unit_ork_choppaboy_choppa_default_description": [
    "eb73ed13",
-   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>\n• <indent=3%>Бесплатны при максимальной благосклонности варпа.</indent>"
+   "• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>\n• <indent=3%>Бесплатны при максимальной благосклонности варпа.</indent>"
   ],
   "unit_ork_choppaboy_choppa_default_name": [
    "706a619b",
    "Кровопускатели"
   ],
+  "unit_ork_choppaboy_choppa_default_role": [
+   "f7486c99",
+   "Штурмовая пехота"
+  ],
+  "unit_ork_deffdread_bigshoota_default_description": [
+   "5a1164ee",
+   "• <indent=3%>Любая дистанция.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Средняя прочность.</indent>"
+  ],
   "unit_ork_deffdread_bigshoota_default_name": [
    "2fc1ad53",
    "Перемалыватель душ"
+  ],
+  "unit_ork_deffdread_bigshoota_default_role": [
+   "838bc293",
+   "Боевой шагоход"
+  ],
+  "unit_ork_deffdread_megablasta_description": [
+   "3354d921",
+   "• <indent=3%>Бой накоротке.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Средняя прочность.</indent>"
   ],
   "unit_ork_deffdread_megablasta_name": [
    "2fc1ad53",
    "Перемалыватель душ"
   ],
+  "unit_ork_deffdread_megablasta_role": [
+   "838bc293",
+   "Боевой шагоход"
+  ],
+  "unit_ork_deffdread_melee_description": [
+   "03157475",
+   "• <indent=3%>Мастер ближнего боя.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Средняя прочность.</indent>"
+  ],
   "unit_ork_deffdread_melee_name": [
    "2fc1ad53",
    "Перемалыватель душ"
+  ],
+  "unit_ork_deffdread_rokkit_description": [
+   "4eaa1be8",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против техники.</indent>\n• <indent=3%>Средняя прочность.</indent>"
   ],
   "unit_ork_deffdread_rokkit_name": [
    "2fc1ad53",
    "Перемалыватель душ"
   ],
+  "unit_ork_deffdread_rokkit_role": [
+   "3f96fde6",
+   "Против техники"
+  ],
+  "unit_ork_deffdread_skorcha_description": [
+   "df5ba6ba",
+   "• <indent=3%>Бой накоротке.</indent>\n• <indent=3%>Гроза пехоты.</indent>\n• <indent=3%>Средняя прочность.</indent>"
+  ],
   "unit_ork_deffdread_skorcha_name": [
    "2fc1ad53",
    "Перемалыватель душ"
+  ],
+  "unit_ork_deffdread_skorcha_role": [
+   "b41da2c0",
+   "Против пехоты"
+  ],
+  "unit_ork_deffkopta_rokkit_default_description": [
+   "f5589e10",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против техники.</indent>\n• <indent=3%>Обходит преграды.</indent>"
   ],
   "unit_ork_deffkopta_rokkit_default_name": [
    "dd8a0e68",
    "Дроны порчи"
   ],
+  "unit_ork_flashgitz_snazzgun_default_description": [
+   "2f340d1d",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Гроза техники.</indent>\n• <indent=3%>Слабость вблизи.</indent>"
+  ],
   "unit_ork_flashgitz_snazzgun_default_name": [
    "1f97bb40",
    "Синие ужасы"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_role": [
+   "f7c288c1",
+   "Против техники"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_description": [
+   "1de2fc21",
+   "• <indent=3%>Любая дистанция.</indent>\n• <indent=3%>Гроза любых целей.</indent>\n• <indent=3%>Огромная прочность.</indent>"
   ],
   "unit_ork_gorkanaut_megashoota_default_name": [
    "a8f79fea",
    "Медный скорпион"
   ],
+  "unit_ork_gretchin_blasta_default_description": [
+   "38f170e1",
+   "• <indent=3%>Ремонтирует.</indent>\n• <indent=3%>Слабость в бою.</indent>\n• <indent=3%>Ничтожная прочность.</indent>"
+  ],
   "unit_ork_gretchin_blasta_default_name": [
    "fc95772d",
    "Нурглинги"
+  ],
+  "unit_ork_gretchin_blasta_default_role": [
+   "f1da28f5",
+   "Инженерная пехота"
+  ],
+  "unit_ork_gretchin_knife_default_description": [
+   "38f170e1",
+   "• <indent=3%>Ремонтирует.</indent>\n• <indent=3%>Слабость в бою.</indent>\n• <indent=3%>Ничтожная прочность.</indent>"
   ],
   "unit_ork_gretchin_knife_default_name": [
    "fc95772d",
    "Нурглинги"
   ],
+  "unit_ork_gretchin_knife_role": [
+   "f1da28f5",
+   "Инженерная пехота"
+  ],
+  "unit_ork_gunwagon_kannon_default_description": [
+   "d908c689",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Высокая прочность.</indent>"
+  ],
   "unit_ork_gunwagon_kannon_default_name": [
    "e1e9dd6a",
    "Кровавый резник"
+  ],
+  "unit_ork_gunwagon_killkannon_description": [
+   "8bca0371",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Гроза пехоты.</indent>\n• <indent=3%>Высокая прочность.</indent>"
   ],
   "unit_ork_gunwagon_killkannon_name": [
    "e1e9dd6a",
    "Кровавый резник"
   ],
+  "unit_ork_gunwagon_zzapgun_description": [
+   "4f4f1058",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Гроза техники.</indent>\n• <indent=3%>Высокая прочность.</indent>"
+  ],
   "unit_ork_gunwagon_zzapgun_name": [
    "e1e9dd6a",
    "Кровавый резник"
+  ],
+  "unit_ork_meganob_kustomshoota_default_description": [
+   "0de5c1ba",
+   "• <indent=3%>Любая дистанция.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Высокая прочность.</indent>"
   ],
   "unit_ork_meganob_kustomshoota_default_name": [
    "0d9bb412",
    "Чумоносцы"
   ],
+  "unit_ork_mekboy_standard_default_description": [
+   "0060dce3",
+   "• <indent=3%>Быстрый ремонт.</indent>\n• <indent=3%>Бой накоротке.</indent>\n• <indent=3%>Средняя прочность.</indent>"
+  ],
   "unit_ork_mekboy_standard_default_name": [
    "f1622b37",
    "Потерянная душа"
   ],
+  "unit_ork_mekboy_standard_default_role": [
+   "f1da28f5",
+   "Инженерная пехота"
+  ],
   "unit_ork_shootaboy_shoota_default_description": [
    "eb73ed13",
-   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>\n• <indent=3%>Бесплатны при максимальной благосклонности варпа.</indent>"
+   "• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>\n• <indent=3%>Бесплатны при максимальной благосклонности варпа.</indent>"
   ],
   "unit_ork_shootaboy_shoota_default_name": [
    "5b6cad7d",
@@ -705,6 +833,14 @@
   "unit_ork_squighogboy_standard_default_name": [
    "53cdc133",
    "Изверги"
+  ],
+  "unit_ork_squighogboy_standard_default_role": [
+   "f7486c99",
+   "Штурмовая пехота"
+  ],
+  "unit_ork_stormboy_choppa_default_description": [
+   "497dbcdd",
+   "• <indent=3%>Ближний бой.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Прыжки через стены.</indent>"
   ],
   "unit_ork_stormboy_choppa_default_name": [
    "b01ec3da",
@@ -840,7 +976,7 @@
   ],
   "upg_ork_warbossuniq_weapon_twin_description": [
    "55e2e4ca",
-   "• <indent=3%>Улучшает стандартное оружие.</indent>\n• <indent=3%>Очень эффективен против пехоты.</indent>\n\nДает способность:\n• <indent=3%><b>Пепельная буря</b></indent>"
+   "• <indent=3%>Улучшает стандартное оружие.</indent>\n• <indent=3%>Гроза пехоты.</indent>\n\nДает способность:\n• <indent=3%><b>Пепельная буря</b></indent>"
   ],
   "upg_ork_warbossuniq_weapon_twin_name": [
    "a09b6253",

@@ -48,17 +48,17 @@
   "Send a Screamer at target enemy. It bursts on contact, dealing area damage.": "Hedef düşmana bir Çığlıkçı yollar. Çığlıkçı temas ettiğinde patlar ve alan hasarı verir.",
   "Cinder Storm": "Köz Fırtınası",
   "Breathe a storm of cinders over target location, dealing area damage.": "Hedef konuma alan hasarı veren bir köz fırtınası üfler.",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Warp Favour</indent>": "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>\n• <indent=3%>Warp Lütfu doluyken bedelsizdir</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>Yakın dövüşte kullanışlıdır</indent>\n• <indent=3%>Hareket becerisi yüksektir</indent>\n• <indent=3%>Yakındaki düşmanları sersemletir</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Warp Favour</indent>": "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Düşük dayanıklılık</indent>\n• <indent=3%>Lütuf doluyken bedava</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Dazes nearby enemies</indent>": "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>\n• <indent=3%>Düşmanları sersemletir</indent>",
   "Explosive Daemons": "Patlayan İblisler",
   "Daemon Sorcerer": "İblis Büyücü",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Tüm hedeflere karşı etkilidir</indent>\n• <indent=3%>Çığlıkçı yollar</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Sends out a Screamer</indent>": "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Çığlıkçı yollar</indent>",
   "Commander": "Komutan",
   "All-Purpose Daemon Engine": "Çok Amaçlı İblis Makinesi",
   "Anti-Armour Daemon Engine": "Anti Zırh İblis Makinesi",
   "Increases repair speed for Nurglings.": "Nurglinglerin onarım hızını artırır.",
-  "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Yüksek dayanıklılığa sahip bir dövüşçüdür</indent>\n• <indent=3%>Tüm mesafelerde kullanışlıdır</indent>\n• <indent=3%>Düşmanın üzerine dalar</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Tüm hedeflere karşı etkilidir</indent>\n• <indent=3%>Yakındaki İblisleri kalkanla korur</indent>",
+  "• <indent=3%>High-durability brawler</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Dives onto the enemy</indent>": "• <indent=3%>Dayanıklı dövüşçü</indent>\n• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Düşmanın üzerine dalar</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields nearby Daemons</indent>": "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>İblislere kalkan olur</indent>",
   "Daemon Stratagems unlock as Warp Favour grows. Every death your host deals or suffers earns it, and so does building Eyes of Terror.": "İblis Savaş Hileleri, Warp Lütfu arttıkça açılır. Ordunun yol açtığı veya uğradığı her ölüm ve inşa edilen her Dehşet Gözü lütuf kazandırır.",
   "Build Eyes of Terror. Every death in battle earns favour too": "Dehşet Gözü inşa et. Savaştaki her ölüm de lütuf kazandırır",
   "Objective Available": "Hedef Mevcut",
@@ -260,7 +260,7 @@
  "borrowed": {
   "bdg_ork_banner_s1_description": [
    "a6eb4619",
-   "• <indent=3%>İnşa edilince Warp Lütfunu artırır</indent>\n• <indent=3%>Warp Alevi Püskürtücü kullanır</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>"
+   "• <indent=3%>İnşa edilince Warp Lütfunu artırır</indent>\n• <indent=3%>Warp Alevi Püskürtücü kullanır</indent>\n• <indent=3%>Düşük dayanıklılık</indent>"
   ],
   "bdg_ork_banner_s1_name": [
    "99dd2de4",
@@ -336,7 +336,7 @@
   ],
   "bdg_ork_squighut_s1_description": [
    "aa851f11",
-   "• <indent=3%>Kükürt Dehşetler konuşlandırır</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n• <indent=3%>Uzun dolum süresine sahiptir</indent>"
+   "• <indent=3%>Kükürt Dehşetler konuşlandırır</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Uzun dolum süresine sahiptir</indent>"
   ],
   "bdg_ork_squighut_s1_name": [
    "f91d2cc8",
@@ -590,13 +590,25 @@
    "c71c12d3",
    "Hedef konuma bir İfrit birimi konuşlandır."
   ],
+  "unit_ork_alphasquiguniq_default_description": [
+   "5e64b9ec",
+   "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>\n• <indent=3%>Çok dayanıklı</indent>"
+  ],
   "unit_ork_alphasquiguniq_default_name": [
    "30131ce7",
    "Alfa Et Tazısı"
   ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>Hareketli çatışmacıdır</indent>\n• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>"
+  ],
   "unit_ork_bbosssquiguniq_bigthumpgun_name": [
    "6ddce010",
    "Juggernautlu Haberci"
+  ],
+  "unit_ork_bbosssquiguniq_default_description": [
+   "2600f9d6",
+   "• <indent=3%>Hareketli çatışmacıdır</indent>\n• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>"
   ],
   "unit_ork_bbosssquiguniq_default_name": [
    "6ddce010",
@@ -610,17 +622,33 @@
    "6ddce010",
    "Juggernautlu Haberci"
   ],
+  "unit_ork_bbosssquiguniq_thumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>Hareketli çatışmacıdır</indent>\n• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>"
+  ],
   "unit_ork_bbosssquiguniq_thumpgun_name": [
    "6ddce010",
    "Juggernautlu Haberci"
+  ],
+  "unit_ork_bbossuniq_default_description": [
+   "99a9c7db",
+   "• <indent=3%>Acımasız ve çok yönlü</indent>\n• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>"
   ],
   "unit_ork_bbossuniq_default_name": [
    "4ac077c2",
    "Haberci"
   ],
+  "unit_ork_beastboy_choppa_default_description": [
+   "986d0364",
+   "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>"
+  ],
   "unit_ork_beastboy_choppa_default_name": [
    "64999b7c",
    "Et Tazıları"
+  ],
+  "unit_ork_bombsquig_standard_default_description": [
+   "a66e77da",
+   "• <indent=3%>Temasta patlar</indent>\n• <indent=3%>Alan hasarı verir</indent>\n• <indent=3%>Yüksek hareketlilik</indent>"
   ],
   "unit_ork_bombsquig_standard_default_name": [
    "c88a5c7f",
@@ -628,67 +656,135 @@
   ],
   "unit_ork_choppaboy_choppa_default_description": [
    "eb73ed13",
-   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>\n• <indent=3%>Warp Lütfu maksimumdayken bedelsizdir</indent>"
+   "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Düşük dayanıklılık</indent>\n• <indent=3%>Warp Lütfu maksimumdayken bedelsizdir</indent>"
   ],
   "unit_ork_choppaboy_choppa_default_name": [
    "706a619b",
    "Kandökenler"
   ],
+  "unit_ork_choppaboy_choppa_default_role": [
+   "f7486c99",
+   "Yakın Dövüşçüler"
+  ],
+  "unit_ork_deffdread_bigshoota_default_description": [
+   "5a1164ee",
+   "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>"
+  ],
   "unit_ork_deffdread_bigshoota_default_name": [
    "2fc1ad53",
    "Ruh Öğüten"
+  ],
+  "unit_ork_deffdread_megablasta_description": [
+   "3354d921",
+   "• <indent=3%>Kısa mesafede etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>"
   ],
   "unit_ork_deffdread_megablasta_name": [
    "2fc1ad53",
    "Ruh Öğüten"
   ],
+  "unit_ork_deffdread_melee_description": [
+   "03157475",
+   "• <indent=3%>Yakın dövüşte çok iyi</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>"
+  ],
   "unit_ork_deffdread_melee_name": [
    "2fc1ad53",
    "Ruh Öğüten"
+  ],
+  "unit_ork_deffdread_rokkit_description": [
+   "4eaa1be8",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>"
   ],
   "unit_ork_deffdread_rokkit_name": [
    "2fc1ad53",
    "Ruh Öğüten"
   ],
+  "unit_ork_deffdread_skorcha_description": [
+   "df5ba6ba",
+   "• <indent=3%>Kısa mesafede etkili</indent>\n• <indent=3%>Piyadeye çok etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>"
+  ],
   "unit_ork_deffdread_skorcha_name": [
    "2fc1ad53",
    "Ruh Öğüten"
+  ],
+  "unit_ork_deffdread_skorcha_role": [
+   "b41da2c0",
+   "Piyade Avcısı"
+  ],
+  "unit_ork_deffkopta_rokkit_default_description": [
+   "f5589e10",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Çoğu engeli umursamaz</indent>"
   ],
   "unit_ork_deffkopta_rokkit_default_name": [
    "dd8a0e68",
    "Küf Dronları"
   ],
+  "unit_ork_flashgitz_snazzgun_default_description": [
+   "2f340d1d",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Araçlara çok etkili</indent>\n• <indent=3%>Yakın dövüşte zayıf</indent>"
+  ],
   "unit_ork_flashgitz_snazzgun_default_name": [
    "1f97bb40",
    "Mavi Dehşetler"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_description": [
+   "1de2fc21",
+   "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>"
   ],
   "unit_ork_gorkanaut_megashoota_default_name": [
    "a8f79fea",
    "Tunç Akrep"
   ],
+  "unit_ork_gretchin_blasta_default_description": [
+   "38f170e1",
+   "• <indent=3%>Onarım yapabilir</indent>\n• <indent=3%>Savaşta etkisiz</indent>\n• <indent=3%>Çok düşük dayanıklılık</indent>"
+  ],
   "unit_ork_gretchin_blasta_default_name": [
    "fc95772d",
    "Nurglingler"
+  ],
+  "unit_ork_gretchin_knife_default_description": [
+   "38f170e1",
+   "• <indent=3%>Onarım yapabilir</indent>\n• <indent=3%>Savaşta etkisiz</indent>\n• <indent=3%>Çok düşük dayanıklılık</indent>"
   ],
   "unit_ork_gretchin_knife_default_name": [
    "fc95772d",
    "Nurglingler"
   ],
+  "unit_ork_gunwagon_kannon_default_description": [
+   "d908c689",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
+  ],
   "unit_ork_gunwagon_kannon_default_name": [
    "e1e9dd6a",
    "Kan Kıyıcısı"
+  ],
+  "unit_ork_gunwagon_killkannon_description": [
+   "8bca0371",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Piyadeye çok etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
   ],
   "unit_ork_gunwagon_killkannon_name": [
    "e1e9dd6a",
    "Kan Kıyıcısı"
   ],
+  "unit_ork_gunwagon_zzapgun_description": [
+   "4f4f1058",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Araçlara çok etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
+  ],
   "unit_ork_gunwagon_zzapgun_name": [
    "e1e9dd6a",
    "Kan Kıyıcısı"
   ],
+  "unit_ork_meganob_kustomshoota_default_description": [
+   "0de5c1ba",
+   "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
+  ],
   "unit_ork_meganob_kustomshoota_default_name": [
    "0d9bb412",
    "Veba Taşıyanlar"
+  ],
+  "unit_ork_mekboy_standard_default_description": [
+   "0060dce3",
+   "• <indent=3%>Hızlı onarım yapabilir</indent>\n• <indent=3%>Kısa mesafede etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>"
   ],
   "unit_ork_mekboy_standard_default_name": [
    "f1622b37",
@@ -696,7 +792,7 @@
   ],
   "unit_ork_shootaboy_shoota_default_description": [
    "eb73ed13",
-   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>\n• <indent=3%>Warp Lütfu maksimumdayken bedelsizdir</indent>"
+   "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Düşük dayanıklılık</indent>\n• <indent=3%>Warp Lütfu maksimumdayken bedelsizdir</indent>"
   ],
   "unit_ork_shootaboy_shoota_default_name": [
    "5b6cad7d",
@@ -705,6 +801,14 @@
   "unit_ork_squighogboy_standard_default_name": [
    "53cdc133",
    "İfritler"
+  ],
+  "unit_ork_squighogboy_standard_default_role": [
+   "f7486c99",
+   "Yakın Dövüşçüler"
+  ],
+  "unit_ork_stormboy_choppa_default_description": [
+   "497dbcdd",
+   "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Engellerden atlar</indent>"
   ],
   "unit_ork_stormboy_choppa_default_name": [
    "b01ec3da",
@@ -840,7 +944,7 @@
   ],
   "upg_ork_warbossuniq_weapon_twin_description": [
    "55e2e4ca",
-   "• <indent=3%>Varsayılan silahı güçlendirir</indent>\n• <indent=3%>Piyadelere karşı son derece etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Köz Fırtınası</b></indent>"
+   "• <indent=3%>Varsayılan silahı güçlendirir</indent>\n• <indent=3%>Piyadeye çok etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Köz Fırtınası</b></indent>"
   ],
   "upg_ork_warbossuniq_weapon_twin_name": [
    "a09b6253",
