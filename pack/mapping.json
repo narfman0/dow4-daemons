@@ -583,55 +583,64 @@
       "idle": [
         "idle"
       ],
-      "height": 26
+      "height": 26,
+      "stages": {"build": "build", "make": "make", "work": "work", "study": "study", "door": "door", "pace": [4, 0.5]}
     },
     "bld_lesser_portal": {
       "source": "bld_lesser_portal",
       "idle": [
         "idle_01"
       ],
-      "height": 7.5
+      "height": 7.5,
+      "stages": {"build": "build", "make": "make", "work": "work", "study": "study", "door": "door", "pace": [4, 0.5]}
     },
     "bld_doom_pit": {
       "source": "bld_doom_pit",
       "height": 16,
-      "idle": []
+      "idle": [],
+      "stages": {"build": "build", "make": "make", "work": "work", "study": "study", "door": "door", "pace": [1, 1]}
     },
     "bld_warpgate": {
       "source": "bld_warpgate",
       "idle": [
         "idle_01"
       ],
-      "height": 14
+      "height": 14,
+      "stages": {"build": "build", "make": "make", "work": "work", "study": "study", "door": "door", "pace": [3, 0.5]}
     },
     "bld_circle": {
       "source": "bld_circle",
       "idle": [
         "idle_01"
       ],
-      "height": 6
+      "height": 6,
+      "stages": {"build": "build", "study": "study", "pace": [1, 0.5]}
     },
     "bld_gateway": {
       "source": "bld_gateway",
       "idle": [
         "idle_01"
       ],
-      "height": 7.2
+      "height": 7.2,
+      "stages": {"build": "build", "study": "study", "door": "door", "pace": [1, 0.5]}
     },
     "bld_icon": {
       "source": "bld_icon",
       "idle": ["idle_1"],
-      "height": 12
+      "height": 12,
+      "stages": {"build": "build", "study": "study", "pace": [1, 2]}
     },
     "bld_listening_post": {
       "source": "bld_listening_post",
       "idle": [],
-      "height": 18
+      "height": 18,
+      "stages": {"build": "build", "study": "study"}
     },
     "bld_turret": {
       "source": "bld_turret",
       "idle": [],
-      "height": 11
+      "height": 11,
+      "stages": {"build": "build", "study": "study"}
     },
     "bld_eye": {
       "source": "bld_eye",
@@ -639,12 +648,14 @@
         "idle_01"
       ],
       "height": 5,
-      "lift": -0.8
+      "lift": -0.8,
+      "stages": {"build": "build", "study": "study", "pace": [1, 1.5]}
     },
     "bld_obelisks": {
       "source": "bld_obelisks",
       "idle": [],
-      "height": 8
+      "height": 8,
+      "stages": {"build": "build", "work": "work", "make": "make", "study": "study", "door": "door"}
     },
     "bld_cover": {
       "source": "bld_cover",

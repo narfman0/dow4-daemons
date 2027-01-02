@@ -1,5 +1,6 @@
 {
   "skip": ["scheme2", "scheme4", "scheme5", "scheme6", "scheme7", "thebloodstarcampaign", "thefalloftoreus", "theghallamorecleansing", "thegheistoncataclysm", "thegreatawakening", "thepurgingofjollana", "theraxoscivilwar", "thewarforpiety"],
   "buildings": {"stone": 0, "rock": 0, "gore_bone": 0, "slate": 0, "arch": 0, "rib": 0, "face": 0, "ledge": 0, "cap": 0, "wall": 0, "plate": 0, "meat": 1, "flesh": 1, "red": 1, "lacquer": 1, "copper": 2, "copper_dk": 2, "cast": 2, "edge": 2, "brick": 2, "coping": 2, "trim": 2},
-  "only": {"bld_circle": {"rock": null}, "bld_turret": {"rock": null}, "bld_doom_pit": {"horn": 0}, "bld_warpgate": {"thorn": 2}}
+  "only": {"bld_circle": {"rock": null}, "bld_turret": {"rock": null}, "bld_doom_pit": {"horn": 0}, "bld_warpgate": {"thorn": 2}},
+  "work": {"fire": "#ff6a28", "set": "vapour"}
 }
