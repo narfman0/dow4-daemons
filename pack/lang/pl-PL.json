@@ -263,7 +263,9 @@
   "Turret": "Wieża",
   "Eye": "Oko",
   "Obelisks": "Obeliski",
-  "Cover": "Osłona"
+  "Cover": "Osłona",
+  "Apex Beast": "Alfa Bestia",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Wielka wytrzymałość</indent>"
  },
  "borrowed": {
   "bdg_ork_banner_s1_description": [

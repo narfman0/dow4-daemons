@@ -1,5 +1,8 @@
 {
   "names": {
+    "unit_dae_alpha_hound_name": "Alpha Flesh Hound",
+    "unit_dae_alpha_hound_role": "Apex Beast",
+    "unit_dae_alpha_hound_description": "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Very high durability</indent>",
     "tooltip_abi_dae_splitting_flesh_title": "Splitting Flesh",
     "tooltip_abi_dae_splitting_flesh_content": "Lost members return one by one over time, at no cost.",
     "upg_dae_splitting_flesh_name": "Splitting Flesh",

@@ -5,13 +5,13 @@
     {"flood": 1, "letters": 1, "horrors": 0.4},
     {"letters": 0.8, "flood": 0.8, "hounds": 1.2, "blue": 0.3},
     {"letters": 0.4, "flood": 0.3, "hounds": 1.2, "fiends": 0.7, "bearers": 0.9, "blue": 0.5, "furies": 0.6, "herald": 0.4, "brimstone": 0.2, "drones": 0.4},
-    {"letters": 0.15, "horrors": 0.15, "flood": 0.15, "hounds": 0.15, "fiends": 0.15, "blue": 0.15, "bearers": 0.15, "furies": 0.15, "herald": 0.15, "brimstone": 0.15, "soul": 0.15, "drones": 0.15, "grinder": 0.15, "slaughterer": 0.15},
-    {"letters": 0.15, "horrors": 0.15, "flood": 0.15, "hounds": 0.15, "fiends": 0.15, "blue": 0.15, "bearers": 0.15, "furies": 0.15, "herald": 0.15, "brimstone": 0.15, "soul": 0.15, "drones": 0.15, "grinder": 0.15, "slaughterer": 0.15},
-    {"letters": 0.15, "horrors": 0.15, "flood": 0.15, "hounds": 0.15, "fiends": 0.15, "blue": 0.15, "bearers": 0.15, "furies": 0.15, "herald": 0.15, "brimstone": 0.15, "soul": 0.15, "drones": 0.15, "grinder": 0.15, "slaughterer": 0.15}
+    {"letters": 0.15, "horrors": 0.15, "flood": 0.15, "hounds": 0.15, "fiends": 0.15, "blue": 0.15, "bearers": 0.15, "furies": 0.15, "herald": 0.15, "brimstone": 0.15, "soul": 0.15, "drones": 0.15, "grinder": 0.15, "slaughterer": 0.15, "alpha": 0.15},
+    {"letters": 0.15, "horrors": 0.15, "flood": 0.15, "hounds": 0.15, "fiends": 0.15, "blue": 0.15, "bearers": 0.15, "furies": 0.15, "herald": 0.15, "brimstone": 0.15, "soul": 0.15, "drones": 0.15, "grinder": 0.15, "slaughterer": 0.15, "alpha": 0.15},
+    {"letters": 0.15, "horrors": 0.15, "flood": 0.15, "hounds": 0.15, "fiends": 0.15, "blue": 0.15, "bearers": 0.15, "furies": 0.15, "herald": 0.15, "brimstone": 0.15, "soul": 0.15, "drones": 0.15, "grinder": 0.15, "slaughterer": 0.15, "alpha": 0.15}
   ],
   "lateFrom": 4,
   "late": {
-    "khorne": {"slaughterer": 1.4, "hounds": 1, "furies": 0.9, "letters": 0.5},
+    "khorne": {"slaughterer": 1.4, "alpha": 0.8, "hounds": 1, "furies": 0.9, "letters": 0.5},
     "engines": {"grinder": 1.8, "drones": 0.8, "blue": 0.8},
     "legion": {"bearers": 1.4, "fiends": 1, "hounds": 0.8, "flood": 0.6, "grinder": 0.8}
   },
@@ -22,6 +22,7 @@
     "horrors": {"tier": 0, "units": {"unit_ork_shootaboy_shoota_default": 2}},
     "flood": {"tier": 0, "units": {"unit_ork_choppaboy_choppa_default": 2, "unit_ork_shootaboy_shoota_default": 1}},
     "hounds": {"tier": 1, "units": {"unit_ork_beastboy_choppa_default": 2}},
+    "alpha": {"tier": 2, "units": {"unit_dae_alpha_hound": 1, "unit_ork_beastboy_choppa_default": [1, 2]}},
     "fiends": {"tier": 1, "units": {"unit_ork_squighogboy_standard_default": 2}},
     "blue": {"tier": 1, "units": {"unit_ork_flashgitz_snazzgun_default": 2, "unit_ork_choppaboy_choppa_default": [1, 2]}},
     "bearers": {"tier": 1, "units": {"unit_ork_meganob_kustomshoota_default": 1, "unit_ork_choppaboy_choppa_default": [1, 2]}},

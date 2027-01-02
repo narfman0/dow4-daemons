@@ -263,7 +263,9 @@
   "Turret": "Tourelle",
   "Eye": "Œil",
   "Obelisks": "Obélisques",
-  "Cover": "Couverture"
+  "Cover": "Couverture",
+  "Apex Beast": "Bête prédatrice",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Grande mobilité</indent>\n• <indent=3%>Durabilité très élevée</indent>"
  },
  "borrowed": {
   "bdg_ork_banner_s1_description": [

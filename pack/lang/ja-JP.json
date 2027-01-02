@@ -263,7 +263,9 @@
   "Turret": "タレット",
   "Eye": "眼",
   "Obelisks": "オベリスク",
-  "Cover": "遮蔽物"
+  "Cover": "遮蔽物",
+  "Apex Beast": "頂点の獣",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>機動力が高い</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
  },
  "borrowed": {
   "bdg_ork_banner_s1_description": [

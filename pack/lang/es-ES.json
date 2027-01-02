@@ -263,7 +263,9 @@
   "Turret": "Torreta",
   "Eye": "Ojo",
   "Obelisks": "Obeliscos",
-  "Cover": "Cobertura"
+  "Cover": "Cobertura",
+  "Apex Beast": "Bestia alfa",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Eficaz de cerca</indent>\n• <indent=3%>Movilidad alta</indent>\n• <indent=3%>Resistencia muy alta</indent>"
  },
  "borrowed": {
   "bdg_ork_banner_s1_description": [

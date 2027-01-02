@@ -263,7 +263,9 @@
   "Turret": "砲塔",
   "Eye": "恐懼之眼",
   "Obelisks": "方尖碑",
-  "Cover": "掩體"
+  "Cover": "掩體",
+  "Apex Beast": "頂級野獸",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近戰效果佳</indent>\n• <indent=3%>機動性高</indent>\n• <indent=3%>耐力極高</indent>"
  },
  "borrowed": {
   "bdg_ork_banner_s1_description": [

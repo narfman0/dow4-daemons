@@ -24,6 +24,7 @@
     "_changer": ["loc"],
     "_bbosssquiguniq": ["juggernaut", "blood_crusher"],
     "_juggernaut": ["juggernaut", "blood_crusher"],
+    "_alpha_hound": ["warp_spawn"],
     "_alphasquiguniq": ["warp_spawn"]
   },
   "default": ["bloodletter"],

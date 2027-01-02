@@ -5,13 +5,22 @@
     {"id": "unit_dae_changer", "donor": "unit_ork_wurrboyuniq_default"},
     {"id": "unit_dae_juggernaut", "donor": "unit_ork_bbosssquiguniq_default"}
   ],
+  "extra": {
+    "unit_dae_alpha_hound": { "donor": "unit_ork_squighogboy_standard_default", "card": "alpha_hound", "squad": 0.34, "hp": 6, "armor": 3, "damage": 3.2, "ap": 3, "population": 7, "upkeep": 32, "limit": 1 }
+  },
+  "offers": [
+    { "at": "bdg_ork_production2", "like": "unit_ork_squighogboy_standard_default", "unit": "unit_dae_alpha_hound", "price": [400, 40], "time": 25, "rating": 14 }
+  ],
+  "drop": {
+    "unit_dae_alpha_hound": ["*"]
+  },
   "abilities": {
     "abi_dae_splitting_flesh": { "like": "abi_spm_infiltrator_restore_model", "give": ["unit_ork_shootaboy"] },
     "abi_dae_hunger_for_skulls": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_ork_choppaboy"], "by": "upg_ork_boy_nob", "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.25], ["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 3]] },
     "abi_ork_general_grenade_throw": { "take": ["unit_ork_choppaboy"] },
     "abi_dae_creeping_rot": { "like": "abi_nec_skorpekhlduniq_auradot_burst", "give": ["unit_ork_meganob"], "stack": false },
     "abi_dae_fires_of_spite": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_ork_flashgitz"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0.35} },
-    "abi_dae_pounce": { "like": "abi_ork_stormboy_rocketjump", "give": ["unit_ork_beastboy"], "range": 25, "cooldown": 35 },
+    "abi_dae_pounce": { "like": "abi_ork_stormboy_rocketjump", "give": ["unit_ork_beastboy", "unit_dae_alpha_hound"], "range": 25, "cooldown": 35 },
     "abi_ork_squighogboy_stikka_throw": { "like": "abi_spm_termcptuniq_offense_debuff", "radius": 25, "duration": 8, "cooldown": 45, "buff": {"AllDamage": -0.15}, "with": [["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", -0.3]], "auto": "aoe_damage_owner_center" },
     "abi_dae_grind_souls": { "like": "abi_ork_bbosssquiguniq_squigbite", "give": ["unit_ork_deffdread"], "range": 12, "cooldown": 50, "auto": "ranged_damage_model_count_prio" },
     "abi_dae_corroding_fog": { "like": "abi_spm_termcptuniq_offense_debuff", "give": ["unit_ork_deffkopta"], "radius": 50, "duration": 8, "cooldown": 50, "stack": false, "buff": {"AllDamage": 0}, "with": [["buff_spm_chflibruniq_nullzone", "IncomingDamageMultiplier", 0.15], ["buff_spm_chflibruniq_nullzone", "Armor", -1]], "auto": "gorkanaut_selfDmgBuff" },

@@ -263,7 +263,9 @@
   "Turret": "Turm",
   "Eye": "Auge",
   "Obelisks": "Obelisken",
-  "Cover": "Deckung"
+  "Cover": "Deckung",
+  "Apex Beast": "Spitzenbestie",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Effektiv im Nahkampf</indent>\n• <indent=3%>Hohe Mobilität</indent>\n• <indent=3%>Hält sehr viel aus</indent>"
  },
  "borrowed": {
   "bdg_ork_banner_s1_description": [

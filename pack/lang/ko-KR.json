@@ -263,7 +263,9 @@
   "Turret": "터렛",
   "Eye": "눈",
   "Obelisks": "오벨리스크",
-  "Cover": "엄폐물"
+  "Cover": "엄폐물",
+  "Apex Beast": "최상위 야수",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>높은 기동성</indent>\n• <indent=3%>내구도 매우 높음</indent>"
  },
  "borrowed": {
   "bdg_ork_banner_s1_description": [

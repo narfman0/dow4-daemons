@@ -41,7 +41,7 @@ skirmish lobby, playing on the Orks rules. Skirmish; online play is experimental
 | Herald of Slaanesh | `unit_ork_bbossuniq*` |
 | Lord of Change | `unit_ork_wurrboyuniq*` |
 | Herald on Juggernaut | `unit_ork_bbosssquiguniq*` |
-| Alpha Flesh Hound | `unit_ork_alphasquiguniq*` |
+| Alpha Flesh Hound | none: a unit of its own on `unit_ork_squighogboy*`, from the Blood Pit for 400 requisition and 40 power, one at a time |
 | Screamer | `unit_ork_wurrboyjaw*` |
 | Target Dummy | `unit_ork_targetdummy*` |
 
@@ -58,7 +58,7 @@ matches on 2026-12-30, and the computer player uses them. They are built from ab
 | Furies | Swoop |
 | Plaguebearers | **Creeping Rot** (always on): enemies within 15 m keep losing health and armour |
 | Blue Horrors | **Fires of Spite**: 35 % faster fire for 8 s |
-| Flesh Hounds | **Pounce**: a jump of up to 25 m onto the enemy |
+| Flesh Hounds, Alpha Flesh Hound | **Pounce**: a jump of up to 25 m onto the enemy |
 | Fiends | **Stupefying Musk**: enemies within 25 m are slower and deal less damage for 8 s |
 | Herald of Tzeentch | Loose a Screamer: it flies at the enemy and bursts |
 | Soul Grinder | **Grind Souls**: kills one enemy near it and heals itself |

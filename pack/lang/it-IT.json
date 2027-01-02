@@ -263,7 +263,9 @@
   "Turret": "Torretta",
   "Eye": "Occhio",
   "Obelisks": "Obelischi",
-  "Cover": "Riparo"
+  "Cover": "Riparo",
+  "Apex Beast": "Bestia Apex",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Mobilità elevata</indent>\n• <indent=3%>Durevolezza massima</indent>"
  },
  "borrowed": {
   "bdg_ork_banner_s1_description": [
