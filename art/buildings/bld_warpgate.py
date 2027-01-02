@@ -28,7 +28,7 @@ class S(SKit, DKit):
 
 
 BACK_Y = 2.0                                                        # the whole gate stands so much further back than the old model: engines appear at the origin, before the arch
-K = S("daemons", "bld_warpgate", box=((-6.45, -1.88 + BACK_Y, -.98), (6.61, 5.52 + BACK_Y, 8.52)))
+K = S("daemons", "bld_warpgate", box=((-6.45, -4.80, -.98), (6.61, 5.52 + BACK_Y, 8.52)))
 palette(K, "void", "bone", "flesh")
 fires(K, k=1.5)
 SD, SG = 0, 1                                                       # the half being built: 0 = right, 1 = left (mirrored: turns change their sign, SG)
